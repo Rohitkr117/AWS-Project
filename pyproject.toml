@@ -1,0 +1,18 @@
+[project]
+name = "aws-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.43.0",
+    "lightrag-hku>=1.4.9.2",
+    "nest-asyncio>=1.6.0",
+    "numpy>=1.26.4",
+    "pipmaster>=1.0.8",
+    "python-dotenv>=1.1.1",
+    "pyvis>=0.3.2",
+    "requests>=2.32.5",
+    "sentence-transformers>=5.1.1",
+    "sentencepiece>=0.2.1",
+]

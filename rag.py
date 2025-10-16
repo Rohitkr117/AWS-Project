@@ -204,6 +204,14 @@ async def initialize_rag():
     rag = LightRAG(
         working_dir=WORKING_DIR,
         # tiktoken_model_name="gpt-4o-mini",
+        
+        # Token limits
+        llm_model_kwargs={
+            "max_output_tokens": 2048,
+            "temperature": 0.1
+        },
+        summary_context_size=15000,
+        
         tokenizer=GemmaTokenizer(
             tokenizer_dir=(Path(WORKING_DIR) / "vertexai_tokenizer_model"),
             model_name="gemini-2.0-flash",
@@ -232,7 +240,7 @@ def main():
     rag.insert(text)
 
     response = rag.query(
-        query="What is the main theme of the story?",
+        query="What is AWS Kinesis?",
         param=QueryParam(mode="hybrid", top_k=5, response_type="single line"),
     )
 

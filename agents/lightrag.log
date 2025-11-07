@@ -1,0 +1,1473 @@
+2025-10-14 11:42:53,986 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 11:42:53,988 - lightrag - INFO - [_] Process 37316 KV load full_docs with 0 records
+2025-10-14 11:42:53,989 - lightrag - INFO - [_] Process 37316 KV load text_chunks with 0 records
+2025-10-14 11:42:53,990 - lightrag - INFO - [_] Process 37316 KV load full_entities with 0 records
+2025-10-14 11:42:53,991 - lightrag - INFO - [_] Process 37316 KV load full_relations with 0 records
+2025-10-14 11:42:53,991 - lightrag - INFO - [_] Process 37316 KV load llm_response_cache with 0 records
+2025-10-14 11:42:53,992 - lightrag - INFO - [_] Process 37316 doc status load doc_status with 0 records
+2025-10-14 11:42:53,999 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 11:42:54,000 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 11:42:54,000 - lightrag - INFO - Processing d-id: doc-93449055482de42468b8a81717393c1f
+2025-10-14 11:42:54,062 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 11:42:54,585 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 11:42:55,210 - lightrag - WARNING - chunk-392559d74914b7c9633cd8fdf6384551: Complete delimiter can not be found in extraction result
+2025-10-14 11:42:55,217 - lightrag - WARNING - chunk-91c11e5a90cbd9a9fc2935d04270be9e: Complete delimiter can not be found in extraction result
+2025-10-14 11:42:55,809 - lightrag - WARNING - chunk-392559d74914b7c9633cd8fdf6384551: Complete delimiter can not be found in extraction result
+2025-10-14 11:42:55,811 - lightrag - INFO - Chunk 1 of 2 extracted 0 Ent + 0 Rel chunk-392559d74914b7c9633cd8fdf6384551
+2025-10-14 11:42:55,812 - lightrag - WARNING - chunk-91c11e5a90cbd9a9fc2935d04270be9e: Complete delimiter can not be found in extraction result
+2025-10-14 11:42:55,815 - lightrag - INFO - Chunk 2 of 2 extracted 0 Ent + 0 Rel chunk-91c11e5a90cbd9a9fc2935d04270be9e
+2025-10-14 11:42:55,817 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 11:42:55,817 - lightrag - INFO - Phase 1: Processing 0 entities from doc-93449055482de42468b8a81717393c1f (async: 8)
+2025-10-14 11:42:55,818 - lightrag - INFO - Phase 2: Processing 0 relations from doc-93449055482de42468b8a81717393c1f (async: 8)
+2025-10-14 11:42:55,820 - lightrag - INFO - Phase 3: Updating final 0(0+0) entities and  0 relations from doc-93449055482de42468b8a81717393c1f
+2025-10-14 11:42:55,823 - lightrag - INFO - Completed merging: 0 entities, 0 extra entities, 0 relations
+2025-10-14 11:42:55,833 - lightrag - INFO - [_] Writing graph with 0 nodes, 0 edges
+2025-10-14 11:42:55,838 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 11:42:55,839 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 11:42:55,840 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 11:42:55,841 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 11:44:47,905 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 11:44:47,908 - lightrag - INFO - [_] Process 30948 KV load full_docs with 0 records
+2025-10-14 11:44:47,909 - lightrag - INFO - [_] Process 30948 KV load text_chunks with 0 records
+2025-10-14 11:44:47,909 - lightrag - INFO - [_] Process 30948 KV load full_entities with 0 records
+2025-10-14 11:44:47,910 - lightrag - INFO - [_] Process 30948 KV load full_relations with 0 records
+2025-10-14 11:44:47,911 - lightrag - INFO - [_] Process 30948 KV load llm_response_cache with 0 records
+2025-10-14 11:44:47,911 - lightrag - INFO - [_] Process 30948 doc status load doc_status with 0 records
+2025-10-14 11:44:47,916 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 11:44:47,916 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 11:44:47,917 - lightrag - INFO - Processing d-id: doc-93449055482de42468b8a81717393c1f
+2025-10-14 11:44:47,934 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 11:44:48,674 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 116, in upsert
+    self.__storage["matrix"] = np.vstack([self.__storage["matrix"], new_matrix])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\numpy\core\shape_base.py", line 289, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0
+
+2025-10-14 11:44:48,675 - lightrag - ERROR - Failed to extract document 1/1: unknown_source
+2025-10-14 11:44:48,678 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 11:44:48,679 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 11:45:42,398 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 11:45:42,400 - lightrag - INFO - [_] Process 23348 KV load full_docs with 0 records
+2025-10-14 11:45:42,401 - lightrag - INFO - [_] Process 23348 KV load text_chunks with 0 records
+2025-10-14 11:45:42,401 - lightrag - INFO - [_] Process 23348 KV load full_entities with 0 records
+2025-10-14 11:45:42,402 - lightrag - INFO - [_] Process 23348 KV load full_relations with 0 records
+2025-10-14 11:45:42,403 - lightrag - INFO - [_] Process 23348 KV load llm_response_cache with 0 records
+2025-10-14 11:45:42,405 - lightrag - INFO - [_] Process 23348 doc status load doc_status with 0 records
+2025-10-14 11:45:42,411 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 11:45:42,412 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 11:45:42,412 - lightrag - INFO - Processing d-id: doc-93449055482de42468b8a81717393c1f
+2025-10-14 11:45:42,429 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 11:45:43,644 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 116, in upsert
+    self.__storage["matrix"] = np.vstack([self.__storage["matrix"], new_matrix])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\numpy\core\shape_base.py", line 289, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 3072
+
+2025-10-14 11:45:43,645 - lightrag - ERROR - Failed to extract document 1/1: unknown_source
+2025-10-14 11:45:43,648 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 11:45:43,649 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 11:50:51,383 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 11:50:51,385 - lightrag - INFO - [_] Process 8712 KV load full_docs with 0 records
+2025-10-14 11:50:51,386 - lightrag - INFO - [_] Process 8712 KV load text_chunks with 0 records
+2025-10-14 11:50:51,387 - lightrag - INFO - [_] Process 8712 KV load full_entities with 0 records
+2025-10-14 11:50:51,387 - lightrag - INFO - [_] Process 8712 KV load full_relations with 0 records
+2025-10-14 11:50:51,387 - lightrag - INFO - [_] Process 8712 KV load llm_response_cache with 0 records
+2025-10-14 11:50:51,389 - lightrag - INFO - [_] Process 8712 doc status load doc_status with 0 records
+2025-10-14 11:50:51,394 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 11:50:51,400 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 11:50:51,400 - lightrag - INFO - Processing d-id: doc-93449055482de42468b8a81717393c1f
+2025-10-14 11:50:51,414 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 11:50:52,041 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 11:51:15,887 - lightrag - INFO -  == LLM cache == saving: default:extract:67dfbc17ab38f9f16e93167da401ff19
+2025-10-14 11:51:15,910 - lightrag - INFO -  == LLM cache == saving: default:extract:e784aea64dfce025b0086dbb1c1742aa
+2025-10-14 11:51:31,067 - lightrag - INFO -  == LLM cache == saving: default:extract:c62ac0f74d49a4856014105f664d9d55
+2025-10-14 11:51:31,073 - lightrag - INFO - Chunk 1 of 2 extracted 59 Ent + 20 Rel chunk-392559d74914b7c9633cd8fdf6384551
+2025-10-14 11:51:31,075 - lightrag - INFO -  == LLM cache == saving: default:extract:65efaaee0bdba9637c20dfe968fce72d
+2025-10-14 11:51:31,080 - lightrag - INFO - Chunk 2 of 2 extracted 30 Ent + 23 Rel chunk-91c11e5a90cbd9a9fc2935d04270be9e
+2025-10-14 11:51:31,082 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 11:51:31,086 - lightrag - INFO - Phase 1: Processing 84 entities from doc-93449055482de42468b8a81717393c1f (async: 8)
+2025-10-14 11:52:04,384 - lightrag - INFO - Phase 2: Processing 42 relations from doc-93449055482de42468b8a81717393c1f (async: 8)
+2025-10-14 11:52:20,631 - lightrag - INFO - Phase 3: Updating final 86(84+2) entities and  42 relations from doc-93449055482de42468b8a81717393c1f
+2025-10-14 11:52:20,632 - lightrag - INFO - Completed merging: 84 entities, 2 extra entities, 42 relations
+2025-10-14 11:52:20,659 - lightrag - INFO - [_] Writing graph with 86 nodes, 42 edges
+2025-10-14 11:52:20,673 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 11:52:20,674 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 11:52:20,675 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 11:52:20,676 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 12:19:52,629 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 86 nodes, 42 edges
+2025-10-14 12:19:52,783 - lightrag - INFO - [_] Process 23888 KV load full_docs with 1 records
+2025-10-14 12:19:52,819 - lightrag - INFO - [_] Process 23888 KV load text_chunks with 2 records
+2025-10-14 12:19:52,845 - lightrag - INFO - [_] Process 23888 KV load full_entities with 1 records
+2025-10-14 12:19:52,875 - lightrag - INFO - [_] Process 23888 KV load full_relations with 1 records
+2025-10-14 12:19:52,911 - lightrag - INFO - [_] Process 23888 KV load llm_response_cache with 4 records
+2025-10-14 12:19:52,932 - lightrag - INFO - [_] Process 23888 doc status load doc_status with 1 records
+2025-10-14 12:20:16,312 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:20:17,709 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:c44339b6968c598e811d671582499836
+2025-10-14 12:20:18,094 - lightrag - INFO - Query nodes: AWS, Amazon Web Services, Virtual machines (top_k:60, cosine:0.2)
+2025-10-14 12:20:18,095 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:20:18,523 - lightrag - INFO - Local query: 60 entites, 40 relations
+2025-10-14 12:20:18,524 - lightrag - INFO - Query edges: EC2 instance, Cloud computing (top_k:60, cosine:0.2)
+2025-10-14 12:20:18,894 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:20:18,895 - lightrag - INFO - Raw search results: 71 entities, 42 relations, 0 vector chunks
+2025-10-14 12:20:18,903 - lightrag - INFO - After truncation: 71 entities, 42 relations
+2025-10-14 12:20:18,905 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:20:18,906 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:20:18,907 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:20:18,912 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:20:18,917 - lightrag - INFO - Final context: 71 entities, 42 relations, 2 chunks
+2025-10-14 12:20:18,917 - lightrag - INFO - Final chunks S+F/O: E47/1 E29/2
+2025-10-14 12:20:20,806 - lightrag - INFO -  == LLM cache == saving: hybrid:query:d7cf7b6b2ba450592875818b44996245
+2025-10-14 12:22:26,296 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 86 nodes, 42 edges
+2025-10-14 12:22:26,305 - lightrag - INFO - [_] Process 38788 KV load full_docs with 1 records
+2025-10-14 12:22:26,306 - lightrag - INFO - [_] Process 38788 KV load text_chunks with 2 records
+2025-10-14 12:22:26,308 - lightrag - INFO - [_] Process 38788 KV load full_entities with 1 records
+2025-10-14 12:22:26,308 - lightrag - INFO - [_] Process 38788 KV load full_relations with 1 records
+2025-10-14 12:22:26,341 - lightrag - INFO - [_] Process 38788 KV load llm_response_cache with 6 records
+2025-10-14 12:22:26,342 - lightrag - INFO - [_] Process 38788 doc status load doc_status with 1 records
+2025-10-14 12:22:38,135 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:22:39,365 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:ea4c703654d80965245da533b2f2364c
+2025-10-14 12:22:39,738 - lightrag - INFO - Query nodes: Virtual server, Amazon EC2 (top_k:60, cosine:0.2)
+2025-10-14 12:22:39,739 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:22:40,146 - lightrag - INFO - Local query: 60 entites, 40 relations
+2025-10-14 12:22:40,147 - lightrag - INFO - Query edges: EC2 instance, Cloud computing (top_k:60, cosine:0.2)
+2025-10-14 12:22:40,540 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:22:40,541 - lightrag - INFO - Raw search results: 73 entities, 42 relations, 0 vector chunks
+2025-10-14 12:22:40,549 - lightrag - INFO - After truncation: 73 entities, 42 relations
+2025-10-14 12:22:40,552 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:22:40,554 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:22:40,554 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:22:40,566 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:22:40,571 - lightrag - INFO - Final context: 73 entities, 42 relations, 2 chunks
+2025-10-14 12:22:40,572 - lightrag - INFO - Final chunks S+F/O: E49/1 E29/2
+2025-10-14 12:22:42,414 - lightrag - INFO -  == LLM cache == saving: hybrid:query:ddb1ae946e628ce30a4f5495f596c111
+2025-10-14 12:23:34,147 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:b87ec93647c78708c2c04401bce230db
+2025-10-14 12:23:34,514 - lightrag - INFO - Query nodes: Explain, Graph, Amazon EC2, AWS (top_k:60, cosine:0.2)
+2025-10-14 12:23:34,935 - lightrag - INFO - Local query: 60 entites, 39 relations
+2025-10-14 12:23:34,936 - lightrag - INFO - Query edges: EC2 instance, Cloud computing, Virtual machines (top_k:60, cosine:0.2)
+2025-10-14 12:23:35,322 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:23:35,322 - lightrag - INFO - Raw search results: 74 entities, 42 relations, 0 vector chunks
+2025-10-14 12:23:35,327 - lightrag - INFO - After truncation: 74 entities, 42 relations
+2025-10-14 12:23:35,329 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:23:35,329 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:23:35,330 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:23:35,339 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:23:35,343 - lightrag - INFO - Final context: 74 entities, 42 relations, 2 chunks
+2025-10-14 12:23:35,344 - lightrag - INFO - Final chunks S+F/O: E50/1 E29/2
+2025-10-14 12:23:37,450 - lightrag - INFO -  == LLM cache == saving: hybrid:query:786e01a0956d5d92b67145ad829aec33
+2025-10-14 12:24:29,289 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 86 nodes, 42 edges
+2025-10-14 12:24:29,298 - lightrag - INFO - [_] Process 35212 KV load full_docs with 1 records
+2025-10-14 12:24:29,298 - lightrag - INFO - [_] Process 35212 KV load text_chunks with 2 records
+2025-10-14 12:24:29,299 - lightrag - INFO - [_] Process 35212 KV load full_entities with 1 records
+2025-10-14 12:24:29,299 - lightrag - INFO - [_] Process 35212 KV load full_relations with 1 records
+2025-10-14 12:24:29,327 - lightrag - INFO - [_] Process 35212 KV load llm_response_cache with 10 records
+2025-10-14 12:24:29,328 - lightrag - INFO - [_] Process 35212 doc status load doc_status with 1 records
+2025-10-14 12:24:46,989 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:24:48,594 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:1402c370347e0bec2e2e1271a6247f87
+2025-10-14 12:24:48,949 - lightrag - INFO - Query nodes: Graph, Amazon EC2, AWS (top_k:60, cosine:0.2)
+2025-10-14 12:24:48,951 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:24:49,433 - lightrag - INFO - Local query: 60 entites, 40 relations
+2025-10-14 12:24:49,434 - lightrag - INFO - Query edges: EC2 instance, Cloud computing, Virtual server (top_k:60, cosine:0.2)
+2025-10-14 12:24:49,820 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:24:49,821 - lightrag - INFO - Raw search results: 72 entities, 42 relations, 0 vector chunks
+2025-10-14 12:24:49,830 - lightrag - INFO - After truncation: 72 entities, 42 relations
+2025-10-14 12:24:49,832 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:24:49,833 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:24:49,835 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:24:49,846 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:24:49,850 - lightrag - INFO - Final context: 72 entities, 42 relations, 2 chunks
+2025-10-14 12:24:49,852 - lightrag - INFO - Final chunks S+F/O: E48/1 E29/2
+2025-10-14 12:24:51,735 - lightrag - INFO -  == LLM cache == saving: hybrid:query:41aae8d4230de69211dfb613286a8d51
+2025-10-14 12:26:12,235 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 86 nodes, 42 edges
+2025-10-14 12:26:12,243 - lightrag - INFO - [_] Process 21864 KV load full_docs with 1 records
+2025-10-14 12:26:12,244 - lightrag - INFO - [_] Process 21864 KV load text_chunks with 2 records
+2025-10-14 12:26:12,245 - lightrag - INFO - [_] Process 21864 KV load full_entities with 1 records
+2025-10-14 12:26:12,246 - lightrag - INFO - [_] Process 21864 KV load full_relations with 1 records
+2025-10-14 12:26:12,276 - lightrag - INFO - [_] Process 21864 KV load llm_response_cache with 12 records
+2025-10-14 12:26:12,277 - lightrag - INFO - [_] Process 21864 doc status load doc_status with 1 records
+2025-10-14 12:26:26,043 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:26:27,045 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:5f8378253a355f283a2adc0aaed26145
+2025-10-14 12:26:27,404 - lightrag - INFO - Query nodes: graph (top_k:60, cosine:0.2)
+2025-10-14 12:26:27,406 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:26:27,853 - lightrag - INFO - Local query: 60 entites, 36 relations
+2025-10-14 12:26:27,854 - lightrag - INFO - Query edges: EC2 instance (top_k:60, cosine:0.2)
+2025-10-14 12:26:28,220 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:26:28,222 - lightrag - INFO - Raw search results: 78 entities, 42 relations, 0 vector chunks
+2025-10-14 12:26:28,231 - lightrag - INFO - After truncation: 78 entities, 42 relations
+2025-10-14 12:26:28,233 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:26:28,234 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:26:28,234 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:26:28,245 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:26:28,249 - lightrag - INFO - Final context: 78 entities, 42 relations, 2 chunks
+2025-10-14 12:26:28,250 - lightrag - INFO - Final chunks S+F/O: E53/1 E30/2
+2025-10-14 12:26:29,517 - lightrag - INFO -  == LLM cache == saving: hybrid:query:dcae9eb3b8ed5be4e6d17bc26794933d
+2025-10-14 12:26:42,501 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 86 nodes, 42 edges
+2025-10-14 12:26:42,510 - lightrag - INFO - [_] Process 29784 KV load full_docs with 1 records
+2025-10-14 12:26:42,512 - lightrag - INFO - [_] Process 29784 KV load text_chunks with 2 records
+2025-10-14 12:26:42,514 - lightrag - INFO - [_] Process 29784 KV load full_entities with 1 records
+2025-10-14 12:26:42,514 - lightrag - INFO - [_] Process 29784 KV load full_relations with 1 records
+2025-10-14 12:26:42,540 - lightrag - INFO - [_] Process 29784 KV load llm_response_cache with 14 records
+2025-10-14 12:26:42,541 - lightrag - INFO - [_] Process 29784 doc status load doc_status with 1 records
+2025-10-14 12:26:53,896 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:26:55,029 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:2b070a50fadb6c39e1b5156915a9851d
+2025-10-14 12:26:55,389 - lightrag - INFO - Query nodes: AWS, Amazon EC2, Graph visualization (top_k:60, cosine:0.2)
+2025-10-14 12:26:55,390 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:26:55,813 - lightrag - INFO - Local query: 60 entites, 40 relations
+2025-10-14 12:26:55,814 - lightrag - INFO - Query edges: EC2 instance, Cloud computing, Virtual machines (top_k:60, cosine:0.2)
+2025-10-14 12:26:56,163 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:26:56,163 - lightrag - INFO - Raw search results: 72 entities, 42 relations, 0 vector chunks
+2025-10-14 12:26:56,173 - lightrag - INFO - After truncation: 72 entities, 42 relations
+2025-10-14 12:26:56,175 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:26:56,176 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:26:56,177 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:26:56,188 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:26:56,192 - lightrag - INFO - Final context: 72 entities, 42 relations, 2 chunks
+2025-10-14 12:26:56,192 - lightrag - INFO - Final chunks S+F/O: E48/1 E29/2
+2025-10-14 12:26:58,203 - lightrag - INFO -  == LLM cache == saving: hybrid:query:f5ccdaf1d384fe44eadd69e28dae48ed
+2025-10-14 12:27:30,583 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:a57b90d34953f17deb011f9c3f2e894d
+2025-10-14 12:27:30,997 - lightrag - INFO - Query nodes: Amazon EC2, Cloud computing, Data visualization (top_k:60, cosine:0.2)
+2025-10-14 12:27:31,367 - lightrag - INFO - Local query: 60 entites, 40 relations
+2025-10-14 12:27:31,368 - lightrag - INFO - Query edges: EC2 instance, Graph visualization, Mix search (top_k:60, cosine:0.2)
+2025-10-14 12:27:31,791 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:27:31,792 - lightrag - INFO - Raw search results: 74 entities, 42 relations, 0 vector chunks
+2025-10-14 12:27:31,801 - lightrag - INFO - After truncation: 74 entities, 42 relations
+2025-10-14 12:27:31,803 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:27:31,804 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:27:31,806 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:27:31,818 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:27:31,822 - lightrag - INFO - Final context: 74 entities, 42 relations, 2 chunks
+2025-10-14 12:27:31,823 - lightrag - INFO - Final chunks S+F/O: E50/1 E29/2
+2025-10-14 12:27:33,902 - lightrag - INFO -  == LLM cache == saving: hybrid:query:1a9e804809a2b5b3329c1d80fa459f52
+2025-10-14 12:35:55,574 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 86 nodes, 42 edges
+2025-10-14 12:35:55,582 - lightrag - INFO - [_] Process 18344 KV load full_docs with 1 records
+2025-10-14 12:35:55,586 - lightrag - INFO - [_] Process 18344 KV load text_chunks with 2 records
+2025-10-14 12:35:55,587 - lightrag - INFO - [_] Process 18344 KV load full_entities with 1 records
+2025-10-14 12:35:55,588 - lightrag - INFO - [_] Process 18344 KV load full_relations with 1 records
+2025-10-14 12:35:55,615 - lightrag - INFO - [_] Process 18344 KV load llm_response_cache with 18 records
+2025-10-14 12:35:55,616 - lightrag - INFO - [_] Process 18344 doc status load doc_status with 1 records
+2025-10-14 12:41:40,736 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 86 nodes, 42 edges
+2025-10-14 12:41:40,753 - lightrag - INFO - [_] Process 38840 KV load full_docs with 1 records
+2025-10-14 12:41:40,757 - lightrag - INFO - [_] Process 38840 KV load text_chunks with 2 records
+2025-10-14 12:41:40,758 - lightrag - INFO - [_] Process 38840 KV load full_entities with 1 records
+2025-10-14 12:41:40,759 - lightrag - INFO - [_] Process 38840 KV load full_relations with 1 records
+2025-10-14 12:41:40,768 - lightrag - INFO - [_] Process 38840 KV load llm_response_cache with 18 records
+2025-10-14 12:41:40,771 - lightrag - INFO - [_] Process 38840 doc status load doc_status with 1 records
+2025-10-14 12:42:00,962 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:42:01,915 - lightrag - INFO - Naive query: 2 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-14 12:42:01,943 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:42:01,956 - lightrag - INFO - Final context: 2 chunks
+2025-10-14 12:42:01,960 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:42:03,140 - lightrag - INFO -  == LLM cache == saving: naive:query:b12496d8c33dd5f97e2e57cd437050e0
+2025-10-14 12:42:23,321 - lightrag - INFO - Naive query: 2 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-14 12:42:23,324 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:42:23,329 - lightrag - INFO - Final context: 2 chunks
+2025-10-14 12:42:24,543 - lightrag - INFO -  == LLM cache == saving: naive:query:dadf2fdec2269bfa13ac20b1f355d7d8
+2025-10-14 12:43:04,795 - lightrag - INFO - Naive query: 2 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-14 12:43:04,798 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:43:04,802 - lightrag - INFO - Final context: 2 chunks
+2025-10-14 12:43:05,817 - lightrag - INFO -  == LLM cache == saving: naive:query:232fd0aa91bddfed0005658972ea5a01
+2025-10-14 12:43:28,162 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:7942879d8f679a279fd958e4766957b6
+2025-10-14 12:43:28,550 - lightrag - INFO - Query nodes: Amazon EC2, Graph, Visualization, AWS (top_k:60, cosine:0.2)
+2025-10-14 12:43:28,945 - lightrag - INFO - Local query: 60 entites, 40 relations
+2025-10-14 12:43:28,946 - lightrag - INFO - Query edges: EC2 instance, Cloud computing, Virtual machine (top_k:60, cosine:0.2)
+2025-10-14 12:43:29,375 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:43:29,376 - lightrag - INFO - Raw search results: 71 entities, 42 relations, 0 vector chunks
+2025-10-14 12:43:29,387 - lightrag - INFO - After truncation: 71 entities, 42 relations
+2025-10-14 12:43:29,389 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:43:29,395 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:43:29,402 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:43:29,414 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:43:29,422 - lightrag - INFO - Final context: 71 entities, 42 relations, 2 chunks
+2025-10-14 12:43:29,425 - lightrag - INFO - Final chunks S+F/O: E47/1 E29/2
+2025-10-14 12:43:30,882 - lightrag - INFO -  == LLM cache == saving: hybrid:query:1256f96ce831ef2c70116625f8a359fe
+2025-10-14 12:43:30,896 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-14 12:43:30,914 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 12:43:30,917 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 12:43:30,918 - lightrag - INFO - Processing d-id: doc-1cde79bb305a44386ee01b0edbcb5126
+2025-10-14 12:43:30,921 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:43:31,281 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:43:34,182 - lightrag - INFO -  == LLM cache == saving: default:extract:fa82ce653f1a90ceb8eea1f6a3f92631
+2025-10-14 12:43:38,728 - lightrag - INFO -  == LLM cache == saving: default:extract:3fcef7e48d5c2fce69f42613ce5738bf
+2025-10-14 12:43:38,736 - lightrag - INFO - Chunk 1 of 1 extracted 11 Ent + 9 Rel chunk-1cde79bb305a44386ee01b0edbcb5126
+2025-10-14 12:43:38,740 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 12:43:38,752 - lightrag - INFO - Phase 1: Processing 11 entities from doc-1cde79bb305a44386ee01b0edbcb5126 (async: 8)
+2025-10-14 12:43:43,303 - lightrag - INFO - Phase 2: Processing 9 relations from doc-1cde79bb305a44386ee01b0edbcb5126 (async: 8)
+2025-10-14 12:43:47,398 - lightrag - INFO - Phase 3: Updating final 11(11+0) entities and  9 relations from doc-1cde79bb305a44386ee01b0edbcb5126
+2025-10-14 12:43:47,401 - lightrag - INFO - Completed merging: 11 entities, 0 extra entities, 9 relations
+2025-10-14 12:43:47,425 - lightrag - INFO - [_] Writing graph with 11 nodes, 9 edges
+2025-10-14 12:43:47,443 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 12:43:47,451 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 12:43:47,451 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 12:48:00,823 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 86 nodes, 42 edges
+2025-10-14 12:48:00,835 - lightrag - INFO - [_] Process 39488 KV load full_docs with 1 records
+2025-10-14 12:48:00,836 - lightrag - INFO - [_] Process 39488 KV load text_chunks with 2 records
+2025-10-14 12:48:00,844 - lightrag - INFO - [_] Process 39488 KV load full_entities with 1 records
+2025-10-14 12:48:00,849 - lightrag - INFO - [_] Process 39488 KV load full_relations with 1 records
+2025-10-14 12:48:00,886 - lightrag - INFO - [_] Process 39488 KV load llm_response_cache with 23 records
+2025-10-14 12:48:00,887 - lightrag - INFO - [_] Process 39488 doc status load doc_status with 1 records
+2025-10-14 12:48:14,949 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:48:16,743 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:33cf946cb474d64c115e66861e0f663c
+2025-10-14 12:48:17,105 - lightrag - INFO - Query nodes: Amazon EC2, AWS, Virtual server (top_k:60, cosine:0.2)
+2025-10-14 12:48:17,107 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:48:17,532 - lightrag - INFO - Local query: 60 entites, 40 relations
+2025-10-14 12:48:17,533 - lightrag - INFO - Query edges: EC2 instance, Mind map (top_k:60, cosine:0.2)
+2025-10-14 12:48:17,970 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:48:17,971 - lightrag - INFO - Raw search results: 72 entities, 42 relations, 0 vector chunks
+2025-10-14 12:48:17,982 - lightrag - INFO - After truncation: 72 entities, 42 relations
+2025-10-14 12:48:17,985 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:48:17,987 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:48:17,991 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:48:18,007 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:48:18,016 - lightrag - INFO - Final context: 72 entities, 42 relations, 2 chunks
+2025-10-14 12:48:18,017 - lightrag - INFO - Final chunks S+F/O: E48/1 E29/2
+2025-10-14 12:48:19,047 - lightrag - INFO -  == LLM cache == saving: hybrid:query:33b68e4ec9e4d9f30f9532616e07e560
+2025-10-14 12:48:19,088 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-14 12:48:19,125 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 12:48:19,126 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 12:48:19,127 - lightrag - INFO - Processing d-id: doc-e9c3b533716feb401c925ab7e0ddf5b6
+2025-10-14 12:48:19,129 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:48:19,482 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:48:20,367 - lightrag - INFO -  == LLM cache == saving: default:extract:392097fceb26a674394b1cfa29357e40
+2025-10-14 12:48:21,249 - lightrag - INFO -  == LLM cache == saving: default:extract:110bd093e18b51bb658fd3b2fdcf46e0
+2025-10-14 12:48:21,250 - lightrag - INFO - Chunk 1 of 1 extracted 0 Ent + 0 Rel chunk-e9c3b533716feb401c925ab7e0ddf5b6
+2025-10-14 12:48:21,252 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 12:48:21,253 - lightrag - INFO - Phase 1: Processing 0 entities from doc-e9c3b533716feb401c925ab7e0ddf5b6 (async: 8)
+2025-10-14 12:48:21,254 - lightrag - INFO - Phase 2: Processing 0 relations from doc-e9c3b533716feb401c925ab7e0ddf5b6 (async: 8)
+2025-10-14 12:48:21,255 - lightrag - INFO - Phase 3: Updating final 0(0+0) entities and  0 relations from doc-e9c3b533716feb401c925ab7e0ddf5b6
+2025-10-14 12:48:21,257 - lightrag - INFO - Completed merging: 0 entities, 0 extra entities, 0 relations
+2025-10-14 12:48:21,279 - lightrag - INFO - [_] Writing graph with 0 nodes, 0 edges
+2025-10-14 12:48:21,287 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 12:48:21,292 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 12:48:21,292 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 12:48:21,405 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 12:48:57,652 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:33373985084c5f48153b80caee4fc357
+2025-10-14 12:48:58,020 - lightrag - INFO - Query nodes: AWS, Graph (top_k:60, cosine:0.2)
+2025-10-14 12:48:58,438 - lightrag - INFO - [_] Process 39488 reloading entities due to update by another process
+2025-10-14 12:48:58,444 - lightrag - INFO - [_] Process 39488 reloading graph ./knowledge_base\graph_chunk_entity_relation.graphml due to modifications by another process
+2025-10-14 12:48:58,453 - lightrag - INFO - Local query: 60 entites, 40 relations
+2025-10-14 12:48:58,454 - lightrag - INFO - Query edges: AWS Security groups, Network security (top_k:60, cosine:0.2)
+2025-10-14 12:48:58,885 - lightrag - INFO - [_] Process 39488 reloading relationships due to update by another process
+2025-10-14 12:48:58,890 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:48:58,891 - lightrag - INFO - Raw search results: 72 entities, 42 relations, 0 vector chunks
+2025-10-14 12:48:58,900 - lightrag - INFO - After truncation: 72 entities, 42 relations
+2025-10-14 12:48:58,900 - lightrag - INFO - [_] Process 39488 reloading chunks due to update by another process
+2025-10-14 12:48:58,905 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:48:58,906 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:48:58,907 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:48:58,914 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:48:58,917 - lightrag - INFO - Final context: 72 entities, 42 relations, 2 chunks
+2025-10-14 12:48:58,919 - lightrag - INFO - Final chunks S+F/O: E29/1 E48/2
+2025-10-14 12:49:00,928 - lightrag - INFO -  == LLM cache == saving: hybrid:query:d417b26fca6ff8330ec32ea937e9c1f0
+2025-10-14 12:49:00,944 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-14 12:49:00,965 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 12:49:00,970 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 12:49:00,972 - lightrag - INFO - Processing d-id: doc-b63e1fafb5116ec1f05a2155949c6c3b
+2025-10-14 12:49:00,976 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:49:01,383 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:49:02,465 - lightrag - INFO -  == LLM cache == saving: default:extract:0f404fb0fc9338251e959d5cc1f598c4
+2025-10-14 12:49:03,801 - lightrag - INFO -  == LLM cache == saving: default:extract:7cf8084d552751c6c059a05f50b1d2de
+2025-10-14 12:49:03,818 - lightrag - INFO - Chunk 1 of 1 extracted 1 Ent + 0 Rel chunk-b63e1fafb5116ec1f05a2155949c6c3b
+2025-10-14 12:49:03,828 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 12:49:03,829 - lightrag - INFO - Phase 1: Processing 1 entities from doc-b63e1fafb5116ec1f05a2155949c6c3b (async: 8)
+2025-10-14 12:49:04,210 - lightrag - INFO - Phase 2: Processing 0 relations from doc-b63e1fafb5116ec1f05a2155949c6c3b (async: 8)
+2025-10-14 12:49:04,210 - lightrag - INFO - Phase 3: Updating final 1(1+0) entities and  0 relations from doc-b63e1fafb5116ec1f05a2155949c6c3b
+2025-10-14 12:49:04,211 - lightrag - INFO - Completed merging: 1 entities, 0 extra entities, 0 relations
+2025-10-14 12:49:04,228 - lightrag - INFO - [_] Writing graph with 1 nodes, 0 edges
+2025-10-14 12:49:04,244 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 12:49:04,250 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 12:49:04,251 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 12:49:04,405 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 12:49:23,571 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:952ac06537ec177b9bf1764516fb9fae
+2025-10-14 12:49:23,971 - lightrag - INFO - Query nodes: AWS, Graph, Firewall, Inbound rules, Outbound rules, Network traffic (top_k:60, cosine:0.2)
+2025-10-14 12:49:24,487 - lightrag - INFO - [_] Process 39488 reloading entities due to update by another process
+2025-10-14 12:49:24,493 - lightrag - INFO - [_] Process 39488 reloading graph ./knowledge_base\graph_chunk_entity_relation.graphml due to modifications by another process
+2025-10-14 12:49:24,506 - lightrag - INFO - Local query: 60 entites, 42 relations
+2025-10-14 12:49:24,509 - lightrag - INFO - Query edges: Amazon Security Groups, Network security, Cloud computing security (top_k:60, cosine:0.2)
+2025-10-14 12:49:24,996 - lightrag - INFO - [_] Process 39488 reloading relationships due to update by another process
+2025-10-14 12:49:25,003 - lightrag - INFO - Global query: 48 entites, 42 relations
+2025-10-14 12:49:25,004 - lightrag - INFO - Raw search results: 73 entities, 42 relations, 0 vector chunks
+2025-10-14 12:49:25,019 - lightrag - INFO - After truncation: 73 entities, 42 relations
+2025-10-14 12:49:25,021 - lightrag - INFO - [_] Process 39488 reloading chunks due to update by another process
+2025-10-14 12:49:25,024 - lightrag - INFO - Selecting 2 from 2 entity-related chunks by vector similarity
+2025-10-14 12:49:25,025 - lightrag - INFO - Find no additional relations-related chunks from 42 relations
+2025-10-14 12:49:25,037 - lightrag - INFO - Round-robin merged chunks: 2 -> 2 (deduplicated 0)
+2025-10-14 12:49:25,043 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:49:25,047 - lightrag - INFO - Final context: 73 entities, 42 relations, 2 chunks
+2025-10-14 12:49:25,049 - lightrag - INFO - Final chunks S+F/O: E30/1 E48/2
+2025-10-14 12:49:27,457 - lightrag - INFO -  == LLM cache == saving: hybrid:query:809d067773e27342bea260fba972c253
+2025-10-14 12:49:27,474 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-14 12:49:27,490 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 12:49:27,492 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 12:49:27,493 - lightrag - INFO - Processing d-id: doc-0e34be906f0767aa23ad4fa4af7e712d
+2025-10-14 12:49:27,495 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:49:27,887 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:49:33,591 - lightrag - INFO -  == LLM cache == saving: default:extract:4ff500d4f2761e0440488869ee72b5d1
+2025-10-14 12:49:39,745 - lightrag - INFO -  == LLM cache == saving: default:extract:5721be3ca9e51bc94e4bcfd0b8bf9cd5
+2025-10-14 12:49:39,750 - lightrag - INFO - Chunk 1 of 1 extracted 15 Ent + 20 Rel chunk-0e34be906f0767aa23ad4fa4af7e712d
+2025-10-14 12:49:39,755 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 12:49:39,764 - lightrag - INFO - Phase 1: Processing 15 entities from doc-0e34be906f0767aa23ad4fa4af7e712d (async: 8)
+2025-10-14 12:49:45,847 - lightrag - INFO - Phase 2: Processing 20 relations from doc-0e34be906f0767aa23ad4fa4af7e712d (async: 8)
+2025-10-14 12:49:54,049 - lightrag - INFO - Phase 3: Updating final 15(15+0) entities and  20 relations from doc-0e34be906f0767aa23ad4fa4af7e712d
+2025-10-14 12:49:54,052 - lightrag - INFO - Completed merging: 15 entities, 0 extra entities, 20 relations
+2025-10-14 12:49:54,114 - lightrag - INFO - [_] Writing graph with 15 nodes, 20 edges
+2025-10-14 12:49:54,120 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 12:49:54,121 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 12:49:54,122 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 12:49:54,245 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 12:51:38,985 - lightrag - INFO - [_] Process 39488 reloading chunks due to update by another process
+2025-10-14 12:51:38,988 - lightrag - INFO - Naive query: 2 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-14 12:51:38,990 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 12:51:38,993 - lightrag - INFO - Final context: 2 chunks
+2025-10-14 12:51:38,994 - lightrag - INFO -  == LLM cache == Query cache hit, using cached response as query result
+2025-10-14 12:57:52,505 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 12:57:52,507 - lightrag - INFO - [_] Process 33956 KV load full_docs with 0 records
+2025-10-14 12:57:52,507 - lightrag - INFO - [_] Process 33956 KV load text_chunks with 0 records
+2025-10-14 12:57:52,508 - lightrag - INFO - [_] Process 33956 KV load full_entities with 0 records
+2025-10-14 12:57:52,508 - lightrag - INFO - [_] Process 33956 KV load full_relations with 0 records
+2025-10-14 12:57:52,508 - lightrag - INFO - [_] Process 33956 KV load llm_response_cache with 0 records
+2025-10-14 12:57:52,509 - lightrag - INFO - [_] Process 33956 doc status load doc_status with 0 records
+2025-10-14 12:57:52,570 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 12:57:52,571 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 12:57:52,572 - lightrag - INFO - Processing d-id: doc-8e99ed992484bf04345feb9e79571a92
+2025-10-14 12:57:52,604 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 12:57:54,211 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 12:59:20,385 - lightrag - INFO -  == LLM cache == saving: default:extract:04c46f98cb836e075cedffd8835aba92
+2025-10-14 12:59:20,406 - lightrag - INFO -  == LLM cache == saving: default:extract:10fb4c80175fe777c5237696ad217a9b
+2025-10-14 12:59:20,432 - lightrag - INFO -  == LLM cache == saving: default:extract:fced60444f5b66f74267c4798f94aad0
+2025-10-14 12:59:20,470 - lightrag - INFO -  == LLM cache == saving: default:extract:b800edccd4712dd92f9b279c334a975f
+2025-10-14 12:59:20,479 - lightrag - WARNING - chunk-d363d9dd419225cb51c436ca1c52de35: LLM output format error; found 4/5 fields on REALTION `Multi-Az Deployments`~`high availability, regional resilience`
+2025-10-14 12:59:20,480 - lightrag - WARNING - chunk-d363d9dd419225cb51c436ca1c52de35: LLM output format error; found 4/5 fields on REALTION `Route 53`~`failover, dns management`
+2025-10-14 12:59:20,481 - lightrag - WARNING - chunk-d363d9dd419225cb51c436ca1c52de35: LLM output format error; found 4/5 fields on REALTION `CloudFormation`~`environment rebuild, infrastructure automation`
+2025-10-14 12:59:20,481 - lightrag - WARNING - chunk-d363d9dd419225cb51c436ca1c52de35: LLM output format error; found 4/5 fields on REALTION `Rpo`~`replication, backup frequency`
+2025-10-14 12:59:20,482 - lightrag - WARNING - chunk-d363d9dd419225cb51c436ca1c52de35: LLM output format error; found 4/5 fields on REALTION `Rto`~`automation, capacity provisioning`
+2025-10-14 13:01:09,266 - lightrag - INFO -  == LLM cache == saving: default:extract:afe5a69fc32cc4d932eb921e641b6484
+2025-10-14 13:01:09,281 - lightrag - INFO - Chunk 1 of 6 extracted 94 Ent + 46 Rel chunk-aeddb7a316342abc5f2f4b35d720e537
+2025-10-14 13:01:09,282 - lightrag - INFO -  == LLM cache == saving: default:extract:2b704d95cfd6d39742d5773aa671e582
+2025-10-14 13:01:09,300 - lightrag - INFO - Chunk 2 of 6 extracted 100 Ent + 60 Rel chunk-706b5dce3f06b83c39a0b3e3d32c67c7
+2025-10-14 13:01:09,302 - lightrag - INFO -  == LLM cache == saving: default:extract:9effe9fe97d829fc9d7a63b0b0b998e2
+2025-10-14 13:01:09,330 - lightrag - INFO - Chunk 3 of 6 extracted 137 Ent + 97 Rel chunk-a5490588aabeec100f1c93636ccb48ce
+2025-10-14 13:01:09,330 - lightrag - INFO -  == LLM cache == saving: default:extract:d46cb72c83131d4c13d3f9998a33774a
+2025-10-14 13:01:09,353 - lightrag - INFO - Chunk 4 of 6 extracted 78 Ent + 84 Rel chunk-d363d9dd419225cb51c436ca1c52de35
+2025-10-14 13:01:45,237 - lightrag - INFO -  == LLM cache == saving: default:extract:1c67d15d075280fe8b0c81126398a948
+2025-10-14 13:01:45,260 - lightrag - INFO -  == LLM cache == saving: default:extract:53625082d2b96f4977484efc61b457b6
+2025-10-14 13:02:25,638 - lightrag - INFO -  == LLM cache == saving: default:extract:8f9331c70cceccbe40e56eb47322d935
+2025-10-14 13:02:25,661 - lightrag - INFO - Chunk 5 of 6 extracted 113 Ent + 62 Rel chunk-1a408021ac3b80000668b346b2237536
+2025-10-14 13:02:25,662 - lightrag - INFO -  == LLM cache == saving: default:extract:bbccfdb70b8c37a457710fa0ce1cfc3e
+2025-10-14 13:02:25,672 - lightrag - INFO - Chunk 6 of 6 extracted 43 Ent + 26 Rel chunk-5cf2070f3f8a1ef499caaa68857f4328
+2025-10-14 13:02:25,675 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:02:25,675 - lightrag - INFO - Phase 1: Processing 516 entities from doc-8e99ed992484bf04345feb9e79571a92 (async: 8)
+2025-10-14 13:03:15,521 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Private Container Registries: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:03:15,523 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Ecr: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:03:15,524 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Expedited: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:03:15,527 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Standard: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:03:15,528 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Bulk/Deep: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:03:15,530 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Cloudtrail: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:03:15,532 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Slas: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:03:15,533 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Iot Telemetry: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:03:16,619 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Private Container Registries: index 128 is out of bounds for axis 0 with size 128, retrying...
+2025-10-14 13:03:16,620 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Ecr: index 129 is out of bounds for axis 0 with size 128, retrying...
+2025-10-14 13:03:16,621 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Expedited: index 130 is out of bounds for axis 0 with size 128, retrying...
+2025-10-14 13:03:16,622 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Standard: index 131 is out of bounds for axis 0 with size 128, retrying...
+2025-10-14 13:03:16,623 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Bulk/Deep: index 132 is out of bounds for axis 0 with size 128, retrying...
+2025-10-14 13:03:16,623 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Iot Telemetry: index 135 is out of bounds for axis 0 with size 128, retrying...
+2025-10-14 13:03:16,624 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Cloudtrail: index 133 is out of bounds for axis 0 with size 128, retrying...
+2025-10-14 13:03:16,625 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Slas: index 134 is out of bounds for axis 0 with size 128, retrying...
+2025-10-14 13:03:17,764 - lightrag - WARNING - VDB entity_upsert failed for Private Container Registries after 3 attempts: index 128 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,765 - lightrag - ERROR - Critical error in entity processing for `Private Container Registries`: VDB entity_upsert failed for Private Container Registries after 3 attempts: index 128 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,765 - lightrag - WARNING - VDB entity_upsert failed for Ecr after 3 attempts: index 129 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,766 - lightrag - ERROR - Critical error in entity processing for `Ecr`: VDB entity_upsert failed for Ecr after 3 attempts: index 129 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,767 - lightrag - WARNING - VDB entity_upsert failed for Standard after 3 attempts: index 131 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,767 - lightrag - ERROR - Critical error in entity processing for `Standard`: VDB entity_upsert failed for Standard after 3 attempts: index 131 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,769 - lightrag - WARNING - VDB entity_upsert failed for Slas after 3 attempts: index 134 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,769 - lightrag - ERROR - Critical error in entity processing for `Slas`: VDB entity_upsert failed for Slas after 3 attempts: index 134 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,770 - lightrag - WARNING - VDB entity_upsert failed for Bulk/Deep after 3 attempts: index 132 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,771 - lightrag - ERROR - Critical error in entity processing for `Bulk/Deep`: VDB entity_upsert failed for Bulk/Deep after 3 attempts: index 132 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,772 - lightrag - WARNING - VDB entity_upsert failed for Iot Telemetry after 3 attempts: index 135 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,774 - lightrag - ERROR - Critical error in entity processing for `Iot Telemetry`: VDB entity_upsert failed for Iot Telemetry after 3 attempts: index 135 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,776 - lightrag - WARNING - VDB entity_upsert failed for Cloudtrail after 3 attempts: index 133 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,776 - lightrag - ERROR - Critical error in entity processing for `Cloudtrail`: VDB entity_upsert failed for Cloudtrail after 3 attempts: index 133 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,777 - lightrag - WARNING - VDB entity_upsert failed for Expedited after 3 attempts: index 130 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,778 - lightrag - ERROR - Critical error in entity processing for `Expedited`: VDB entity_upsert failed for Expedited after 3 attempts: index 130 is out of bounds for axis 0 with size 128
+2025-10-14 13:03:17,800 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\utils.py", line 90, in safe_vdb_operation_with_exception
+    await operation()
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 100, in upsert
+    self.__storage["matrix"][i] = update_d[f_VECTOR].astype(Float)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 128 is out of bounds for axis 0 with size 128
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1689, in _locked_process_entity_name
+    await safe_vdb_operation_with_exception(
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\utils.py", line 96, in safe_vdb_operation_with_exception
+    raise Exception(error_msg) from e
+Exception: VDB entity_upsert failed for Private Container Registries after 3 attempts: index 128 is out of bounds for axis 0 with size 128
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1660, in process_document
+    await merge_nodes_and_edges(
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1764, in merge_nodes_and_edges
+    raise first_exception
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1724, in _locked_process_entity_name
+    raise prefixed_exception from e
+Exception: `Private Container Registries`: VDB entity_upsert failed for Private Container Registries after 3 attempts: index 128 is out of bounds for axis 0 with size 128
+
+2025-10-14 13:03:17,801 - lightrag - ERROR - Merging stage failed in document 1/1: unknown_source
+2025-10-14 13:03:17,810 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:03:17,811 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 13:33:51,506 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 13:33:51,510 - lightrag - INFO - [_] Process 19700 KV load full_docs with 0 records
+2025-10-14 13:33:51,511 - lightrag - INFO - [_] Process 19700 KV load text_chunks with 0 records
+2025-10-14 13:33:51,514 - lightrag - INFO - [_] Process 19700 KV load full_entities with 0 records
+2025-10-14 13:33:51,517 - lightrag - INFO - [_] Process 19700 KV load full_relations with 0 records
+2025-10-14 13:33:51,520 - lightrag - INFO - [_] Process 19700 KV load llm_response_cache with 0 records
+2025-10-14 13:33:51,521 - lightrag - INFO - [_] Process 19700 doc status load doc_status with 0 records
+2025-10-14 13:33:51,545 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:33:51,546 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:33:51,548 - lightrag - INFO - Processing d-id: doc-8e99ed992484bf04345feb9e79571a92
+2025-10-14 13:33:51,584 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 13:33:52,521 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 116, in upsert
+    self.__storage["matrix"] = np.vstack([self.__storage["matrix"], new_matrix])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\numpy\core\shape_base.py", line 289, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0
+
+2025-10-14 13:33:52,522 - lightrag - ERROR - Failed to extract document 1/1: unknown_source
+2025-10-14 13:33:52,524 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:33:52,524 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 13:34:40,858 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 13:34:40,860 - lightrag - INFO - [_] Process 35100 KV load full_docs with 0 records
+2025-10-14 13:34:40,861 - lightrag - INFO - [_] Process 35100 KV load text_chunks with 0 records
+2025-10-14 13:34:40,862 - lightrag - INFO - [_] Process 35100 KV load full_entities with 0 records
+2025-10-14 13:34:40,864 - lightrag - INFO - [_] Process 35100 KV load full_relations with 0 records
+2025-10-14 13:34:40,865 - lightrag - INFO - [_] Process 35100 KV load llm_response_cache with 0 records
+2025-10-14 13:34:40,866 - lightrag - INFO - [_] Process 35100 doc status load doc_status with 0 records
+2025-10-14 13:34:40,880 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:34:40,880 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:34:40,880 - lightrag - INFO - Processing d-id: doc-8e99ed992484bf04345feb9e79571a92
+2025-10-14 13:34:40,900 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 13:34:42,023 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 13:42:19,439 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 13:42:19,442 - lightrag - INFO - [_] Process 3932 KV load full_docs with 0 records
+2025-10-14 13:42:19,442 - lightrag - INFO - [_] Process 3932 KV load text_chunks with 0 records
+2025-10-14 13:42:19,443 - lightrag - INFO - [_] Process 3932 KV load full_entities with 0 records
+2025-10-14 13:42:19,443 - lightrag - INFO - [_] Process 3932 KV load full_relations with 0 records
+2025-10-14 13:42:19,443 - lightrag - INFO - [_] Process 3932 KV load llm_response_cache with 0 records
+2025-10-14 13:42:19,443 - lightrag - INFO - [_] Process 3932 doc status load doc_status with 0 records
+2025-10-14 13:42:19,504 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:42:19,505 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:42:19,505 - lightrag - INFO - Processing d-id: doc-e7d7571d29a5945c3ddb1d4366f89bc6
+2025-10-14 13:42:19,540 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 13:42:20,737 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 13:43:12,219 - lightrag - INFO -  == LLM cache == saving: default:extract:50839a9c353f8243d961a94be2daa6fc
+2025-10-14 13:43:12,272 - lightrag - INFO -  == LLM cache == saving: default:extract:dafd8a2f94b2dbb64e9f9cd393d6738e
+2025-10-14 13:43:12,305 - lightrag - INFO -  == LLM cache == saving: default:extract:c971bde288a727449112dae34fe95926
+2025-10-14 13:43:12,333 - lightrag - INFO -  == LLM cache == saving: default:extract:ec12d51b1442c4ae913e191d0a8f0f7d
+2025-10-14 13:44:12,848 - lightrag - INFO -  == LLM cache == saving: default:extract:2b584ccb08b31b222ded50f68248e30c
+2025-10-14 13:44:12,857 - lightrag - INFO - Chunk 1 of 5 extracted 46 Ent + 33 Rel chunk-69a9f46b3afe5a1a35b5e5b76a8c35e8
+2025-10-14 13:44:12,858 - lightrag - INFO -  == LLM cache == saving: default:extract:3c41d1489a13fba7a82512c6f8c5165c
+2025-10-14 13:44:12,875 - lightrag - INFO - Chunk 2 of 5 extracted 64 Ent + 55 Rel chunk-c4607fb408cd13b0502d66adc60d2f7a
+2025-10-14 13:44:12,877 - lightrag - INFO -  == LLM cache == saving: default:extract:0c2fbde348e9606a19e89875e27447e5
+2025-10-14 13:44:12,887 - lightrag - INFO - Chunk 3 of 5 extracted 36 Ent + 26 Rel chunk-ed6b75ce25039aadf62f19f86b3d504a
+2025-10-14 13:44:12,888 - lightrag - INFO -  == LLM cache == saving: default:extract:5e847fbe07dcc868376c81f21a6f829e
+2025-10-14 13:44:12,901 - lightrag - INFO - Chunk 4 of 5 extracted 38 Ent + 27 Rel chunk-b568ddd6ade647c4f98433e3bf77919d
+2025-10-14 13:44:17,613 - lightrag - INFO -  == LLM cache == saving: default:extract:45eeade4803fa2bd1258e7155b4697b3
+2025-10-14 13:44:20,475 - lightrag - INFO -  == LLM cache == saving: default:extract:0cd25fc16ba8f6c48d568739e85c67d5
+2025-10-14 13:44:20,478 - lightrag - INFO - Chunk 5 of 5 extracted 9 Ent + 8 Rel chunk-39190fbef39d87bfc5bbd8a9da6c57f5
+2025-10-14 13:44:20,482 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:44:20,483 - lightrag - INFO - Phase 1: Processing 175 entities from doc-e7d7571d29a5945c3ddb1d4366f89bc6 (async: 8)
+2025-10-14 13:44:39,486 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Video Streams: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:44:39,488 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for SQL: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:44:39,489 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for IAM: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:44:39,491 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Aws: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:44:39,492 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Elastic Load Balancing: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:44:40,549 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Amazon Cloudwatch: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:44:40,551 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Aws Cloudtrail: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:44:40,556 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Amazon Ecr: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:44:42,415 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Video Streams: could not broadcast input array from shape (0,) into shape (768,), retrying...
+2025-10-14 13:44:42,416 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Elastic Load Balancing: index 47 is out of bounds for axis 0 with size 43, retrying...
+2025-10-14 13:44:42,417 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for SQL: index 43 is out of bounds for axis 0 with size 43, retrying...
+2025-10-14 13:44:42,419 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for IAM: index 44 is out of bounds for axis 0 with size 43, retrying...
+2025-10-14 13:44:42,420 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Aws: index 46 is out of bounds for axis 0 with size 43, retrying...
+2025-10-14 13:44:43,510 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Amazon Cloudwatch: index 48 is out of bounds for axis 0 with size 43, retrying...
+2025-10-14 13:44:43,512 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Aws Cloudtrail: index 49 is out of bounds for axis 0 with size 43, retrying...
+2025-10-14 13:44:43,513 - lightrag - WARNING - VDB entity_upsert attempt 2 failed for Amazon Ecr: index 50 is out of bounds for axis 0 with size 43, retrying...
+2025-10-14 13:44:45,381 - lightrag - WARNING - VDB entity_upsert failed for Video Streams after 3 attempts: could not broadcast input array from shape (0,) into shape (768,)
+2025-10-14 13:44:45,382 - lightrag - ERROR - Critical error in entity processing for `Video Streams`: VDB entity_upsert failed for Video Streams after 3 attempts: could not broadcast input array from shape (0,) into shape (768,)
+2025-10-14 13:44:45,383 - lightrag - WARNING - VDB entity_upsert failed for Elastic Load Balancing after 3 attempts: index 47 is out of bounds for axis 0 with size 43
+2025-10-14 13:44:45,384 - lightrag - ERROR - Critical error in entity processing for `Elastic Load Balancing`: VDB entity_upsert failed for Elastic Load Balancing after 3 attempts: index 47 is out of bounds for axis 0 with size 43
+2025-10-14 13:44:45,385 - lightrag - WARNING - VDB entity_upsert failed for SQL after 3 attempts: index 43 is out of bounds for axis 0 with size 43
+2025-10-14 13:44:45,386 - lightrag - ERROR - Critical error in entity processing for `SQL`: VDB entity_upsert failed for SQL after 3 attempts: index 43 is out of bounds for axis 0 with size 43
+2025-10-14 13:44:46,466 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\utils.py", line 90, in safe_vdb_operation_with_exception
+    await operation()
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 100, in upsert
+    self.__storage["matrix"][i] = update_d[f_VECTOR].astype(Float)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 43 is out of bounds for axis 0 with size 43
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1689, in _locked_process_entity_name
+    await safe_vdb_operation_with_exception(
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\utils.py", line 96, in safe_vdb_operation_with_exception
+    raise Exception(error_msg) from e
+Exception: VDB entity_upsert failed for SQL after 3 attempts: index 43 is out of bounds for axis 0 with size 43
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1660, in process_document
+    await merge_nodes_and_edges(
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1764, in merge_nodes_and_edges
+    raise first_exception
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1724, in _locked_process_entity_name
+    raise prefixed_exception from e
+Exception: `SQL`: VDB entity_upsert failed for SQL after 3 attempts: index 43 is out of bounds for axis 0 with size 43
+
+2025-10-14 13:44:46,470 - lightrag - ERROR - Merging stage failed in document 1/1: unknown_source
+2025-10-14 13:44:46,482 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:44:46,483 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 13:53:46,935 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 13:53:46,938 - lightrag - INFO - [_] Process 28444 KV load full_docs with 0 records
+2025-10-14 13:53:46,939 - lightrag - INFO - [_] Process 28444 KV load text_chunks with 0 records
+2025-10-14 13:53:46,939 - lightrag - INFO - [_] Process 28444 KV load full_entities with 0 records
+2025-10-14 13:53:46,940 - lightrag - INFO - [_] Process 28444 KV load full_relations with 0 records
+2025-10-14 13:53:46,940 - lightrag - INFO - [_] Process 28444 KV load llm_response_cache with 0 records
+2025-10-14 13:53:46,940 - lightrag - INFO - [_] Process 28444 doc status load doc_status with 0 records
+2025-10-14 13:53:46,943 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:53:46,944 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:53:46,944 - lightrag - INFO - Processing d-id: doc-37f33d40839798e73b2fdd407363e8b2
+2025-10-14 13:53:46,959 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 13:53:47,564 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 13:53:55,149 - lightrag - INFO -  == LLM cache == saving: default:extract:efd8aa61d9ba47588afd00c7979969d4
+2025-10-14 13:54:03,298 - lightrag - INFO -  == LLM cache == saving: default:extract:87c18accb092ec1913407c5276869c52
+2025-10-14 13:54:03,306 - lightrag - INFO - Chunk 1 of 1 extracted 20 Ent + 18 Rel chunk-37f33d40839798e73b2fdd407363e8b2
+2025-10-14 13:54:03,309 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:54:03,310 - lightrag - INFO - Phase 1: Processing 20 entities from doc-37f33d40839798e73b2fdd407363e8b2 (async: 8)
+2025-10-14 13:54:11,125 - lightrag - INFO - Phase 2: Processing 18 relations from doc-37f33d40839798e73b2fdd407363e8b2 (async: 8)
+2025-10-14 13:54:18,212 - lightrag - INFO - Phase 3: Updating final 20(20+0) entities and  18 relations from doc-37f33d40839798e73b2fdd407363e8b2
+2025-10-14 13:54:18,212 - lightrag - INFO - Completed merging: 20 entities, 0 extra entities, 18 relations
+2025-10-14 13:54:18,240 - lightrag - INFO - [_] Writing graph with 20 nodes, 18 edges
+2025-10-14 13:54:18,251 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 13:54:18,252 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 13:54:18,254 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:54:23,275 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:54:23,279 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:54:23,281 - lightrag - INFO - Processing d-id: doc-1361a339d3d6ce4301fbb503c5918edc
+2025-10-14 13:54:25,633 - lightrag - WARNING - chunk-1361a339d3d6ce4301fbb503c5918edc: Complete delimiter can not be found in extraction result
+2025-10-14 13:54:34,052 - lightrag - INFO -  == LLM cache == saving: default:extract:fbb54a59375c92f15fe9869d004149fb
+2025-10-14 13:54:34,061 - lightrag - INFO - Chunk 1 of 1 extracted 14 Ent + 11 Rel chunk-1361a339d3d6ce4301fbb503c5918edc
+2025-10-14 13:54:34,065 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:54:34,068 - lightrag - INFO - Phase 1: Processing 14 entities from doc-1361a339d3d6ce4301fbb503c5918edc (async: 8)
+2025-10-14 13:54:34,071 - lightrag - INFO - Merged: `Api Gateway` | 1+1
+2025-10-14 13:54:34,079 - lightrag - INFO - Merged: `DynamoDb` | 1+1
+2025-10-14 13:54:39,542 - lightrag - INFO - Phase 2: Processing 11 relations from doc-1361a339d3d6ce4301fbb503c5918edc (async: 8)
+2025-10-14 13:54:44,306 - lightrag - INFO - Phase 3: Updating final 15(14+1) entities and  11 relations from doc-1361a339d3d6ce4301fbb503c5918edc
+2025-10-14 13:54:44,308 - lightrag - INFO - Completed merging: 14 entities, 1 extra entities, 11 relations
+2025-10-14 13:54:44,338 - lightrag - INFO - [_] Writing graph with 33 nodes, 29 edges
+2025-10-14 13:54:44,349 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 13:54:44,353 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 13:54:44,356 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:54:49,349 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:54:49,350 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:54:49,352 - lightrag - INFO - Processing d-id: doc-c864d3b3730f1cfa0fb055258fea0178
+2025-10-14 13:55:07,626 - lightrag - INFO -  == LLM cache == saving: default:extract:565ff6d770b414607a00ca873240c4a8
+2025-10-14 13:55:14,927 - lightrag - INFO -  == LLM cache == saving: default:extract:4f12ae94c3714dd80d5e9a863960e0e8
+2025-10-14 13:55:14,937 - lightrag - INFO - Chunk 1 of 1 extracted 16 Ent + 25 Rel chunk-c864d3b3730f1cfa0fb055258fea0178
+2025-10-14 13:55:14,940 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:55:14,942 - lightrag - INFO - Phase 1: Processing 16 entities from doc-c864d3b3730f1cfa0fb055258fea0178 (async: 8)
+2025-10-14 13:55:21,261 - lightrag - INFO - Phase 2: Processing 16 relations from doc-c864d3b3730f1cfa0fb055258fea0178 (async: 8)
+2025-10-14 13:55:27,475 - lightrag - INFO - Phase 3: Updating final 16(16+0) entities and  16 relations from doc-c864d3b3730f1cfa0fb055258fea0178
+2025-10-14 13:55:27,476 - lightrag - INFO - Completed merging: 16 entities, 0 extra entities, 16 relations
+2025-10-14 13:55:27,513 - lightrag - INFO - [_] Writing graph with 49 nodes, 45 edges
+2025-10-14 13:55:27,527 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 13:55:27,528 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 13:55:27,530 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:55:32,560 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:55:32,566 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:55:32,568 - lightrag - INFO - Processing d-id: doc-c8f6778aa6df4d8c7fc957920c4992f9
+2025-10-14 13:55:42,187 - lightrag - INFO -  == LLM cache == saving: default:extract:e157f977858fafe8bc5be5792e37d014
+2025-10-14 13:55:49,643 - lightrag - INFO -  == LLM cache == saving: default:extract:37f1156dcfa7f425dbac15ea0a7b0c06
+2025-10-14 13:55:49,651 - lightrag - INFO - Chunk 1 of 1 extracted 24 Ent + 23 Rel chunk-c8f6778aa6df4d8c7fc957920c4992f9
+2025-10-14 13:55:49,654 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:55:49,656 - lightrag - INFO - Phase 1: Processing 24 entities from doc-c8f6778aa6df4d8c7fc957920c4992f9 (async: 8)
+2025-10-14 13:55:49,661 - lightrag - INFO - Merged: `DynamoDB` | 1+1
+2025-10-14 13:55:56,358 - lightrag - INFO - Merged: `Dynamodb` | 1+1
+2025-10-14 13:55:59,730 - lightrag - INFO - Phase 2: Processing 23 relations from doc-c8f6778aa6df4d8c7fc957920c4992f9 (async: 8)
+2025-10-14 13:56:08,786 - lightrag - INFO - Phase 3: Updating final 24(24+0) entities and  23 relations from doc-c8f6778aa6df4d8c7fc957920c4992f9
+2025-10-14 13:56:08,788 - lightrag - INFO - Completed merging: 24 entities, 0 extra entities, 23 relations
+2025-10-14 13:56:08,832 - lightrag - INFO - [_] Writing graph with 71 nodes, 68 edges
+2025-10-14 13:56:08,857 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 13:56:08,859 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 13:56:08,861 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:56:13,860 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:56:13,864 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:56:13,866 - lightrag - INFO - Processing d-id: doc-ab56886aedd2609fb1b143661a265331
+2025-10-14 13:56:21,121 - lightrag - INFO -  == LLM cache == saving: default:extract:92219f257743c6d2a90a543fd2c97ed3
+2025-10-14 13:56:28,897 - lightrag - INFO -  == LLM cache == saving: default:extract:2bbe31cd0b956c58665f8c67732f23f0
+2025-10-14 13:56:28,901 - lightrag - INFO - Chunk 1 of 1 extracted 11 Ent + 11 Rel chunk-ab56886aedd2609fb1b143661a265331
+2025-10-14 13:56:28,904 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:56:28,907 - lightrag - INFO - Phase 1: Processing 11 entities from doc-ab56886aedd2609fb1b143661a265331 (async: 8)
+2025-10-14 13:56:32,025 - lightrag - INFO - Merged: `Aws` | 1+1
+2025-10-14 13:56:33,209 - lightrag - INFO - Phase 2: Processing 11 relations from doc-ab56886aedd2609fb1b143661a265331 (async: 8)
+2025-10-14 13:56:37,756 - lightrag - INFO - Phase 3: Updating final 11(11+0) entities and  11 relations from doc-ab56886aedd2609fb1b143661a265331
+2025-10-14 13:56:37,757 - lightrag - INFO - Completed merging: 11 entities, 0 extra entities, 11 relations
+2025-10-14 13:56:37,801 - lightrag - INFO - [_] Writing graph with 81 nodes, 79 edges
+2025-10-14 13:56:37,819 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 13:56:37,822 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 13:56:37,823 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:56:42,844 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:56:42,845 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:56:42,846 - lightrag - INFO - Processing d-id: doc-656415e2b2f60d2b6c5683921624c909
+2025-10-14 13:56:51,089 - lightrag - INFO -  == LLM cache == saving: default:extract:96fdb6b23357f2bededde6e0dee97623
+2025-10-14 13:57:03,341 - lightrag - INFO -  == LLM cache == saving: default:extract:a43064c98bfcf29ecc40869ca5187cff
+2025-10-14 13:57:03,344 - lightrag - INFO - Chunk 1 of 1 extracted 15 Ent + 11 Rel chunk-656415e2b2f60d2b6c5683921624c909
+2025-10-14 13:57:03,345 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:57:03,348 - lightrag - INFO - Phase 1: Processing 15 entities from doc-656415e2b2f60d2b6c5683921624c909 (async: 8)
+2025-10-14 13:57:09,193 - lightrag - INFO - Phase 2: Processing 11 relations from doc-656415e2b2f60d2b6c5683921624c909 (async: 8)
+2025-10-14 13:57:13,513 - lightrag - INFO - Phase 3: Updating final 15(15+0) entities and  11 relations from doc-656415e2b2f60d2b6c5683921624c909
+2025-10-14 13:57:13,514 - lightrag - INFO - Completed merging: 15 entities, 0 extra entities, 11 relations
+2025-10-14 13:57:13,552 - lightrag - INFO - [_] Writing graph with 96 nodes, 90 edges
+2025-10-14 13:57:13,565 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 13:57:13,566 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 13:57:13,567 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:57:18,589 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:57:18,591 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:57:18,594 - lightrag - INFO - Processing d-id: doc-a61a5a5c79dcbe1d1869af312e7f963a
+2025-10-14 13:57:31,719 - lightrag - INFO -  == LLM cache == saving: default:extract:8a2a7efc6c7ecbd2986dab3910e559c0
+2025-10-14 13:57:42,344 - lightrag - INFO -  == LLM cache == saving: default:extract:ce7374904c10186b1785cc04402e1df7
+2025-10-14 13:57:42,350 - lightrag - INFO - Chunk 1 of 1 extracted 20 Ent + 22 Rel chunk-a61a5a5c79dcbe1d1869af312e7f963a
+2025-10-14 13:57:42,352 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:57:42,352 - lightrag - INFO - Phase 1: Processing 20 entities from doc-a61a5a5c79dcbe1d1869af312e7f963a (async: 8)
+2025-10-14 13:57:42,353 - lightrag - INFO - Merged: `S3 Glacier Flexible Retrieval` | 1+1
+2025-10-14 13:57:42,354 - lightrag - INFO - Merged: `S3 Glacier Deep Archive` | 1+1
+2025-10-14 13:57:42,355 - lightrag - INFO - Merged: `S3` | 1+1
+2025-10-14 13:57:45,488 - lightrag - INFO - Merged: `AWS` | 1+1
+2025-10-14 13:57:50,261 - lightrag - INFO - Phase 2: Processing 21 relations from doc-a61a5a5c79dcbe1d1869af312e7f963a (async: 8)
+2025-10-14 13:57:59,672 - lightrag - INFO - Phase 3: Updating final 22(20+2) entities and  21 relations from doc-a61a5a5c79dcbe1d1869af312e7f963a
+2025-10-14 13:57:59,673 - lightrag - INFO - Completed merging: 20 entities, 2 extra entities, 21 relations
+2025-10-14 13:57:59,710 - lightrag - INFO - [_] Writing graph with 114 nodes, 111 edges
+2025-10-14 13:57:59,727 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 13:57:59,727 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 13:57:59,728 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:58:04,724 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:58:04,725 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:58:04,727 - lightrag - INFO - Processing d-id: doc-768cfd760c71ef56a31b695530b0dcd4
+2025-10-14 13:58:13,175 - lightrag - INFO -  == LLM cache == saving: default:extract:45d52eb877f097fddf58d88840002f22
+2025-10-14 13:58:22,891 - lightrag - INFO -  == LLM cache == saving: default:extract:d69f8198e70997d8edb63cabeb8fe87e
+2025-10-14 13:58:22,898 - lightrag - INFO - Chunk 1 of 1 extracted 18 Ent + 20 Rel chunk-768cfd760c71ef56a31b695530b0dcd4
+2025-10-14 13:58:22,900 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:58:22,901 - lightrag - INFO - Phase 1: Processing 18 entities from doc-768cfd760c71ef56a31b695530b0dcd4 (async: 8)
+2025-10-14 13:58:22,903 - lightrag - INFO - Merged: `Amazon S3` | 1+1
+2025-10-14 13:58:29,184 - lightrag - INFO - Merged: `AWS` | 2+1
+2025-10-14 13:58:29,950 - lightrag - INFO - Phase 2: Processing 19 relations from doc-768cfd760c71ef56a31b695530b0dcd4 (async: 8)
+2025-10-14 13:58:37,698 - lightrag - INFO - Phase 3: Updating final 19(18+1) entities and  19 relations from doc-768cfd760c71ef56a31b695530b0dcd4
+2025-10-14 13:58:37,699 - lightrag - INFO - Completed merging: 18 entities, 1 extra entities, 19 relations
+2025-10-14 13:58:37,750 - lightrag - INFO - [_] Writing graph with 131 nodes, 130 edges
+2025-10-14 13:58:37,766 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 13:58:37,767 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 13:58:37,768 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:58:42,785 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:58:42,786 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:58:42,787 - lightrag - INFO - Processing d-id: doc-36cad5dd10b69521fe16f207272a82aa
+2025-10-14 13:58:54,937 - lightrag - INFO -  == LLM cache == saving: default:extract:76b0bc0f57f2c4ff9b19564a7158dfdd
+2025-10-14 13:59:07,281 - lightrag - INFO -  == LLM cache == saving: default:extract:92949516ee9d21dc63ce914c72726016
+2025-10-14 13:59:07,290 - lightrag - INFO - Chunk 1 of 1 extracted 35 Ent + 27 Rel chunk-36cad5dd10b69521fe16f207272a82aa
+2025-10-14 13:59:07,292 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:59:07,293 - lightrag - INFO - Phase 1: Processing 35 entities from doc-36cad5dd10b69521fe16f207272a82aa (async: 8)
+2025-10-14 13:59:07,295 - lightrag - INFO - Merged: `Kinesis` | 1+1
+2025-10-14 13:59:10,479 - lightrag - INFO - Merged: `Lambda` | 1+1
+2025-10-14 13:59:16,717 - lightrag - INFO - Merged: `Aws` | 2+1
+2025-10-14 13:59:20,958 - lightrag - INFO - Phase 2: Processing 27 relations from doc-36cad5dd10b69521fe16f207272a82aa (async: 8)
+2025-10-14 13:59:31,473 - lightrag - INFO - Phase 3: Updating final 35(35+0) entities and  27 relations from doc-36cad5dd10b69521fe16f207272a82aa
+2025-10-14 13:59:31,474 - lightrag - INFO - Completed merging: 35 entities, 0 extra entities, 27 relations
+2025-10-14 13:59:31,524 - lightrag - INFO - [_] Writing graph with 163 nodes, 157 edges
+2025-10-14 13:59:31,542 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 13:59:31,543 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 13:59:31,544 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 13:59:36,563 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 13:59:36,564 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 13:59:36,566 - lightrag - INFO - Processing d-id: doc-57175205515de3d478a4bf0384dd5e28
+2025-10-14 13:59:45,290 - lightrag - INFO -  == LLM cache == saving: default:extract:0797706b240594db43348ea6861bb336
+2025-10-14 13:59:55,037 - lightrag - INFO -  == LLM cache == saving: default:extract:c75b053359afd3efa90381677728793e
+2025-10-14 13:59:55,044 - lightrag - INFO - Chunk 1 of 1 extracted 17 Ent + 20 Rel chunk-57175205515de3d478a4bf0384dd5e28
+2025-10-14 13:59:55,047 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 13:59:55,048 - lightrag - INFO - Phase 1: Processing 17 entities from doc-57175205515de3d478a4bf0384dd5e28 (async: 8)
+2025-10-14 13:59:55,049 - lightrag - INFO - Merged: `Redshift` | 1+1
+2025-10-14 13:59:55,054 - lightrag - INFO - Merged: `Amazon S3` | 2+1
+2025-10-14 13:59:58,005 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Redshift Serverless: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:59:58,008 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Aurora MySQL: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:59:58,010 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for RDS PostgreSQL: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-14 13:59:58,012 - lightrag - WARNING - VDB entity_upsert attempt 1 failed for Amazon S3: could not broadcast input array from shape (0,) into shape (768,), retrying...
+2025-10-14 14:00:03,085 - lightrag - INFO - Phase 2: Processing 20 relations from doc-57175205515de3d478a4bf0384dd5e28 (async: 8)
+2025-10-14 14:00:10,888 - lightrag - INFO - Phase 3: Updating final 17(17+0) entities and  20 relations from doc-57175205515de3d478a4bf0384dd5e28
+2025-10-14 14:00:10,889 - lightrag - INFO - Completed merging: 17 entities, 0 extra entities, 20 relations
+2025-10-14 14:00:10,948 - lightrag - INFO - [_] Writing graph with 178 nodes, 177 edges
+2025-10-14 14:00:10,973 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 14:00:10,974 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 14:00:10,975 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 14:00:15,984 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 14:00:15,984 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 14:00:15,985 - lightrag - INFO - Processing d-id: doc-ed0af09936b8252a98a0929bc900f7b2
+2025-10-14 14:00:22,013 - lightrag - INFO -  == LLM cache == saving: default:extract:fe67da6163698aaa15989a08c83a5dee
+2025-10-14 14:00:28,244 - lightrag - INFO -  == LLM cache == saving: default:extract:73b4061c2ae6041951f8a2c62c876aec
+2025-10-14 14:00:28,249 - lightrag - INFO - Chunk 1 of 1 extracted 18 Ent + 18 Rel chunk-ed0af09936b8252a98a0929bc900f7b2
+2025-10-14 14:00:28,250 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 14:00:28,251 - lightrag - INFO - Phase 1: Processing 18 entities from doc-ed0af09936b8252a98a0929bc900f7b2 (async: 8)
+2025-10-14 14:00:28,252 - lightrag - INFO - Merged: `Redshift` | 2+1
+2025-10-14 14:00:31,417 - lightrag - INFO - Merged: `Apache Flink` | 1+1
+2025-10-14 14:00:34,496 - lightrag - INFO - Merged: `Amazon Ec2` | 1+1
+2025-10-14 14:00:35,288 - lightrag - INFO - Phase 2: Processing 16 relations from doc-ed0af09936b8252a98a0929bc900f7b2 (async: 8)
+2025-10-14 14:00:41,527 - lightrag - INFO - Phase 3: Updating final 18(18+0) entities and  16 relations from doc-ed0af09936b8252a98a0929bc900f7b2
+2025-10-14 14:00:41,528 - lightrag - INFO - Completed merging: 18 entities, 0 extra entities, 16 relations
+2025-10-14 14:00:41,594 - lightrag - INFO - [_] Writing graph with 193 nodes, 193 edges
+2025-10-14 14:00:41,615 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 14:00:41,615 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 14:00:41,616 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 14:00:46,639 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 14:00:46,640 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 14:00:46,641 - lightrag - INFO - Processing d-id: doc-fdf7843266349d2e7572aa5a038d7a1e
+2025-10-14 14:00:55,476 - lightrag - INFO -  == LLM cache == saving: default:extract:b0a10051de995c8ac5fc87a9528de6d3
+2025-10-14 14:01:06,461 - lightrag - INFO -  == LLM cache == saving: default:extract:b48a86e5df4c55fcfb48040ea6ed747d
+2025-10-14 14:01:06,466 - lightrag - INFO - Chunk 1 of 1 extracted 28 Ent + 24 Rel chunk-fdf7843266349d2e7572aa5a038d7a1e
+2025-10-14 14:01:06,468 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 14:01:06,469 - lightrag - INFO - Phase 1: Processing 28 entities from doc-fdf7843266349d2e7572aa5a038d7a1e (async: 8)
+2025-10-14 14:01:06,470 - lightrag - INFO - Merged: `Apache Spark` | 1+1
+2025-10-14 14:01:06,471 - lightrag - INFO - Merged: `AWS` | 3+1
+2025-10-14 14:01:09,612 - lightrag - INFO - Merged: `Amazon S3` | 3+1
+2025-10-14 14:01:12,712 - lightrag - INFO - Merged: `Aws` | 3+1
+2025-10-14 14:01:17,750 - lightrag - INFO - Phase 2: Processing 24 relations from doc-fdf7843266349d2e7572aa5a038d7a1e (async: 8)
+2025-10-14 14:01:27,121 - lightrag - INFO - Phase 3: Updating final 28(28+0) entities and  24 relations from doc-fdf7843266349d2e7572aa5a038d7a1e
+2025-10-14 14:01:27,122 - lightrag - INFO - Completed merging: 28 entities, 0 extra entities, 24 relations
+2025-10-14 14:01:27,219 - lightrag - INFO - [_] Writing graph with 217 nodes, 217 edges
+2025-10-14 14:01:27,243 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 14:01:27,245 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 14:01:27,246 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 14:01:32,271 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 14:01:32,272 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 14:01:32,273 - lightrag - INFO - Processing d-id: doc-ecfb194f6500e071b1be7ed8afaacb0d
+2025-10-14 14:01:39,876 - lightrag - INFO -  == LLM cache == saving: default:extract:d5b0bf90acdaa8508858dd3ba39c3368
+2025-10-14 14:01:46,860 - lightrag - INFO -  == LLM cache == saving: default:extract:5d577f5c1522a2e6c5bb19fa8f21c397
+2025-10-14 14:01:46,872 - lightrag - INFO - Chunk 1 of 1 extracted 14 Ent + 12 Rel chunk-ecfb194f6500e071b1be7ed8afaacb0d
+2025-10-14 14:01:46,874 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 14:01:46,874 - lightrag - INFO - Phase 1: Processing 14 entities from doc-ecfb194f6500e071b1be7ed8afaacb0d (async: 8)
+2025-10-14 14:01:46,875 - lightrag - INFO - Merged: `Emr` | 1+1
+2025-10-14 14:01:49,990 - lightrag - INFO - Merged: `Amazon Cloudwatch` | 1+1
+2025-10-14 14:01:52,354 - lightrag - INFO - Phase 2: Processing 12 relations from doc-ecfb194f6500e071b1be7ed8afaacb0d (async: 8)
+2025-10-14 14:01:56,989 - lightrag - INFO - Phase 3: Updating final 14(14+0) entities and  12 relations from doc-ecfb194f6500e071b1be7ed8afaacb0d
+2025-10-14 14:01:56,989 - lightrag - INFO - Completed merging: 14 entities, 0 extra entities, 12 relations
+2025-10-14 14:01:57,060 - lightrag - INFO - [_] Writing graph with 229 nodes, 229 edges
+2025-10-14 14:01:57,078 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 14:01:57,078 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 14:01:57,078 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 14:02:02,109 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 14:02:02,110 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 14:02:02,111 - lightrag - INFO - Processing d-id: doc-18d48509315e9934d671a4adfc0176f3
+2025-10-14 14:02:09,679 - lightrag - INFO -  == LLM cache == saving: default:extract:1b172a7ad55986da683bc9f263d714d5
+2025-10-14 14:02:20,571 - lightrag - INFO -  == LLM cache == saving: default:extract:b9aac57d31e13ecb14df22e91e097e44
+2025-10-14 14:02:20,575 - lightrag - INFO - Chunk 1 of 1 extracted 11 Ent + 14 Rel chunk-18d48509315e9934d671a4adfc0176f3
+2025-10-14 14:02:20,577 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 14:02:20,577 - lightrag - INFO - Phase 1: Processing 11 entities from doc-18d48509315e9934d671a4adfc0176f3 (async: 8)
+2025-10-14 14:02:23,699 - lightrag - INFO - Merged: `Organizations` | 1+1
+2025-10-14 14:02:24,849 - lightrag - INFO - Phase 2: Processing 14 relations from doc-18d48509315e9934d671a4adfc0176f3 (async: 8)
+2025-10-14 14:02:30,372 - lightrag - INFO - Phase 3: Updating final 11(11+0) entities and  14 relations from doc-18d48509315e9934d671a4adfc0176f3
+2025-10-14 14:02:30,373 - lightrag - INFO - Completed merging: 11 entities, 0 extra entities, 14 relations
+2025-10-14 14:02:30,455 - lightrag - INFO - [_] Writing graph with 239 nodes, 243 edges
+2025-10-14 14:02:30,481 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 14:02:30,482 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 14:02:30,482 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 14:02:30,484 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 14:24:27,308 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-14 14:24:27,470 - lightrag - INFO - [_] Process 33152 KV load full_docs with 14 records
+2025-10-14 14:24:27,498 - lightrag - INFO - [_] Process 33152 KV load text_chunks with 14 records
+2025-10-14 14:24:27,529 - lightrag - INFO - [_] Process 33152 KV load full_entities with 14 records
+2025-10-14 14:24:27,552 - lightrag - INFO - [_] Process 33152 KV load full_relations with 14 records
+2025-10-14 14:24:27,593 - lightrag - INFO - [_] Process 33152 KV load llm_response_cache with 27 records
+2025-10-14 14:24:27,632 - lightrag - INFO - [_] Process 33152 doc status load doc_status with 14 records
+2025-10-14 14:24:54,589 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 14:24:58,048 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-14 14:24:58,073 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 14:24:58,084 - lightrag - INFO - Final context: 14 chunks
+2025-10-14 14:24:58,086 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 14:25:00,474 - lightrag - INFO -  == LLM cache == saving: naive:query:6754a6acb056831bb7b450395aa19b59
+2025-10-14 14:28:40,048 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-14 14:28:40,052 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-14 14:28:40,064 - lightrag - INFO - Final context: 14 chunks
+2025-10-14 14:28:45,545 - lightrag - INFO -  == LLM cache == saving: naive:query:8e060a0d3e0176d18ca22184458c4296
+2025-10-14 14:28:45,578 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-14 14:28:45,607 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 14:28:45,608 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 14:28:45,609 - lightrag - INFO - Processing d-id: doc-c84068e5d61aa7380c447217bad95553
+2025-10-14 14:28:45,612 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 14:28:46,190 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 14:28:57,450 - lightrag - INFO -  == LLM cache == saving: default:extract:cd0f288361c4625a64c00a218e9be19b
+2025-10-14 14:29:06,831 - lightrag - INFO -  == LLM cache == saving: default:extract:e3b47f16ebd66d34fef8a68112ce3c86
+2025-10-14 14:29:06,837 - lightrag - INFO - Chunk 1 of 1 extracted 39 Ent + 32 Rel chunk-c84068e5d61aa7380c447217bad95553
+2025-10-14 14:29:06,842 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 14:29:06,844 - lightrag - INFO - Phase 1: Processing 39 entities from doc-c84068e5d61aa7380c447217bad95553 (async: 8)
+2025-10-14 14:29:35,121 - lightrag - INFO - Phase 2: Processing 32 relations from doc-c84068e5d61aa7380c447217bad95553 (async: 8)
+2025-10-14 14:29:50,480 - lightrag - INFO - Phase 3: Updating final 39(39+0) entities and  32 relations from doc-c84068e5d61aa7380c447217bad95553
+2025-10-14 14:29:50,481 - lightrag - INFO - Completed merging: 39 entities, 0 extra entities, 32 relations
+2025-10-14 14:29:50,509 - lightrag - INFO - [_] Writing graph with 39 nodes, 32 edges
+2025-10-14 14:29:50,515 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 14:29:50,516 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 14:29:50,517 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 14:29:50,664 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 13:24:17,066 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 13:24:17,158 - lightrag - INFO - [_] Process 42800 KV load full_docs with 14 records
+2025-10-16 13:24:17,183 - lightrag - INFO - [_] Process 42800 KV load text_chunks with 14 records
+2025-10-16 13:24:17,214 - lightrag - INFO - [_] Process 42800 KV load full_entities with 14 records
+2025-10-16 13:24:17,246 - lightrag - INFO - [_] Process 42800 KV load full_relations with 14 records
+2025-10-16 13:24:17,301 - lightrag - INFO - [_] Process 42800 KV load llm_response_cache with 29 records
+2025-10-16 13:24:17,338 - lightrag - INFO - [_] Process 42800 doc status load doc_status with 14 records
+2025-10-16 13:24:30,845 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 13:24:47,403 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:3310d5c637f5f7cbf4d2676ab0a72ca9
+2025-10-16 13:24:47,762 - lightrag - INFO - Query nodes: AWS, EMR, Amazon Web Services, Elastic MapReduce, Big data processing (top_k:60, cosine:0.2)
+2025-10-16 13:24:47,764 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 13:24:48,221 - lightrag - INFO - Local query: 60 entites, 132 relations
+2025-10-16 13:24:48,222 - lightrag - INFO - Query edges: AWS EMR, Definition, Cloud service (top_k:60, cosine:0.2)
+2025-10-16 13:24:48,584 - lightrag - INFO - Global query: 63 entites, 60 relations
+2025-10-16 13:24:48,586 - lightrag - INFO - Raw search results: 91 entities, 139 relations, 0 vector chunks
+2025-10-16 13:24:48,601 - lightrag - INFO - After truncation: 91 entities, 139 relations
+2025-10-16 13:24:48,609 - lightrag - INFO - Selecting 13 from 13 entity-related chunks by vector similarity
+2025-10-16 13:24:48,611 - lightrag - INFO - Find no additional relations-related chunks from 139 relations
+2025-10-16 13:24:48,611 - lightrag - INFO - Round-robin merged chunks: 13 -> 13 (deduplicated 0)
+2025-10-16 13:24:48,629 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 13:24:48,638 - lightrag - INFO - Final context: 91 entities, 139 relations, 13 chunks
+2025-10-16 13:24:48,639 - lightrag - INFO - Final chunks S+F/O: E26/1 E11/2 E18/3 E10/4 E6/5 E6/6 E6/7 E8/8 E3/9 E3/10 E8/11 E3/12 E2/13
+2025-10-16 13:25:03,768 - lightrag - INFO -  == LLM cache == saving: hybrid:query:55a99f65816c4f6012051e87d0e3fe1f
+2025-10-16 13:26:01,031 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:e21160f31799254c3ae13d6589472c71
+2025-10-16 13:26:01,383 - lightrag - INFO - Query nodes: Big data processing, Apache Spark, Hadoop, Data analytics, ETL (top_k:60, cosine:0.2)
+2025-10-16 13:26:01,811 - lightrag - INFO - Local query: 60 entites, 100 relations
+2025-10-16 13:26:01,812 - lightrag - INFO - Query edges: AWS EMR, Use cases (top_k:60, cosine:0.2)
+2025-10-16 13:26:02,185 - lightrag - INFO - Global query: 66 entites, 60 relations
+2025-10-16 13:26:02,186 - lightrag - INFO - Raw search results: 90 entities, 108 relations, 0 vector chunks
+2025-10-16 13:26:02,203 - lightrag - INFO - After truncation: 90 entities, 108 relations
+2025-10-16 13:26:02,209 - lightrag - INFO - Selecting 12 from 12 entity-related chunks by vector similarity
+2025-10-16 13:26:02,211 - lightrag - INFO - Find no additional relations-related chunks from 108 relations
+2025-10-16 13:26:02,212 - lightrag - INFO - Round-robin merged chunks: 12 -> 12 (deduplicated 0)
+2025-10-16 13:26:02,227 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 13:26:02,238 - lightrag - INFO - Final context: 90 entities, 108 relations, 12 chunks
+2025-10-16 13:26:02,240 - lightrag - INFO - Final chunks S+F/O: E12/1 E26/2 E18/3 E17/4 E5/5 E9/6 E2/7 E2/8 E6/9 E5/10 E1/11 E6/12
+2025-10-16 13:26:10,503 - lightrag - INFO -  == LLM cache == saving: hybrid:query:1f93b88202d643231803bbbf5baa6d57
+2025-10-16 13:26:10,525 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 13:26:10,539 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 13:26:10,540 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 13:26:10,541 - lightrag - INFO - Processing d-id: doc-b6e43e33d54f0f140ed8f12aa277d2f6
+2025-10-16 13:26:10,544 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 13:26:10,906 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 13:26:54,653 - lightrag - INFO -  == LLM cache == saving: default:extract:3119ff1bee4c1a07179137be7713be93
+2025-10-16 13:27:34,208 - lightrag - INFO -  == LLM cache == saving: default:extract:ad1d8e1975b6b558bff1559870eb543b
+2025-10-16 13:27:34,214 - lightrag - INFO - Chunk 1 of 1 extracted 26 Ent + 25 Rel chunk-b6e43e33d54f0f140ed8f12aa277d2f6
+2025-10-16 13:27:34,216 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 13:27:34,217 - lightrag - INFO - Phase 1: Processing 26 entities from doc-b6e43e33d54f0f140ed8f12aa277d2f6 (async: 8)
+2025-10-16 13:27:44,446 - lightrag - INFO - Phase 2: Processing 25 relations from doc-b6e43e33d54f0f140ed8f12aa277d2f6 (async: 8)
+2025-10-16 13:27:54,218 - lightrag - INFO - Phase 3: Updating final 26(26+0) entities and  25 relations from doc-b6e43e33d54f0f140ed8f12aa277d2f6
+2025-10-16 13:27:54,220 - lightrag - INFO - Completed merging: 26 entities, 0 extra entities, 25 relations
+2025-10-16 13:27:54,249 - lightrag - INFO - [_] Writing graph with 26 nodes, 25 edges
+2025-10-16 13:27:54,255 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 13:27:54,256 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 13:27:54,256 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 13:27:54,822 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 13:29:38,334 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:16e5b02b76ccab090b01feed92f107be
+2025-10-16 13:29:38,674 - lightrag - INFO - Query nodes: AWS, Data archiving, Storage classes, Data retrieval, Vaults (top_k:60, cosine:0.2)
+2025-10-16 13:29:39,127 - lightrag - INFO - [_] Process 42800 reloading entities due to update by another process
+2025-10-16 13:29:39,139 - lightrag - INFO - [_] Process 42800 reloading graph ./knowledge_base\graph_chunk_entity_relation.graphml due to modifications by another process
+2025-10-16 13:29:39,160 - lightrag - INFO - Local query: 60 entites, 101 relations
+2025-10-16 13:29:39,161 - lightrag - INFO - Query edges: S3 Glacier, Detailed explanation, Cloud storage (top_k:60, cosine:0.2)
+2025-10-16 13:29:39,508 - lightrag - INFO - [_] Process 42800 reloading relationships due to update by another process
+2025-10-16 13:29:39,520 - lightrag - INFO - Global query: 69 entites, 60 relations
+2025-10-16 13:29:39,522 - lightrag - INFO - Raw search results: 87 entities, 111 relations, 0 vector chunks
+2025-10-16 13:29:39,546 - lightrag - INFO - After truncation: 87 entities, 111 relations
+2025-10-16 13:29:39,549 - lightrag - INFO - [_] Process 42800 reloading chunks due to update by another process
+2025-10-16 13:29:39,558 - lightrag - INFO - Selecting 14 from 14 entity-related chunks by vector similarity
+2025-10-16 13:29:39,559 - lightrag - INFO - Find no additional relations-related chunks from 111 relations
+2025-10-16 13:29:39,560 - lightrag - INFO - Round-robin merged chunks: 14 -> 14 (deduplicated 0)
+2025-10-16 13:29:39,576 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 13:29:39,585 - lightrag - INFO - Final context: 87 entities, 111 relations, 14 chunks
+2025-10-16 13:29:39,586 - lightrag - INFO - Final chunks S+F/O: E15/1 E13/2 E4/3 E7/4 E6/5 E6/6 E13/7 E9/8 E7/9 E8/10 E7/11 E6/12 E1/13 E4/14
+2025-10-16 13:29:46,904 - lightrag - INFO -  == LLM cache == saving: hybrid:query:c6686ad90ba97a990119b4f4c5ddb1aa
+2025-10-16 13:29:46,927 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 13:29:46,938 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 13:29:46,938 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 13:29:46,939 - lightrag - INFO - Processing d-id: doc-3187c213e5cac3a97acada0568aff8e3
+2025-10-16 13:29:46,944 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 13:29:47,435 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 13:30:49,842 - lightrag - INFO -  == LLM cache == saving: default:extract:628ae59d810b6bda3c730eead23cc359
+2025-10-16 13:32:16,706 - lightrag - INFO -  == LLM cache == saving: default:extract:4905f06891e0d97b590d4f1718c53c2c
+2025-10-16 13:32:16,727 - lightrag - INFO - Chunk 1 of 1 extracted 56 Ent + 65 Rel chunk-3187c213e5cac3a97acada0568aff8e3
+2025-10-16 13:32:16,733 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 13:32:16,733 - lightrag - INFO - Phase 1: Processing 56 entities from doc-3187c213e5cac3a97acada0568aff8e3 (async: 8)
+2025-10-16 13:32:38,653 - lightrag - INFO - Phase 2: Processing 65 relations from doc-3187c213e5cac3a97acada0568aff8e3 (async: 8)
+2025-10-16 13:33:03,128 - lightrag - INFO - Phase 3: Updating final 57(56+1) entities and  65 relations from doc-3187c213e5cac3a97acada0568aff8e3
+2025-10-16 13:33:03,131 - lightrag - INFO - Completed merging: 56 entities, 1 extra entities, 65 relations
+2025-10-16 13:33:03,176 - lightrag - INFO - [_] Writing graph with 57 nodes, 65 edges
+2025-10-16 13:33:03,187 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 13:33:03,188 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 13:33:03,190 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 13:33:03,335 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 13:37:18,050 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 13:37:18,075 - lightrag - INFO - [_] Process 25844 KV load full_docs with 14 records
+2025-10-16 13:37:18,076 - lightrag - INFO - [_] Process 25844 KV load text_chunks with 14 records
+2025-10-16 13:37:18,079 - lightrag - INFO - [_] Process 25844 KV load full_entities with 14 records
+2025-10-16 13:37:18,079 - lightrag - INFO - [_] Process 25844 KV load full_relations with 14 records
+2025-10-16 13:37:18,132 - lightrag - INFO - [_] Process 25844 KV load llm_response_cache with 37 records
+2025-10-16 13:37:18,135 - lightrag - INFO - [_] Process 25844 doc status load doc_status with 14 records
+2025-10-16 13:37:35,842 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 13:37:52,848 - lightrag - INFO -  == LLM cache == saving: mix:keywords:ec27a37ab20ae6236fa267da340cb1b9
+2025-10-16 13:37:53,207 - lightrag - INFO - Query nodes: AWS, Amazon S3, Storage class, Cold storage, Data retrieval (top_k:60, cosine:0.2)
+2025-10-16 13:37:53,208 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 13:37:53,614 - lightrag - INFO - Local query: 60 entites, 128 relations
+2025-10-16 13:37:53,616 - lightrag - INFO - Query edges: S3 Glacier, Cloud storage, Data archiving (top_k:60, cosine:0.2)
+2025-10-16 13:37:53,991 - lightrag - INFO - Global query: 70 entites, 60 relations
+2025-10-16 13:37:53,993 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 13:37:53,994 - lightrag - INFO - Raw search results: 86 entities, 135 relations, 14 vector chunks
+2025-10-16 13:37:54,011 - lightrag - INFO - After truncation: 86 entities, 135 relations
+2025-10-16 13:37:54,018 - lightrag - INFO - Selecting 14 from 14 entity-related chunks by vector similarity
+2025-10-16 13:37:54,019 - lightrag - INFO - Find no additional relations-related chunks from 135 relations
+2025-10-16 13:37:54,020 - lightrag - INFO - Round-robin merged chunks: 28 -> 14 (deduplicated 14)
+2025-10-16 13:37:54,038 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 13:37:54,049 - lightrag - INFO - Final context: 86 entities, 135 relations, 14 chunks
+2025-10-16 13:37:54,051 - lightrag - INFO - Final chunks S+F/O: E15/1 E15/2 E4/3 E8/4 E6/5 E5/6 E11/7 E11/8 E7/9 E9/10 E5/11 E4/12 E1/13 E5/14
+2025-10-16 13:38:03,852 - lightrag - INFO -  == LLM cache == saving: mix:query:15c0ba593f245e65cd631963e978e2a0
+2025-10-16 13:38:03,872 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 13:38:03,880 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 13:38:03,880 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 13:38:03,880 - lightrag - INFO - Processing d-id: doc-7da3f86ac837349306309c3533bd8d74
+2025-10-16 13:38:03,883 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 13:38:04,396 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 13:38:51,745 - lightrag - INFO -  == LLM cache == saving: default:extract:1aef93a73c224c747167a0d6c206c814
+2025-10-16 13:40:09,366 - lightrag - INFO -  == LLM cache == saving: default:extract:05a7d3337dfe0643c81e9661d08eb059
+2025-10-16 13:40:09,382 - lightrag - INFO - Chunk 1 of 1 extracted 45 Ent + 51 Rel chunk-7da3f86ac837349306309c3533bd8d74
+2025-10-16 13:40:09,385 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 13:40:09,386 - lightrag - INFO - Phase 1: Processing 45 entities from doc-7da3f86ac837349306309c3533bd8d74 (async: 8)
+2025-10-16 13:40:26,904 - lightrag - INFO - Phase 2: Processing 49 relations from doc-7da3f86ac837349306309c3533bd8d74 (async: 8)
+2025-10-16 13:40:45,712 - lightrag - INFO - Phase 3: Updating final 45(45+0) entities and  49 relations from doc-7da3f86ac837349306309c3533bd8d74
+2025-10-16 13:40:45,713 - lightrag - INFO - Completed merging: 45 entities, 0 extra entities, 49 relations
+2025-10-16 13:40:45,750 - lightrag - INFO - [_] Writing graph with 45 nodes, 49 edges
+2025-10-16 13:40:45,760 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 13:40:45,761 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 13:40:45,762 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 13:40:45,894 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 13:41:57,605 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 13:41:57,627 - lightrag - INFO - [_] Process 44892 KV load full_docs with 14 records
+2025-10-16 13:41:57,629 - lightrag - INFO - [_] Process 44892 KV load text_chunks with 14 records
+2025-10-16 13:41:57,630 - lightrag - INFO - [_] Process 44892 KV load full_entities with 14 records
+2025-10-16 13:41:57,632 - lightrag - INFO - [_] Process 44892 KV load full_relations with 14 records
+2025-10-16 13:41:57,676 - lightrag - INFO - [_] Process 44892 KV load llm_response_cache with 39 records
+2025-10-16 13:41:57,678 - lightrag - INFO - [_] Process 44892 doc status load doc_status with 14 records
+2025-10-16 13:42:09,841 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 13:42:10,240 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 13:42:10,260 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 13:42:10,271 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 13:42:10,274 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 13:42:13,088 - lightrag - INFO -  == LLM cache == saving: naive:query:c88a3273caecb15860a079b53a7d5d17
+2025-10-16 13:42:13,117 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 13:42:13,133 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 13:42:13,135 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 13:42:13,135 - lightrag - INFO - Processing d-id: doc-ee33c6f2d4e208e2abe23f9c3a176f8d
+2025-10-16 13:42:13,141 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 13:42:13,628 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 13:42:19,894 - lightrag - INFO -  == LLM cache == saving: default:extract:b5eb33b6fe49b17978e8f2a639df416f
+2025-10-16 13:42:27,040 - lightrag - INFO -  == LLM cache == saving: default:extract:c05726476874b06cf7fd5d4a8aa4ddad
+2025-10-16 13:42:27,049 - lightrag - INFO - Chunk 1 of 1 extracted 29 Ent + 31 Rel chunk-ee33c6f2d4e208e2abe23f9c3a176f8d
+2025-10-16 13:42:27,052 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 13:42:27,053 - lightrag - INFO - Phase 1: Processing 29 entities from doc-ee33c6f2d4e208e2abe23f9c3a176f8d (async: 8)
+2025-10-16 13:42:38,350 - lightrag - INFO - Phase 2: Processing 31 relations from doc-ee33c6f2d4e208e2abe23f9c3a176f8d (async: 8)
+2025-10-16 13:42:51,540 - lightrag - INFO - Phase 3: Updating final 32(29+3) entities and  31 relations from doc-ee33c6f2d4e208e2abe23f9c3a176f8d
+2025-10-16 13:42:51,540 - lightrag - INFO - Completed merging: 29 entities, 3 extra entities, 31 relations
+2025-10-16 13:42:51,566 - lightrag - INFO - [_] Writing graph with 32 nodes, 31 edges
+2025-10-16 13:42:51,572 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 13:42:51,572 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 13:42:51,573 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 13:42:51,697 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 13:59:42,206 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 13:59:42,225 - lightrag - INFO - [_] Process 44684 KV load full_docs with 14 records
+2025-10-16 13:59:42,226 - lightrag - INFO - [_] Process 44684 KV load text_chunks with 14 records
+2025-10-16 13:59:42,227 - lightrag - INFO - [_] Process 44684 KV load full_entities with 14 records
+2025-10-16 13:59:42,228 - lightrag - INFO - [_] Process 44684 KV load full_relations with 14 records
+2025-10-16 13:59:42,273 - lightrag - INFO - [_] Process 44684 KV load llm_response_cache with 40 records
+2025-10-16 13:59:42,275 - lightrag - INFO - [_] Process 44684 doc status load doc_status with 14 records
+2025-10-16 14:00:06,758 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:00:08,340 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:ed380bb0a09ec832965f1d4902cd76c9
+2025-10-16 14:00:08,713 - lightrag - INFO - Query nodes: Amazon EMR, Big data processing, Data analytics, Machine learning, ETL (top_k:60, cosine:0.2)
+2025-10-16 14:00:08,713 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:00:09,132 - lightrag - INFO - Local query: 60 entites, 113 relations
+2025-10-16 14:00:09,133 - lightrag - INFO - Query edges: AWS EMR, Use cases (top_k:60, cosine:0.2)
+2025-10-16 14:00:09,519 - lightrag - INFO - Global query: 66 entites, 60 relations
+2025-10-16 14:00:09,520 - lightrag - INFO - Raw search results: 88 entities, 122 relations, 0 vector chunks
+2025-10-16 14:00:09,534 - lightrag - INFO - After truncation: 88 entities, 122 relations
+2025-10-16 14:00:09,538 - lightrag - INFO - Selecting 13 from 13 entity-related chunks by vector similarity
+2025-10-16 14:00:09,540 - lightrag - INFO - Find no additional relations-related chunks from 122 relations
+2025-10-16 14:00:09,540 - lightrag - INFO - Round-robin merged chunks: 13 -> 13 (deduplicated 0)
+2025-10-16 14:00:09,551 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 14:00:09,558 - lightrag - INFO - Final context: 88 entities, 122 relations, 13 chunks
+2025-10-16 14:00:09,559 - lightrag - INFO - Final chunks S+F/O: E12/1 E26/2 E18/3 E13/4 E5/5 E3/6 E2/7 E9/8 E4/9 E7/10 E1/11 E1/12 E6/13
+2025-10-16 14:00:12,080 - lightrag - INFO -  == LLM cache == saving: hybrid:query:92f27ba6cc617e7d74b50931b645839a
+2025-10-16 14:00:12,099 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 14:00:12,115 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 14:00:56,335 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 14:00:56,359 - lightrag - INFO - [_] Process 22660 KV load full_docs with 14 records
+2025-10-16 14:00:56,360 - lightrag - INFO - [_] Process 22660 KV load text_chunks with 14 records
+2025-10-16 14:00:56,362 - lightrag - INFO - [_] Process 22660 KV load full_entities with 14 records
+2025-10-16 14:00:56,363 - lightrag - INFO - [_] Process 22660 KV load full_relations with 14 records
+2025-10-16 14:00:56,414 - lightrag - INFO - [_] Process 22660 KV load llm_response_cache with 42 records
+2025-10-16 14:00:56,416 - lightrag - INFO - [_] Process 22660 doc status load doc_status with 14 records
+2025-10-16 14:01:20,856 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:01:22,029 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:e668f21b1be7b696aedcdfe2f822a40a
+2025-10-16 14:01:22,422 - lightrag - INFO - Query nodes: EMR, Patient data management, Clinical workflows, Interoperability, Data security (top_k:60, cosine:0.2)
+2025-10-16 14:01:22,423 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:01:22,822 - lightrag - INFO - Local query: 60 entites, 104 relations
+2025-10-16 14:01:22,823 - lightrag - INFO - Query edges: Use cases, Electronic Medical Records, Healthcare technology (top_k:60, cosine:0.2)
+2025-10-16 14:01:23,230 - lightrag - INFO - Global query: 69 entites, 60 relations
+2025-10-16 14:01:23,232 - lightrag - INFO - Raw search results: 102 entities, 126 relations, 0 vector chunks
+2025-10-16 14:01:23,249 - lightrag - INFO - After truncation: 102 entities, 126 relations
+2025-10-16 14:01:23,255 - lightrag - INFO - Selecting 13 from 13 entity-related chunks by vector similarity
+2025-10-16 14:01:23,256 - lightrag - INFO - Find no additional relations-related chunks from 126 relations
+2025-10-16 14:01:23,257 - lightrag - INFO - Round-robin merged chunks: 13 -> 13 (deduplicated 0)
+2025-10-16 14:01:23,270 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 14:01:23,276 - lightrag - INFO - Final context: 102 entities, 126 relations, 13 chunks
+2025-10-16 14:01:23,277 - lightrag - INFO - Final chunks S+F/O: E12/1 E24/2 E15/3 E5/4 E11/5 E10/6 E5/7 E14/8 E7/9 E12/10 E3/11 E3/12 E3/13
+2025-10-16 14:01:24,649 - lightrag - INFO -  == LLM cache == saving: hybrid:query:5d2abf2d03ba97e20becea912211472f
+2025-10-16 14:01:24,666 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 14:01:24,679 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 14:01:24,680 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 14:01:24,681 - lightrag - INFO - Processing d-id: doc-2487528ccbf9524f01fb197b242cb5b7
+2025-10-16 14:01:24,686 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:01:25,050 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:01:27,359 - lightrag - INFO -  == LLM cache == saving: default:extract:71a25f8f9eb61f98557dd6588310da54
+2025-10-16 14:01:30,160 - lightrag - INFO -  == LLM cache == saving: default:extract:7fcec4a92f22f3a3467965f84e1100a2
+2025-10-16 14:01:30,163 - lightrag - INFO - Chunk 1 of 1 extracted 4 Ent + 5 Rel chunk-2487528ccbf9524f01fb197b242cb5b7
+2025-10-16 14:01:30,165 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 14:01:30,166 - lightrag - INFO - Phase 1: Processing 4 entities from doc-2487528ccbf9524f01fb197b242cb5b7 (async: 8)
+2025-10-16 14:01:31,761 - lightrag - INFO - Phase 2: Processing 5 relations from doc-2487528ccbf9524f01fb197b242cb5b7 (async: 8)
+2025-10-16 14:01:33,771 - lightrag - INFO - Phase 3: Updating final 4(4+0) entities and  5 relations from doc-2487528ccbf9524f01fb197b242cb5b7
+2025-10-16 14:01:33,772 - lightrag - INFO - Completed merging: 4 entities, 0 extra entities, 5 relations
+2025-10-16 14:01:33,792 - lightrag - INFO - [_] Writing graph with 4 nodes, 5 edges
+2025-10-16 14:01:33,797 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 14:01:33,799 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 14:01:33,800 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 14:01:33,946 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 14:02:19,012 - lightrag - INFO - Query nodes: Amazon EMR, Big data processing, Data analytics, Machine learning, ETL (top_k:60, cosine:0.2)
+2025-10-16 14:02:19,380 - lightrag - INFO - [_] Process 22660 reloading entities due to update by another process
+2025-10-16 14:02:19,394 - lightrag - INFO - [_] Process 22660 reloading graph ./knowledge_base\graph_chunk_entity_relation.graphml due to modifications by another process
+2025-10-16 14:02:19,418 - lightrag - INFO - Local query: 60 entites, 113 relations
+2025-10-16 14:02:19,420 - lightrag - INFO - Query edges: AWS EMR, Use cases (top_k:60, cosine:0.2)
+2025-10-16 14:02:19,803 - lightrag - INFO - [_] Process 22660 reloading relationships due to update by another process
+2025-10-16 14:02:19,818 - lightrag - INFO - Global query: 66 entites, 60 relations
+2025-10-16 14:02:19,820 - lightrag - INFO - Raw search results: 88 entities, 122 relations, 0 vector chunks
+2025-10-16 14:02:19,851 - lightrag - INFO - After truncation: 88 entities, 122 relations
+2025-10-16 14:02:19,853 - lightrag - INFO - [_] Process 22660 reloading chunks due to update by another process
+2025-10-16 14:02:19,863 - lightrag - INFO - Selecting 13 from 13 entity-related chunks by vector similarity
+2025-10-16 14:02:19,866 - lightrag - INFO - Find no additional relations-related chunks from 122 relations
+2025-10-16 14:02:19,868 - lightrag - INFO - Round-robin merged chunks: 13 -> 13 (deduplicated 0)
+2025-10-16 14:02:19,890 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 14:02:19,905 - lightrag - INFO - Final context: 88 entities, 122 relations, 13 chunks
+2025-10-16 14:02:19,907 - lightrag - INFO - Final chunks S+F/O: E12/1 E26/2 E18/3 E13/4 E5/5 E3/6 E2/7 E9/8 E4/9 E7/10 E1/11 E1/12 E6/13
+2025-10-16 14:02:19,960 - lightrag - INFO -  == LLM cache == Query cache hit, using cached response as query result
+2025-10-16 14:02:19,974 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 14:02:19,986 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 14:02:19,987 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 14:02:19,987 - lightrag - INFO - Processing d-id: doc-a7f87397b48d259adc3e8d70d713f629
+2025-10-16 14:02:19,989 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:02:20,478 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:02:28,286 - lightrag - INFO -  == LLM cache == saving: default:extract:ec643a4c389a6b47f706598434a878ec
+2025-10-16 14:02:39,678 - lightrag - INFO -  == LLM cache == saving: default:extract:94715aa19393477a776cadee900dca67
+2025-10-16 14:02:39,696 - lightrag - INFO - Chunk 1 of 1 extracted 56 Ent + 50 Rel chunk-a7f87397b48d259adc3e8d70d713f629
+2025-10-16 14:02:39,702 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 14:02:39,704 - lightrag - INFO - Phase 1: Processing 56 entities from doc-a7f87397b48d259adc3e8d70d713f629 (async: 8)
+2025-10-16 14:03:02,027 - lightrag - INFO - Phase 2: Processing 50 relations from doc-a7f87397b48d259adc3e8d70d713f629 (async: 8)
+2025-10-16 14:03:22,486 - lightrag - INFO - Phase 3: Updating final 60(56+4) entities and  50 relations from doc-a7f87397b48d259adc3e8d70d713f629
+2025-10-16 14:03:22,488 - lightrag - INFO - Completed merging: 56 entities, 4 extra entities, 50 relations
+2025-10-16 14:03:22,536 - lightrag - INFO - [_] Writing graph with 60 nodes, 50 edges
+2025-10-16 14:03:22,553 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 14:03:22,555 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 14:03:22,557 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 14:03:22,696 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 14:27:40,084 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 14:27:40,114 - lightrag - INFO - [_] Process 44764 KV load full_docs with 14 records
+2025-10-16 14:27:40,116 - lightrag - INFO - [_] Process 44764 KV load text_chunks with 14 records
+2025-10-16 14:27:40,117 - lightrag - INFO - [_] Process 44764 KV load full_entities with 14 records
+2025-10-16 14:27:40,119 - lightrag - INFO - [_] Process 44764 KV load full_relations with 14 records
+2025-10-16 14:27:40,171 - lightrag - INFO - [_] Process 44764 KV load llm_response_cache with 44 records
+2025-10-16 14:27:40,173 - lightrag - INFO - [_] Process 44764 doc status load doc_status with 14 records
+2025-10-16 14:27:58,525 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:27:59,375 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 14:27:59,399 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 14:27:59,412 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 14:27:59,414 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:28:02,459 - lightrag - INFO -  == LLM cache == saving: naive:query:15ddce77c0476306acf815b205ad47f4
+2025-10-16 14:28:02,478 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 14:28:02,487 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 14:28:02,488 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 14:28:02,489 - lightrag - INFO - Processing d-id: doc-23d4a66706db59508ccf5cb02266ae6e
+2025-10-16 14:28:02,493 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:28:02,988 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:28:10,356 - lightrag - INFO -  == LLM cache == saving: default:extract:8c54d16ace9cc1e8ec4561f2f2d9569c
+2025-10-16 14:28:25,312 - lightrag - INFO -  == LLM cache == saving: default:extract:82a010256aa28b6177e3899c3581a764
+2025-10-16 14:28:25,332 - lightrag - INFO - Chunk 1 of 1 extracted 64 Ent + 65 Rel chunk-23d4a66706db59508ccf5cb02266ae6e
+2025-10-16 14:28:25,334 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 14:28:25,335 - lightrag - INFO - Phase 1: Processing 64 entities from doc-23d4a66706db59508ccf5cb02266ae6e (async: 8)
+2025-10-16 14:28:52,802 - lightrag - INFO - Phase 2: Processing 64 relations from doc-23d4a66706db59508ccf5cb02266ae6e (async: 8)
+2025-10-16 14:29:27,685 - lightrag - INFO - Phase 3: Updating final 68(64+4) entities and  64 relations from doc-23d4a66706db59508ccf5cb02266ae6e
+2025-10-16 14:29:27,686 - lightrag - INFO - Completed merging: 64 entities, 4 extra entities, 64 relations
+2025-10-16 14:29:27,726 - lightrag - INFO - [_] Writing graph with 68 nodes, 64 edges
+2025-10-16 14:29:27,740 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 14:29:27,741 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 14:29:27,742 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 14:30:11,179 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 14:30:11,200 - lightrag - INFO - [_] Process 44856 KV load full_docs with 14 records
+2025-10-16 14:30:11,201 - lightrag - INFO - [_] Process 44856 KV load text_chunks with 14 records
+2025-10-16 14:30:11,202 - lightrag - INFO - [_] Process 44856 KV load full_entities with 14 records
+2025-10-16 14:30:11,204 - lightrag - INFO - [_] Process 44856 KV load full_relations with 14 records
+2025-10-16 14:30:11,250 - lightrag - INFO - [_] Process 44856 KV load llm_response_cache with 45 records
+2025-10-16 14:30:11,253 - lightrag - INFO - [_] Process 44856 doc status load doc_status with 14 records
+2025-10-16 14:30:32,685 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:30:33,511 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 14:30:33,537 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 14:30:33,548 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 14:30:33,550 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:30:35,947 - lightrag - INFO -  == LLM cache == saving: naive:query:fb0063a8d666980688166cd99f90b71e
+2025-10-16 14:30:35,974 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 14:30:35,987 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 14:30:35,988 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 14:30:35,989 - lightrag - INFO - Processing d-id: doc-e9008727ef740d5aca6510a8a59b2ae9
+2025-10-16 14:30:35,993 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:30:37,517 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:30:44,247 - lightrag - INFO -  == LLM cache == saving: default:extract:b194a9aaf0a075403965f74e2186c7b3
+2025-10-16 14:30:51,380 - lightrag - INFO -  == LLM cache == saving: default:extract:1cf1e7fd3ef848d904e4cee56d373a66
+2025-10-16 14:30:51,390 - lightrag - INFO - Chunk 1 of 1 extracted 33 Ent + 34 Rel chunk-e9008727ef740d5aca6510a8a59b2ae9
+2025-10-16 14:30:51,393 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 14:30:51,395 - lightrag - INFO - Phase 1: Processing 33 entities from doc-e9008727ef740d5aca6510a8a59b2ae9 (async: 8)
+2025-10-16 14:31:06,034 - lightrag - INFO - Phase 2: Processing 34 relations from doc-e9008727ef740d5aca6510a8a59b2ae9 (async: 8)
+2025-10-16 14:31:20,196 - lightrag - INFO - Phase 3: Updating final 33(33+0) entities and  34 relations from doc-e9008727ef740d5aca6510a8a59b2ae9
+2025-10-16 14:31:20,197 - lightrag - INFO - Completed merging: 33 entities, 0 extra entities, 34 relations
+2025-10-16 14:31:20,242 - lightrag - INFO - [_] Writing graph with 33 nodes, 34 edges
+2025-10-16 14:31:20,253 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 14:31:20,254 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 14:31:20,255 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 14:31:20,423 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 14:34:53,114 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 14:34:53,134 - lightrag - INFO - [_] Process 14820 KV load full_docs with 14 records
+2025-10-16 14:34:53,135 - lightrag - INFO - [_] Process 14820 KV load text_chunks with 14 records
+2025-10-16 14:34:53,139 - lightrag - INFO - [_] Process 14820 KV load full_entities with 14 records
+2025-10-16 14:34:53,141 - lightrag - INFO - [_] Process 14820 KV load full_relations with 14 records
+2025-10-16 14:34:53,184 - lightrag - INFO - [_] Process 14820 KV load llm_response_cache with 46 records
+2025-10-16 14:34:53,186 - lightrag - INFO - [_] Process 14820 doc status load doc_status with 14 records
+2025-10-16 14:35:17,323 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:35:18,866 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 14:35:18,889 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 14:35:18,897 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 14:35:18,899 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:35:21,903 - lightrag - INFO -  == LLM cache == saving: naive:query:201b9e3eeb158e8278833bd941a96560
+2025-10-16 14:35:21,928 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 14:35:21,937 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 14:35:21,937 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 14:35:21,938 - lightrag - INFO - Processing d-id: doc-14cc274234b76dc38055528864afaedc
+2025-10-16 14:35:21,942 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:35:22,825 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:35:25,691 - lightrag - INFO -  == LLM cache == saving: default:extract:2bab088c0fda67ace76c557e837b2159
+2025-10-16 14:35:28,718 - lightrag - INFO -  == LLM cache == saving: default:extract:dea1e53a87aedcb9f90297da6ab8268a
+2025-10-16 14:35:28,723 - lightrag - INFO - Chunk 1 of 1 extracted 9 Ent + 8 Rel chunk-14cc274234b76dc38055528864afaedc
+2025-10-16 14:35:28,725 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 14:35:28,726 - lightrag - INFO - Phase 1: Processing 9 entities from doc-14cc274234b76dc38055528864afaedc (async: 8)
+2025-10-16 14:35:32,160 - lightrag - INFO - Phase 2: Processing 8 relations from doc-14cc274234b76dc38055528864afaedc (async: 8)
+2025-10-16 14:35:35,276 - lightrag - INFO - Phase 3: Updating final 9(9+0) entities and  8 relations from doc-14cc274234b76dc38055528864afaedc
+2025-10-16 14:35:35,278 - lightrag - INFO - Completed merging: 9 entities, 0 extra entities, 8 relations
+2025-10-16 14:35:35,305 - lightrag - INFO - [_] Writing graph with 9 nodes, 8 edges
+2025-10-16 14:35:35,310 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 14:35:35,310 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 14:35:35,310 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 14:35:35,493 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 14:38:32,008 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 14:38:32,031 - lightrag - INFO - [_] Process 39864 KV load full_docs with 14 records
+2025-10-16 14:38:32,033 - lightrag - INFO - [_] Process 39864 KV load text_chunks with 14 records
+2025-10-16 14:38:32,034 - lightrag - INFO - [_] Process 39864 KV load full_entities with 14 records
+2025-10-16 14:38:32,035 - lightrag - INFO - [_] Process 39864 KV load full_relations with 14 records
+2025-10-16 14:38:32,081 - lightrag - INFO - [_] Process 39864 KV load llm_response_cache with 47 records
+2025-10-16 14:38:32,083 - lightrag - INFO - [_] Process 39864 doc status load doc_status with 14 records
+2025-10-16 14:38:49,704 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:38:50,111 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 14:38:50,133 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 14:38:50,145 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 14:38:50,146 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:38:53,851 - lightrag - INFO -  == LLM cache == saving: naive:query:23e0608124becfb952b76ce14fda4720
+2025-10-16 14:39:20,034 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 14:39:20,036 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 14:39:20,044 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 14:39:22,130 - lightrag - INFO -  == LLM cache == saving: naive:query:1ed6a4cddcfebe88548681928a75869a
+2025-10-16 14:39:22,149 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 14:39:22,159 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 14:39:22,159 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 14:39:22,160 - lightrag - INFO - Processing d-id: doc-16e83479edc07ce004571b6139aa81de
+2025-10-16 14:39:22,162 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 14:39:22,639 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 14:39:28,511 - lightrag - INFO -  == LLM cache == saving: default:extract:a54e190717931a7ddb01819f7a3c214f
+2025-10-16 14:39:35,457 - lightrag - INFO -  == LLM cache == saving: default:extract:6022a05f28faf1f2bb0e97ae2c191efa
+2025-10-16 14:39:35,465 - lightrag - INFO - Chunk 1 of 1 extracted 21 Ent + 21 Rel chunk-16e83479edc07ce004571b6139aa81de
+2025-10-16 14:39:35,467 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 14:39:35,469 - lightrag - INFO - Phase 1: Processing 21 entities from doc-16e83479edc07ce004571b6139aa81de (async: 8)
+2025-10-16 14:39:43,794 - lightrag - INFO - Phase 2: Processing 21 relations from doc-16e83479edc07ce004571b6139aa81de (async: 8)
+2025-10-16 14:39:52,371 - lightrag - INFO - Phase 3: Updating final 22(21+1) entities and  21 relations from doc-16e83479edc07ce004571b6139aa81de
+2025-10-16 14:39:52,374 - lightrag - INFO - Completed merging: 21 entities, 1 extra entities, 21 relations
+2025-10-16 14:39:52,407 - lightrag - INFO - [_] Writing graph with 22 nodes, 21 edges
+2025-10-16 14:39:52,414 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 14:39:52,415 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 14:39:52,415 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 14:39:52,582 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 15:05:57,771 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-16 15:05:57,801 - lightrag - INFO - [_] Process 42376 KV load full_docs with 14 records
+2025-10-16 15:05:57,808 - lightrag - INFO - [_] Process 42376 KV load text_chunks with 14 records
+2025-10-16 15:05:57,809 - lightrag - INFO - [_] Process 42376 KV load full_entities with 14 records
+2025-10-16 15:05:57,811 - lightrag - INFO - [_] Process 42376 KV load full_relations with 14 records
+2025-10-16 15:05:57,865 - lightrag - INFO - [_] Process 42376 KV load llm_response_cache with 49 records
+2025-10-16 15:05:57,866 - lightrag - INFO - [_] Process 42376 doc status load doc_status with 14 records
+2025-10-16 15:06:10,926 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 15:06:11,704 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 15:06:11,724 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 15:06:11,743 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 15:06:11,745 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 15:06:15,900 - lightrag - INFO -  == LLM cache == saving: naive:query:921919a17b29d9f4824f8365f4d2b409
+2025-10-16 15:06:40,788 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 15:06:40,790 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 15:06:40,799 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 15:06:44,471 - lightrag - INFO -  == LLM cache == saving: naive:query:d0dd1a9c050ab7b73989156e4da885ad
+2025-10-16 15:06:44,539 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 15:06:44,564 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 15:06:44,570 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 15:06:44,571 - lightrag - INFO - Processing d-id: doc-ee167ca11bf15ce1d83d66097d48f255
+2025-10-16 15:06:44,574 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 15:06:45,296 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 15:06:53,084 - lightrag - INFO -  == LLM cache == saving: default:extract:61b98b7e055ca6af7192d526ee4c921b
+2025-10-16 15:06:59,527 - lightrag - INFO -  == LLM cache == saving: default:extract:7b00395de36d4d9cb0a6ab10a0c5103d
+2025-10-16 15:06:59,534 - lightrag - INFO - Chunk 1 of 1 extracted 38 Ent + 34 Rel chunk-ee167ca11bf15ce1d83d66097d48f255
+2025-10-16 15:06:59,537 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 15:06:59,538 - lightrag - INFO - Phase 1: Processing 38 entities from doc-ee167ca11bf15ce1d83d66097d48f255 (async: 8)
+2025-10-16 15:07:22,978 - lightrag - INFO - Phase 2: Processing 34 relations from doc-ee167ca11bf15ce1d83d66097d48f255 (async: 8)
+2025-10-16 15:07:46,227 - lightrag - INFO - Phase 3: Updating final 42(38+4) entities and  34 relations from doc-ee167ca11bf15ce1d83d66097d48f255
+2025-10-16 15:07:46,229 - lightrag - INFO - Completed merging: 38 entities, 4 extra entities, 34 relations
+2025-10-16 15:07:46,277 - lightrag - INFO - [_] Writing graph with 42 nodes, 34 edges
+2025-10-16 15:07:46,285 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 15:07:46,286 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 15:07:46,287 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 15:07:46,441 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 15:22:36,792 - lightrag - INFO - [_] Process 42376 reloading chunks due to update by another process
+2025-10-16 15:22:36,810 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 15:22:36,812 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 15:22:36,828 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 15:22:39,452 - lightrag - INFO -  == LLM cache == saving: naive:query:c3b62541334568a160ccf3ec2fcdcc89
+2025-10-16 15:23:44,170 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 15:23:44,190 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-16 15:23:44,198 - lightrag - INFO - Final context: 14 chunks
+2025-10-16 15:23:44,200 - lightrag - INFO -  == LLM cache == Query cache hit, using cached response as query result
+2025-10-16 15:23:44,206 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 15:23:44,219 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 15:23:44,221 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 15:23:44,221 - lightrag - INFO - Processing d-id: doc-ec7c938853451cc30ea506cbe25c0816
+2025-10-16 15:23:44,226 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 15:23:44,696 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 15:23:50,383 - lightrag - INFO -  == LLM cache == saving: default:extract:a1c24da8c4ca990c0f1528b6a1c06179
+2025-10-16 15:23:56,049 - lightrag - INFO -  == LLM cache == saving: default:extract:4a5d5e4a1cda40ab3c734ba136c138de
+2025-10-16 15:23:56,058 - lightrag - INFO - Chunk 1 of 1 extracted 21 Ent + 20 Rel chunk-ec7c938853451cc30ea506cbe25c0816
+2025-10-16 15:23:56,068 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 15:23:56,071 - lightrag - INFO - Phase 1: Processing 21 entities from doc-ec7c938853451cc30ea506cbe25c0816 (async: 8)
+2025-10-16 15:24:08,137 - lightrag - INFO - Phase 2: Processing 20 relations from doc-ec7c938853451cc30ea506cbe25c0816 (async: 8)
+2025-10-16 15:24:19,193 - lightrag - INFO - Phase 3: Updating final 21(21+0) entities and  20 relations from doc-ec7c938853451cc30ea506cbe25c0816
+2025-10-16 15:24:19,195 - lightrag - INFO - Completed merging: 21 entities, 0 extra entities, 20 relations
+2025-10-16 15:24:19,237 - lightrag - INFO - [_] Writing graph with 21 nodes, 20 edges
+2025-10-16 15:24:19,245 - lightrag - INFO - In memory DB persist to disk
+2025-10-16 15:24:19,246 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-16 15:24:19,247 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 15:24:19,394 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-30 18:33:41,117 - lightrag - INFO - [_] Loaded graph from ./knowledge_base\graph_chunk_entity_relation.graphml with 239 nodes, 243 edges
+2025-10-30 18:33:41,184 - lightrag - INFO - [_] Process 33244 KV load full_docs with 14 records
+2025-10-30 18:33:41,195 - lightrag - INFO - [_] Process 33244 KV load text_chunks with 14 records
+2025-10-30 18:33:41,204 - lightrag - INFO - [_] Process 33244 KV load full_entities with 14 records
+2025-10-30 18:33:41,214 - lightrag - INFO - [_] Process 33244 KV load full_relations with 14 records
+2025-10-30 18:33:41,230 - lightrag - INFO - [_] Process 33244 KV load llm_response_cache with 54 records
+2025-10-30 18:33:41,241 - lightrag - INFO - [_] Process 33244 doc status load doc_status with 14 records
+2025-10-30 18:33:58,988 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-30 18:33:59,388 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-30 18:33:59,430 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-30 18:33:59,434 - lightrag - INFO - Final context: 14 chunks
+2025-10-30 18:33:59,434 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-30 18:34:02,654 - lightrag - INFO -  == LLM cache == saving: naive:query:7aafad9f20927660e4bbcff8cced25ba
+2025-10-30 18:35:05,284 - lightrag - INFO - Naive query: 14 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-30 18:35:05,285 - lightrag - WARNING - Rerank is enabled but no rerank model is configured. Please set up a rerank model or set enable_rerank=False in query parameters.
+2025-10-30 18:35:05,290 - lightrag - INFO - Final context: 14 chunks
+2025-10-30 18:35:08,320 - lightrag - INFO -  == LLM cache == saving: naive:query:1449159a65b09322f6df2bc583d14097
+2025-10-30 18:35:08,332 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-30 18:35:08,339 - lightrag - INFO - Processing 1 document(s)
+2025-10-30 18:35:08,339 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-30 18:35:08,340 - lightrag - INFO - Processing d-id: doc-7f63f596b0eac3ffa21919b882dec171
+2025-10-30 18:35:08,341 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-30 18:35:08,870 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-30 18:35:18,702 - lightrag - INFO -  == LLM cache == saving: default:extract:025d45804871bc797b52c82fef763a79
+2025-10-30 18:35:24,972 - lightrag - INFO -  == LLM cache == saving: default:extract:b75c9225983bf802e989c2e6f18e8a7a
+2025-10-30 18:35:24,977 - lightrag - INFO - Chunk 1 of 1 extracted 36 Ent + 49 Rel chunk-7f63f596b0eac3ffa21919b882dec171
+2025-10-30 18:35:24,978 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-30 18:35:24,979 - lightrag - INFO - Phase 1: Processing 36 entities from doc-7f63f596b0eac3ffa21919b882dec171 (async: 8)
+2025-10-30 18:35:37,806 - lightrag - INFO - Phase 2: Processing 49 relations from doc-7f63f596b0eac3ffa21919b882dec171 (async: 8)
+2025-10-30 18:36:00,472 - lightrag - INFO - Phase 3: Updating final 53(36+17) entities and  49 relations from doc-7f63f596b0eac3ffa21919b882dec171
+2025-10-30 18:36:00,472 - lightrag - INFO - Completed merging: 36 entities, 17 extra entities, 49 relations
+2025-10-30 18:36:00,490 - lightrag - INFO - [_] Writing graph with 53 nodes, 49 edges
+2025-10-30 18:36:00,494 - lightrag - INFO - In memory DB persist to disk
+2025-10-30 18:36:00,494 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-30 18:36:00,495 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-30 18:36:00,794 - lightrag - INFO - Successfully finalized 10 storages

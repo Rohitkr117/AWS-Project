@@ -1,0 +1,1086 @@
+{
+  "doc-37f33d40839798e73b2fdd407363e8b2": {
+    "relation_pairs": [
+      [
+        "Amazon S3",
+        "Aws Lambda"
+      ],
+      [
+        "Aws Lambda",
+        "Python"
+      ],
+      [
+        "Aws Lambda",
+        "Node.Js"
+      ],
+      [
+        "Aws Lambda",
+        "Java"
+      ],
+      [
+        "Aws Lambda",
+        "C#"
+      ],
+      [
+        "Aws Lambda",
+        "DynamoDb"
+      ],
+      [
+        "Amazon Web Services",
+        "Aws Lambda"
+      ],
+      [
+        "Aws Lambda",
+        "Go"
+      ],
+      [
+        "Aws Lambda",
+        "Dynamodb"
+      ],
+      [
+        "Aws Lambda",
+        "Ruby"
+      ],
+      [
+        "Aws Lambda",
+        "Cloud-Native Applications"
+      ],
+      [
+        "Arm-Based Graviton Processors",
+        "Aws Lambda"
+      ],
+      [
+        "2025 Enhancements",
+        "Remote Debugging Capabilities"
+      ],
+      [
+        "Api Gateway",
+        "Aws Lambda"
+      ],
+      [
+        "Aws Lambda",
+        "Eventbridge"
+      ],
+      [
+        "Aws Lambda",
+        "EventBridge"
+      ],
+      [
+        "2025 Enhancements",
+        "Console-To-Ide Integration"
+      ],
+      [
+        "Aws Lambda",
+        "Node.js"
+      ]
+    ],
+    "count": 18,
+    "create_time": 1760430258,
+    "update_time": 1760430258,
+    "_id": "doc-37f33d40839798e73b2fdd407363e8b2"
+  },
+  "doc-1361a339d3d6ce4301fbb503c5918edc": {
+    "relation_pairs": [
+      [
+        "Lambda",
+        "Stream Processing"
+      ],
+      [
+        "Lambda",
+        "Web Application Backends"
+      ],
+      [
+        "IoT Device Data Processing",
+        "Lambda"
+      ],
+      [
+        "Lambda",
+        "Microservices Architectures"
+      ],
+      [
+        "Aws",
+        "Lambda"
+      ],
+      [
+        "Api Gateway",
+        "Lambda"
+      ],
+      [
+        "Amazon DynamoDB",
+        "NoSQL Database"
+      ],
+      [
+        "Amazon DynamoDB",
+        "Application Development"
+      ],
+      [
+        "DynamoDb",
+        "Lambda"
+      ],
+      [
+        "Lambda",
+        "S3"
+      ],
+      [
+        "Lambda",
+        "Real-Time File Processing"
+      ]
+    ],
+    "count": 11,
+    "create_time": 1760430284,
+    "update_time": 1760430284,
+    "_id": "doc-1361a339d3d6ce4301fbb503c5918edc"
+  },
+  "doc-c864d3b3730f1cfa0fb055258fea0178": {
+    "relation_pairs": [
+      [
+        "DynamoDB Streams",
+        "Lambda Functions"
+      ],
+      [
+        "AWS Regions",
+        "Global Tables"
+      ],
+      [
+        "Attribute",
+        "Item"
+      ],
+      [
+        "DynamoDB",
+        "Global Tables"
+      ],
+      [
+        "Partition Key",
+        "Sort Key"
+      ],
+      [
+        "DynamoDB",
+        "Local Secondary Indexes (LSI)"
+      ],
+      [
+        "Partition Key",
+        "Primary Key"
+      ],
+      [
+        "DynamoDB",
+        "DynamoDB Accelerator (DAX)"
+      ],
+      [
+        "DynamoDB",
+        "Time-to-Live (TTL)"
+      ],
+      [
+        "DynamoDB",
+        "Table"
+      ],
+      [
+        "DynamoDB",
+        "Time-To-Live (TTL)"
+      ],
+      [
+        "Primary Key",
+        "Sort Key"
+      ],
+      [
+        "Item",
+        "Table"
+      ],
+      [
+        "DynamoDB",
+        "Global Secondary Indexes (GSI)"
+      ],
+      [
+        "Primary Key",
+        "Table"
+      ],
+      [
+        "DynamoDB",
+        "DynamoDB Streams"
+      ]
+    ],
+    "count": 16,
+    "create_time": 1760430327,
+    "update_time": 1760430327,
+    "_id": "doc-c864d3b3730f1cfa0fb055258fea0178"
+  },
+  "doc-c8f6778aa6df4d8c7fc957920c4992f9": {
+    "relation_pairs": [
+      [
+        "Amazon Cloudwatch",
+        "Amazon Ecs"
+      ],
+      [
+        "Aws Identity And Access Management",
+        "Dynamodb"
+      ],
+      [
+        "Amazon ECR (Elastic Container Registry)",
+        "Amazon ECS (Elastic Container Service)"
+      ],
+      [
+        "Amazon EC2 Instances",
+        "EC2 Launch Type"
+      ],
+      [
+        "Amazon Ecs",
+        "Aws Identity And Access Management"
+      ],
+      [
+        "Aws Key Management Service",
+        "Dynamodb"
+      ],
+      [
+        "Amazon ECS (Elastic Container Service)",
+        "Elastic Load Balancing"
+      ],
+      [
+        "Amazon Ec2",
+        "Ec2 Launch Type"
+      ],
+      [
+        "AWS Identity and Access Management (IAM)",
+        "DynamoDB"
+      ],
+      [
+        "Amazon ECS (Elastic Container Service)",
+        "Fargate Launch Type"
+      ],
+      [
+        "AWS Identity and Access Management (IAM)",
+        "Amazon ECS (Elastic Container Service)"
+      ],
+      [
+        "Amazon Ecs",
+        "Aws Cloudtrail"
+      ],
+      [
+        "AWS Key Management Service (KMS)",
+        "DynamoDB"
+      ],
+      [
+        "Amazon Ecs",
+        "Elastic Load Balancing"
+      ],
+      [
+        "AWS CloudTrail",
+        "Amazon ECS (Elastic Container Service)"
+      ],
+      [
+        "Amazon Ecr",
+        "Amazon Ecs"
+      ],
+      [
+        "Amazon CloudWatch",
+        "Amazon ECS (Elastic Container Service)"
+      ],
+      [
+        "DynamoDB",
+        "SSL/TLS"
+      ],
+      [
+        "Amazon ECS (Elastic Container Service)",
+        "EC2 Launch Type"
+      ],
+      [
+        "Amazon Ecs",
+        "Docker"
+      ],
+      [
+        "Dynamodb",
+        "Ssl/tls"
+      ],
+      [
+        "Amazon ECS (Elastic Container Service)",
+        "Docker Containers"
+      ],
+      [
+        "Amazon Ecs",
+        "Fargate Launch Type"
+      ]
+    ],
+    "count": 23,
+    "create_time": 1760430368,
+    "update_time": 1760430368,
+    "_id": "doc-c8f6778aa6df4d8c7fc957920c4992f9"
+  },
+  "doc-ab56886aedd2609fb1b143661a265331": {
+    "relation_pairs": [
+      [
+        "AWS",
+        "ECS"
+      ],
+      [
+        "Ecs",
+        "Services"
+      ],
+      [
+        "Clusters",
+        "Ecs"
+      ],
+      [
+        "Ecs",
+        "Tasks"
+      ],
+      [
+        "ECS",
+        "Services"
+      ],
+      [
+        "ECS",
+        "Tasks"
+      ],
+      [
+        "Amazon S3 Glacier",
+        "Amazon Simple Storage Service (S3)"
+      ],
+      [
+        "Aws",
+        "Ecs"
+      ],
+      [
+        "Ecs",
+        "Task Definitions"
+      ],
+      [
+        "Clusters",
+        "ECS"
+      ],
+      [
+        "ECS",
+        "Task Definitions"
+      ]
+    ],
+    "count": 11,
+    "create_time": 1760430397,
+    "update_time": 1760430397,
+    "_id": "doc-ab56886aedd2609fb1b143661a265331"
+  },
+  "doc-656415e2b2f60d2b6c5683921624c909": {
+    "relation_pairs": [
+      [
+        "Health Records",
+        "S3 Glacier Instant Retrieval"
+      ],
+      [
+        "Long-Term Backup Retention",
+        "S3 Glacier Deep Archive"
+      ],
+      [
+        "Backup",
+        "S3 Glacier Flexible Retrieval"
+      ],
+      [
+        "S3 Glacier Instant Retrieval",
+        "Satellite Imagery"
+      ],
+      [
+        "News Media Assets",
+        "S3 Glacier Instant Retrieval"
+      ],
+      [
+        "Disaster Recovery",
+        "S3 Glacier Flexible Retrieval"
+      ],
+      [
+        "Regulatory Archives",
+        "S3 Glacier Deep Archive"
+      ],
+      [
+        "S3 Glacier Instant Retrieval",
+        "S3 Standard-Infrequent Access"
+      ],
+      [
+        "Medical Imaging",
+        "S3 Glacier Instant Retrieval"
+      ],
+      [
+        "AWS Availability Zones",
+        "S3 Glacier"
+      ],
+      [
+        "Digital Preservation Projects",
+        "S3 Glacier Deep Archive"
+      ]
+    ],
+    "count": 11,
+    "create_time": 1760430433,
+    "update_time": 1760430433,
+    "_id": "doc-656415e2b2f60d2b6c5683921624c909"
+  },
+  "doc-a61a5a5c79dcbe1d1869af312e7f963a": {
+    "relation_pairs": [
+      [
+        "Enterprise Backup Software",
+        "Glacier Storage Classes"
+      ],
+      [
+        "AWS",
+        "S3 Glacier Deep Archive"
+      ],
+      [
+        "AWS",
+        "S3 Glacier Flexible Retrieval"
+      ],
+      [
+        "AWS",
+        "Amazon Glacier"
+      ],
+      [
+        "Amazon Kinesis",
+        "Website Clickstreams"
+      ],
+      [
+        "Amazon Kinesis",
+        "Video Streams"
+      ],
+      [
+        "Backup Exec",
+        "Glacier Storage Classes"
+      ],
+      [
+        "Amazon Kinesis",
+        "Social Media Feeds"
+      ],
+      [
+        "S3",
+        "S3 Glacier Deep Archive"
+      ],
+      [
+        "Glacier Storage Classes",
+        "Lifecycle Policies"
+      ],
+      [
+        "S3 Glacier Storage Classes",
+        "S3 Interface"
+      ],
+      [
+        "S3",
+        "S3 Glacier Flexible Retrieval"
+      ],
+      [
+        "Organizations",
+        "S3"
+      ],
+      [
+        "Backup Exec",
+        "Glacier storage"
+      ],
+      [
+        "Amazon Kinesis",
+        "Custom Streaming Infrastructure"
+      ],
+      [
+        "Amazon Kinesis",
+        "Data-Driven Business Environment"
+      ],
+      [
+        "Amazon Kinesis",
+        "Financial Transactions"
+      ],
+      [
+        "Lifecycle Policies",
+        "S3"
+      ],
+      [
+        "Amazon Kinesis",
+        "IoT Sensor Telemetry"
+      ],
+      [
+        "Amazon Kinesis",
+        "Application Logs"
+      ],
+      [
+        "S3 Glacier Deep Archive",
+        "S3 Glacier Flexible Retrieval"
+      ]
+    ],
+    "count": 21,
+    "create_time": 1760430479,
+    "update_time": 1760430479,
+    "_id": "doc-a61a5a5c79dcbe1d1869af312e7f963a"
+  },
+  "doc-768cfd760c71ef56a31b695530b0dcd4": {
+    "relation_pairs": [
+      [
+        "E-Commerce Platform",
+        "Kinesis Family"
+      ],
+      [
+        "Kinesis Data Analytics",
+        "Kinesis Family"
+      ],
+      [
+        "AWS",
+        "Kinesis Data Firehose"
+      ],
+      [
+        "Healthcare Application",
+        "Kinesis Family"
+      ],
+      [
+        "Amazon S3",
+        "Kinesis Data Firehose"
+      ],
+      [
+        "Kinesis Data Firehose",
+        "Redshift"
+      ],
+      [
+        "Healthcare Applications",
+        "Kinesis"
+      ],
+      [
+        "Kinesis Data Firehose",
+        "Splunk"
+      ],
+      [
+        "Kinesis Data Firehose",
+        "Kinesis Family"
+      ],
+      [
+        "Financial Services",
+        "Kinesis Family"
+      ],
+      [
+        "Elasticsearch",
+        "Kinesis Data Firehose"
+      ],
+      [
+        "Kinesis Data Streams",
+        "Kinesis Family"
+      ],
+      [
+        "Apache Flink",
+        "Kinesis Data Analytics"
+      ],
+      [
+        "Datadog",
+        "Kinesis Data Firehose"
+      ],
+      [
+        "Financial Services",
+        "Kinesis"
+      ],
+      [
+        "E-Commerce Platforms",
+        "Kinesis"
+      ],
+      [
+        "Kinesis Data Streams",
+        "Shards"
+      ],
+      [
+        "Kinesis Data Firehose",
+        "Kinesis Data Streams"
+      ],
+      [
+        "Kinesis Family",
+        "Kinesis Video Streams"
+      ]
+    ],
+    "count": 19,
+    "create_time": 1760430517,
+    "update_time": 1760430517,
+    "_id": "doc-768cfd760c71ef56a31b695530b0dcd4"
+  },
+  "doc-36cad5dd10b69521fe16f207272a82aa": {
+    "relation_pairs": [
+      [
+        "Amazon Redshift",
+        "Data Scientists"
+      ],
+      [
+        "Amazon Redshift",
+        "Postgresql 8.0.2"
+      ],
+      [
+        "Amazon Redshift",
+        "Business Intelligence"
+      ],
+      [
+        "Amazon Redshift",
+        "Reporting"
+      ],
+      [
+        "Game State Synchronization",
+        "Kinesis"
+      ],
+      [
+        "Amazon Redshift",
+        "PostgreSQL 8.0.2"
+      ],
+      [
+        "Iam",
+        "Kinesis"
+      ],
+      [
+        "Kinesis",
+        "Predictive Maintenance"
+      ],
+      [
+        "Amazon Redshift",
+        "Mpp"
+      ],
+      [
+        "Kinesis",
+        "Manufacturing Operations"
+      ],
+      [
+        "Firehose",
+        "Kinesis"
+      ],
+      [
+        "Kinesis",
+        "Real-Time Leaderboards"
+      ],
+      [
+        "Amazon Redshift",
+        "MPP"
+      ],
+      [
+        "Amazon Redshift",
+        "Data Compression"
+      ],
+      [
+        "Gaming Companies",
+        "Kinesis"
+      ],
+      [
+        "AWS Services",
+        "Kinesis"
+      ],
+      [
+        "Amazon Redshift",
+        "Data Analytics Workloads"
+      ],
+      [
+        "Amazon Redshift",
+        "Sql"
+      ],
+      [
+        "Kinesis",
+        "Lambda"
+      ],
+      [
+        "Data Streams",
+        "Kinesis"
+      ],
+      [
+        "CloudWatch",
+        "Kinesis"
+      ],
+      [
+        "IoT Devices",
+        "Medical Staff"
+      ],
+      [
+        "Amazon Redshift",
+        "Zone Map Optimizations"
+      ],
+      [
+        "Amazon Redshift",
+        "Columnar Storage Architecture"
+      ],
+      [
+        "Data Streams",
+        "Firehose"
+      ],
+      [
+        "Kinesis",
+        "Player Telemetry Data"
+      ],
+      [
+        "Amazon Redshift",
+        "Data Analysts"
+      ]
+    ],
+    "count": 27,
+    "create_time": 1760430571,
+    "update_time": 1760430571,
+    "_id": "doc-36cad5dd10b69521fe16f207272a82aa"
+  },
+  "doc-57175205515de3d478a4bf0384dd5e28": {
+    "relation_pairs": [
+      [
+        "AWS IAM",
+        "Redshift"
+      ],
+      [
+        "Aurora PostgreSQL",
+        "Redshift"
+      ],
+      [
+        "Amazon VPC",
+        "Redshift"
+      ],
+      [
+        "Aurora MySQL",
+        "Redshift"
+      ],
+      [
+        "Redshift",
+        "Redshift Spectrum"
+      ],
+      [
+        "Federated Query",
+        "RDS PostgreSQL"
+      ],
+      [
+        "Redshift",
+        "SSL"
+      ],
+      [
+        "Redshift",
+        "Tableau"
+      ],
+      [
+        "RDS PostgreSQL",
+        "Redshift"
+      ],
+      [
+        "Aurora PostgreSQL",
+        "Federated Query"
+      ],
+      [
+        "AES-256",
+        "Redshift"
+      ],
+      [
+        "Aurora MySQL",
+        "Federated Query"
+      ],
+      [
+        "Amazon S3",
+        "Redshift Spectrum"
+      ],
+      [
+        "Amazon RDS",
+        "Redshift"
+      ],
+      [
+        "Federated Query",
+        "Redshift"
+      ],
+      [
+        "AWS Glue",
+        "Redshift"
+      ],
+      [
+        "Power BI",
+        "Redshift"
+      ],
+      [
+        "Looker",
+        "Redshift"
+      ],
+      [
+        "Redshift",
+        "Redshift Serverless"
+      ],
+      [
+        "Amazon RDS",
+        "Federated Query"
+      ]
+    ],
+    "count": 20,
+    "create_time": 1760430610,
+    "update_time": 1760430610,
+    "_id": "doc-57175205515de3d478a4bf0384dd5e28"
+  },
+  "doc-ed0af09936b8252a98a0929bc900f7b2": {
+    "relation_pairs": [
+      [
+        "Amazon EMR (Elastic MapReduce)",
+        "Apache Hadoop"
+      ],
+      [
+        "Apache Hive",
+        "Elastic MapReduce"
+      ],
+      [
+        "Amazon EMR (Elastic MapReduce)",
+        "Apache Hive"
+      ],
+      [
+        "Apache Hbase",
+        "Elastic MapReduce"
+      ],
+      [
+        "Apache Spark",
+        "Elastic MapReduce"
+      ],
+      [
+        "Apache Hadoop",
+        "Elastic MapReduce"
+      ],
+      [
+        "Concurrency Scaling",
+        "Redshift"
+      ],
+      [
+        "Apache Flink",
+        "Elastic MapReduce"
+      ],
+      [
+        "Elastic MapReduce",
+        "Presto"
+      ],
+      [
+        "Amazon Ec2",
+        "Elastic MapReduce"
+      ],
+      [
+        "Amazon EMR (Elastic MapReduce)",
+        "Apache Spark"
+      ],
+      [
+        "Amazon EMR (Elastic MapReduce)",
+        "Apache Flink"
+      ],
+      [
+        "Amazon EMR (Elastic MapReduce)",
+        "Apache HBase"
+      ],
+      [
+        "Amazon EMR (Elastic MapReduce)",
+        "Presto"
+      ],
+      [
+        "Redshift",
+        "Redshift Materialized Views"
+      ],
+      [
+        "Amazon EC2",
+        "Amazon EMR (Elastic MapReduce)"
+      ]
+    ],
+    "count": 16,
+    "create_time": 1760430641,
+    "update_time": 1760430641,
+    "_id": "doc-ed0af09936b8252a98a0929bc900f7b2"
+  },
+  "doc-fdf7843266349d2e7572aa5a038d7a1e": {
+    "relation_pairs": [
+      [
+        "Core Nodes",
+        "Hadoop Distributed File System"
+      ],
+      [
+        "Apache Spark",
+        "EMR Serverless"
+      ],
+      [
+        "Aws Ecosystem",
+        "Emr"
+      ],
+      [
+        "Amazon S3",
+        "EMR File System"
+      ],
+      [
+        "Amazon S3",
+        "Emr File System (EMRFS)"
+      ],
+      [
+        "Core Nodes",
+        "Master Node"
+      ],
+      [
+        "Emr Clusters",
+        "Master Node"
+      ],
+      [
+        "Emr Serverless",
+        "Hive Jobs"
+      ],
+      [
+        "Core Nodes",
+        "EMR"
+      ],
+      [
+        "Core Nodes",
+        "Emr Clusters"
+      ],
+      [
+        "Emr",
+        "Emr File System (EMRFS)"
+      ],
+      [
+        "EMR",
+        "Task Nodes"
+      ],
+      [
+        "Core Nodes",
+        "Hadoop Distributed File System (HDFS)"
+      ],
+      [
+        "Amazon S3",
+        "Aws Ecosystem"
+      ],
+      [
+        "Amazon Elastic Kubernetes Service (EKS)",
+        "Emr on Eks"
+      ],
+      [
+        "Emr on Outposts",
+        "Hybrid Cloud Architectures"
+      ],
+      [
+        "AWS",
+        "EMR"
+      ],
+      [
+        "Emr",
+        "Emr on Outposts"
+      ],
+      [
+        "EMR",
+        "Master Node"
+      ],
+      [
+        "Emr Clusters",
+        "Task Nodes"
+      ],
+      [
+        "EMR on EKS",
+        "Kubernetes"
+      ],
+      [
+        "Apache Spark",
+        "Emr Serverless"
+      ],
+      [
+        "EMR Serverless",
+        "Hive"
+      ],
+      [
+        "Aws",
+        "Emr Serverless"
+      ]
+    ],
+    "count": 24,
+    "create_time": 1760430687,
+    "update_time": 1760430687,
+    "_id": "doc-fdf7843266349d2e7572aa5a038d7a1e"
+  },
+  "doc-ecfb194f6500e071b1be7ed8afaacb0d": {
+    "relation_pairs": [
+      [
+        "Aws Glue Data Catalog",
+        "Emr"
+      ],
+      [
+        "Amazon Cloudwatch",
+        "Emr"
+      ],
+      [
+        "Emr",
+        "Etl"
+      ],
+      [
+        "Emr",
+        "Machine Learning Model Training"
+      ],
+      [
+        "Aws Disaster Recovery And Backup",
+        "Recovery Point Objective"
+      ],
+      [
+        "Aws Iam",
+        "Emr"
+      ],
+      [
+        "Emr",
+        "Financial Risk Modeling"
+      ],
+      [
+        "Emr",
+        "Log Analysis"
+      ],
+      [
+        "Emr",
+        "Genomics Analysis"
+      ],
+      [
+        "Emr",
+        "Etl Operations"
+      ],
+      [
+        "Aws Disaster Recovery And Backup",
+        "Recovery Time Objective"
+      ],
+      [
+        "Clickstream Analysis",
+        "Emr"
+      ]
+    ],
+    "count": 12,
+    "create_time": 1760430716,
+    "update_time": 1760430716,
+    "_id": "doc-ecfb194f6500e071b1be7ed8afaacb0d"
+  },
+  "doc-18d48509315e9934d671a4adfc0176f3": {
+    "relation_pairs": [
+      [
+        "Backup And Restore Strategy",
+        "RTO"
+      ],
+      [
+        "Backup And Restore Strategy",
+        "Organizations"
+      ],
+      [
+        "Pilot Light",
+        "Warm Standby"
+      ],
+      [
+        "Organizations",
+        "Pilot Light"
+      ],
+      [
+        "Aws Storage Services",
+        "Backup And Restore Strategy"
+      ],
+      [
+        "Organizations",
+        "Warm Standby"
+      ],
+      [
+        "Active-Active Architectures",
+        "Multi-Site Architecture"
+      ],
+      [
+        "Multi-Site Architecture",
+        "Organizations"
+      ],
+      [
+        "Backup And Restore Strategy",
+        "RPO"
+      ],
+      [
+        "AWS Storage Services",
+        "Pilot Light"
+      ],
+      [
+        "AWS Storage Services",
+        "Backup And Restore Strategy"
+      ],
+      [
+        "Multi-Site Architecture",
+        "Warm Standby"
+      ],
+      [
+        "Active-Active Architecture",
+        "Multi-Site Architecture"
+      ],
+      [
+        "Backup And Restore Strategy",
+        "Pilot Light"
+      ]
+    ],
+    "count": 14,
+    "create_time": 1760430750,
+    "update_time": 1760430750,
+    "_id": "doc-18d48509315e9934d671a4adfc0176f3"
+  }
+}

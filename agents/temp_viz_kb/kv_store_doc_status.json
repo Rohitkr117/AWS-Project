@@ -1,0 +1,257 @@
+{
+  "doc-37f33d40839798e73b2fdd407363e8b2": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-37f33d40839798e73b2fdd407363e8b2"
+    ],
+    "content_summary": "AWS Lambda\nAWS Lambda is a fully managed serverless compute service that fundamentally transforms how applications are built and deployed by enabling developers to run code without provisioning or managing servers. Launched by Amazon Web Services, La...",
+    "content_length": 2000,
+    "created_at": "2025-10-14T08:23:46.942590+00:00",
+    "updated_at": "2025-10-14T08:24:18.213238+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135346_7f81e55f",
+    "metadata": {
+      "processing_start_time": 1760430226,
+      "processing_end_time": 1760430258
+    }
+  },
+  "doc-1361a339d3d6ce4301fbb503c5918edc": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-1361a339d3d6ce4301fbb503c5918edc"
+    ],
+    "content_summary": "ed price-performance, container image deployments up to 10GB in size, and function URLs that provide direct HTTP endpoints without requiring API Gateway configuration.​\n\nLambda excels in use cases such as real-time file processing, stream processing,...",
+    "content_length": 2000,
+    "created_at": "2025-10-14T08:24:23.265939+00:00",
+    "updated_at": "2025-10-14T08:24:44.309688+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135423_323c1155",
+    "metadata": {
+      "processing_start_time": 1760430263,
+      "processing_end_time": 1760430284
+    }
+  },
+  "doc-c864d3b3730f1cfa0fb055258fea0178": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-c864d3b3730f1cfa0fb055258fea0178"
+    ],
+    "content_summary": "of data while maintaining consistent low-latency performance regardless of database size.​\n\nThe fundamental data model in DynamoDB revolves around tables, items, and attributes, where each item represents a record and can contain different attributes...",
+    "content_length": 1999,
+    "created_at": "2025-10-14T08:24:49.344240+00:00",
+    "updated_at": "2025-10-14T08:25:27.477878+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135449_bd847554",
+    "metadata": {
+      "processing_start_time": 1760430289,
+      "processing_end_time": 1760430327
+    }
+  },
+  "doc-c8f6778aa6df4d8c7fc957920c4992f9": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-c8f6778aa6df4d8c7fc957920c4992f9"
+    ],
+    "content_summary": "on at rest using AWS Key Management Service (KMS), encryption in transit via SSL/TLS, and fine-grained access control through AWS Identity and Access Management (IAM). The serverless nature of DynamoDB combined with automatic multi-availability zone ...",
+    "content_length": 2000,
+    "created_at": "2025-10-14T08:25:32.554675+00:00",
+    "updated_at": "2025-10-14T08:26:08.790011+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135532_80ae3ff9",
+    "metadata": {
+      "processing_start_time": 1760430332,
+      "processing_end_time": 1760430368
+    }
+  },
+  "doc-ab56886aedd2609fb1b143661a265331": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-ab56886aedd2609fb1b143661a265331"
+    ],
+    "content_summary": "AWS handles capacity provisioning, patching, and infrastructure scaling automatically. This serverless approach significantly reduces operational overhead and is particularly well-suited for teams wanting to focus purely on application development wi...",
+    "content_length": 1999,
+    "created_at": "2025-10-14T08:26:13.849278+00:00",
+    "updated_at": "2025-10-14T08:26:37.758768+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135613_51d38a53",
+    "metadata": {
+      "processing_start_time": 1760430373,
+      "processing_end_time": 1760430397
+    }
+  },
+  "doc-656415e2b2f60d2b6c5683921624c909": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-656415e2b2f60d2b6c5683921624c909"
+    ],
+    "content_summary": "S3 Glacier storage classes provide virtually unlimited scalability and are engineered to deliver 99.999999999% (11 nines) of data durability through redundant storage across multiple physically separated AWS Availability Zones, ensuring data remains ...",
+    "content_length": 1999,
+    "created_at": "2025-10-14T08:26:42.838719+00:00",
+    "updated_at": "2025-10-14T08:27:13.515407+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135642_7da68d4e",
+    "metadata": {
+      "processing_start_time": 1760430402,
+      "processing_end_time": 1760430433
+    }
+  },
+  "doc-a61a5a5c79dcbe1d1869af312e7f963a": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a61a5a5c79dcbe1d1869af312e7f963a"
+    ],
+    "content_summary": "er storage classes is extremely cost-effective compared to other cloud storage options. S3 Glacier Flexible Retrieval costs approximately $0.0036 per GB per month, while S3 Glacier Deep Archive offers even lower pricing for the ultimate in cold stora...",
+    "content_length": 2000,
+    "created_at": "2025-10-14T08:27:18.583609+00:00",
+    "updated_at": "2025-10-14T08:27:59.674956+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135718_f0e83b66",
+    "metadata": {
+      "processing_start_time": 1760430438,
+      "processing_end_time": 1760430479
+    }
+  },
+  "doc-768cfd760c71ef56a31b695530b0dcd4": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-768cfd760c71ef56a31b695530b0dcd4"
+    ],
+    "content_summary": "ovisioning, scaling, fault tolerance, and data durability, making real-time analytics accessible to organizations of all sizes.​\n\nThe Kinesis family consists of four primary services, each addressing specific streaming data use cases. Kinesis Data St...",
+    "content_length": 2000,
+    "created_at": "2025-10-14T08:28:04.717273+00:00",
+    "updated_at": "2025-10-14T08:28:37.701544+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135804_1a7c585b",
+    "metadata": {
+      "processing_start_time": 1760430484,
+      "processing_end_time": 1760430517
+    }
+  },
+  "doc-36cad5dd10b69521fe16f207272a82aa": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-36cad5dd10b69521fe16f207272a82aa"
+    ],
+    "content_summary": "al signs from IoT devices, alerting medical staff immediately when abnormal patterns are detected. Gaming companies use Kinesis to ingest player telemetry data for real-time leaderboards and game state synchronization. Manufacturing operations employ...",
+    "content_length": 2000,
+    "created_at": "2025-10-14T08:28:42.781526+00:00",
+    "updated_at": "2025-10-14T08:29:31.475841+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135842_5622875b",
+    "metadata": {
+      "processing_start_time": 1760430522,
+      "processing_end_time": 1760430571
+    }
+  },
+  "doc-57175205515de3d478a4bf0384dd5e28": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-57175205515de3d478a4bf0384dd5e28"
+    ],
+    "content_summary": "provide dedicated compute resources where users explicitly select node types and cluster sizes, offering full control over performance characteristics and cost management. This option is ideal for predictable workloads with consistent resource requir...",
+    "content_length": 1999,
+    "created_at": "2025-10-14T08:29:36.557480+00:00",
+    "updated_at": "2025-10-14T08:30:10.890062+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_135936_8db58334",
+    "metadata": {
+      "processing_start_time": 1760430576,
+      "processing_end_time": 1760430610
+    }
+  },
+  "doc-ed0af09936b8252a98a0929bc900f7b2": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-ed0af09936b8252a98a0929bc900f7b2"
+    ],
+    "content_summary": ", making it easy to incorporate Redshift into existing analytics workflows. Redshift Materialized Views enable pre-computation of expensive aggregations for sub-second query performance on frequently accessed summaries. Concurrency Scaling automatica...",
+    "content_length": 2000,
+    "created_at": "2025-10-14T08:30:15.980204+00:00",
+    "updated_at": "2025-10-14T08:30:41.529088+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_140015_a36bf0ac",
+    "metadata": {
+      "processing_start_time": 1760430615,
+      "processing_end_time": 1760430641
+    }
+  },
+  "doc-fdf7843266349d2e7572aa5a038d7a1e": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-fdf7843266349d2e7572aa5a038d7a1e"
+    ],
+    "content_summary": "s with full control over instance types, configurations, and cluster composition. This approach is ideal for workloads requiring specific hardware configurations, long-running clusters, or custom software installations. EMR Serverless provides fully ...",
+    "content_length": 2000,
+    "created_at": "2025-10-14T08:30:46.634689+00:00",
+    "updated_at": "2025-10-14T08:31:27.123071+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_140046_b0d20a30",
+    "metadata": {
+      "processing_start_time": 1760430646,
+      "processing_end_time": 1760430687
+    }
+  },
+  "doc-ecfb194f6500e071b1be7ed8afaacb0d": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-ecfb194f6500e071b1be7ed8afaacb0d"
+    ],
+    "content_summary": "phemeral and cost-optimized by running only when needed. Common use cases for EMR include large-scale ETL operations that transform and prepare data for warehousing, log analysis for security and operational insights, clickstream analysis for underst...",
+    "content_length": 2000,
+    "created_at": "2025-10-14T08:31:32.265959+00:00",
+    "updated_at": "2025-10-14T08:31:56.990995+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_140132_919b5b2c",
+    "metadata": {
+      "processing_start_time": 1760430692,
+      "processing_end_time": 1760430716
+    }
+  },
+  "doc-18d48509315e9934d671a4adfc0176f3": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-18d48509315e9934d671a4adfc0176f3"
+    ],
+    "content_summary": "lly active-active architectures, each balancing cost against recovery speed. The Backup and Restore strategy represents the most cost-effective approach where data is regularly backed up to AWS storage services and restored when needed, offering low ...",
+    "content_length": 999,
+    "created_at": "2025-10-14T08:32:02.104532+00:00",
+    "updated_at": "2025-10-14T08:32:30.374333+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251014_140202_3c2ad7fa",
+    "metadata": {
+      "processing_start_time": 1760430722,
+      "processing_end_time": 1760430750
+    }
+  },
+  "doc-7f63f596b0eac3ffa21919b882dec171": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-7f63f596b0eac3ffa21919b882dec171"
+    ],
+    "content_summary": "Amazon Kinesis is a suite of fully managed services designed for real-time collection, processing, and analysis of streaming data at massive scale [3]. It enables organizations to ingest gigabytes of data per second from numerous sources, such as web...",
+    "content_length": 2248,
+    "created_at": "2025-10-30T13:05:08.335603+00:00",
+    "updated_at": "2025-10-30T13:06:00.474305+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251030_183508_8b09c73a",
+    "metadata": {
+      "processing_start_time": 1761829508,
+      "processing_end_time": 1761829560
+    }
+  }
+}

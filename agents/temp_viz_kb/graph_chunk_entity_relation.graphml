@@ -1,0 +1,833 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d11" for="edge" attr.name="created_at" attr.type="long" />
+  <key id="d10" for="edge" attr.name="file_path" attr.type="string" />
+  <key id="d9" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d8" for="edge" attr.name="keywords" attr.type="string" />
+  <key id="d7" for="edge" attr.name="description" attr.type="string" />
+  <key id="d6" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d5" for="node" attr.name="created_at" attr.type="long" />
+  <key id="d4" for="node" attr.name="file_path" attr.type="string" />
+  <key id="d3" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d2" for="node" attr.name="description" attr.type="string" />
+  <key id="d1" for="node" attr.name="entity_type" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_id" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Amazon Kinesis">
+      <data key="d0">Amazon Kinesis</data>
+      <data key="d1">technology</data>
+      <data key="d2">Amazon Kinesis is a suite of fully managed services for real-time collection, processing, and analysis of streaming data at massive scale.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829524</data>
+    </node>
+    <node id="Kinesis Data Streams">
+      <data key="d0">Kinesis Data Streams</data>
+      <data key="d1">technology</data>
+      <data key="d2">Kinesis Data Streams is the core service for building custom real-time applications that process streaming data, allowing continuous ingestion and storing data records for up to 365 days.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829524</data>
+    </node>
+    <node id="Kinesis Data Firehose">
+      <data key="d0">Kinesis Data Firehose</data>
+      <data key="d1">technology</data>
+      <data key="d2">Kinesis Data Firehose simplifies loading streaming data into AWS data stores and analytics services without coding, performing data transformation and compression.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829524</data>
+    </node>
+    <node id="Kinesis Data Analytics">
+      <data key="d0">Kinesis Data Analytics</data>
+      <data key="d1">technology</data>
+      <data key="d2">Kinesis Data Analytics enables real-time analytics using standard SQL or Apache Flink on streaming data.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829524</data>
+    </node>
+    <node id="Kinesis Video Streams">
+      <data key="d0">Kinesis Video Streams</data>
+      <data key="d1">technology</data>
+      <data key="d2">Kinesis Video Streams handles real-time video streaming for applications like security monitoring and computer vision.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829524</data>
+    </node>
+    <node id="AWS">
+      <data key="d0">AWS</data>
+      <data key="d1">organization</data>
+      <data key="d2">AWS is a cloud computing platform that offers various services, with Kinesis integrating seamlessly with services like Lambda, CloudWatch, and IAM.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829524</data>
+    </node>
+    <node id="Lambda">
+      <data key="d0">Lambda</data>
+      <data key="d1">technology</data>
+      <data key="d2">Lambda is an AWS service that integrates with Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829524</data>
+    </node>
+    <node id="CloudWatch">
+      <data key="d0">CloudWatch</data>
+      <data key="d1">technology</data>
+      <data key="d2">CloudWatch is an AWS service that integrates with Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829524</data>
+    </node>
+    <node id="IAM">
+      <data key="d0">IAM</data>
+      <data key="d1">technology</data>
+      <data key="d2">IAM is an AWS service that integrates with Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829527</data>
+    </node>
+    <node id="Real-time Fraud Detection">
+      <data key="d0">Real-time Fraud Detection</data>
+      <data key="d1">concept</data>
+      <data key="d2">Real-time fraud detection is a use case for Kinesis, particularly in financial services.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829527</data>
+    </node>
+    <node id="Personalized Recommendations">
+      <data key="d0">Personalized Recommendations</data>
+      <data key="d1">concept</data>
+      <data key="d2">Personalized recommendations are a use case for Kinesis, particularly in e-commerce.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829527</data>
+    </node>
+    <node id="Cart Abandonment Tracking">
+      <data key="d0">Cart Abandonment Tracking</data>
+      <data key="d1">concept</data>
+      <data key="d2">Cart abandonment tracking is a use case for Kinesis, particularly in e-commerce.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829527</data>
+    </node>
+    <node id="Monitoring Patient Vital Signs">
+      <data key="d0">Monitoring Patient Vital Signs</data>
+      <data key="d1">concept</data>
+      <data key="d2">Monitoring patient vital signs is a use case for Kinesis in healthcare.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829527</data>
+    </node>
+    <node id="Real-time Leaderboards">
+      <data key="d0">Real-time Leaderboards</data>
+      <data key="d1">concept</data>
+      <data key="d2">Real-time leaderboards are a use case for Kinesis in gaming.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829527</data>
+    </node>
+    <node id="Predictive Maintenance">
+      <data key="d0">Predictive Maintenance</data>
+      <data key="d1">concept</data>
+      <data key="d2">Predictive maintenance is a use case for Kinesis in manufacturing.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829527</data>
+    </node>
+    <node id="Website Clickstreams">
+      <data key="d0">Website Clickstreams</data>
+      <data key="d1">concept</data>
+      <data key="d2">Website clickstreams are a source of streaming data that can be processed by Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829527</data>
+    </node>
+    <node id="Application Logs">
+      <data key="d0">Application Logs</data>
+      <data key="d1">concept</data>
+      <data key="d2">Application logs are a source of streaming data that can be processed by Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829530</data>
+    </node>
+    <node id="Social Media Feeds">
+      <data key="d0">Social Media Feeds</data>
+      <data key="d1">concept</data>
+      <data key="d2">Social media feeds are a source of streaming data that can be processed by Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829530</data>
+    </node>
+    <node id="Financial Transactions">
+      <data key="d0">Financial Transactions</data>
+      <data key="d1">concept</data>
+      <data key="d2">Financial transactions are a source of streaming data that can be processed by Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829530</data>
+    </node>
+    <node id="IoT Sensor Telemetry">
+      <data key="d0">IoT Sensor Telemetry</data>
+      <data key="d1">concept</data>
+      <data key="d2">IoT sensor telemetry is a source of streaming data that can be processed by Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829530</data>
+    </node>
+    <node id="Video Streams">
+      <data key="d0">Video Streams</data>
+      <data key="d1">concept</data>
+      <data key="d2">Video streams are a source of streaming data that can be processed by Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829530</data>
+    </node>
+    <node id="Streaming Data">
+      <data key="d0">Streaming Data</data>
+      <data key="d1">concept</data>
+      <data key="d2">Streaming data is the type of data that Amazon Kinesis is designed to collect, process, and analyze in real-time.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829530</data>
+    </node>
+    <node id="Massive Scale">
+      <data key="d0">Massive Scale</data>
+      <data key="d1">concept</data>
+      <data key="d2">Massive scale refers to the ability of Amazon Kinesis to handle extremely large volumes of data.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829530</data>
+    </node>
+    <node id="Gigabytes of Data per Second">
+      <data key="d0">Gigabytes of Data per Second</data>
+      <data key="d1">metric</data>
+      <data key="d2">Gigabytes of data per second is a measure of data ingestion rate for Amazon Kinesis.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829530</data>
+    </node>
+    <node id="Custom Streaming Infrastructure">
+      <data key="d0">Custom Streaming Infrastructure</data>
+      <data key="d1">concept</data>
+      <data key="d2">Custom streaming infrastructure refers to self-built systems for processing streaming data, which Kinesis aims to replace.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829533</data>
+    </node>
+    <node id="Shard Hours">
+      <data key="d0">Shard Hours</data>
+      <data key="d1">metric</data>
+      <data key="d2">Shard hours are a unit of billing for Kinesis Data Streams.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829533</data>
+    </node>
+    <node id="Data Volume">
+      <data key="d0">Data Volume</data>
+      <data key="d1">metric</data>
+      <data key="d2">Data volume is a metric used for billing Kinesis Data Streams and Firehose.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829533</data>
+    </node>
+    <node id="Data Ingested">
+      <data key="d0">Data Ingested</data>
+      <data key="d1">metric</data>
+      <data key="d2">Data ingested is a metric used for billing Kinesis Data Firehose.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829533</data>
+    </node>
+    <node id="Data Processed">
+      <data key="d0">Data Processed</data>
+      <data key="d1">metric</data>
+      <data key="d2">Data processed is a metric used for billing Kinesis Data Firehose.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829533</data>
+    </node>
+    <node id="Streaming Infrastructure">
+      <data key="d0">Streaming Infrastructure</data>
+      <data key="d1">technology</data>
+      <data key="d2">Streaming infrastructure is the complex system required for real-time data processing, which Kinesis aims to simplify.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829533</data>
+    </node>
+    <node id="AWS Data Stores">
+      <data key="d0">AWS Data Stores</data>
+      <data key="d1">technology</data>
+      <data key="d2">AWS data stores are destinations for streaming data delivered by Kinesis Data Firehose.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829533</data>
+    </node>
+    <node id="Analytics Services">
+      <data key="d0">Analytics Services</data>
+      <data key="d1">technology</data>
+      <data key="d2">Analytics services are platforms where streaming data can be loaded and analyzed using Kinesis Data Firehose.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829533</data>
+    </node>
+    <node id="Amazon S3">
+      <data key="d0">Amazon S3</data>
+      <data key="d1">technology</data>
+      <data key="d2">Amazon S3 is a data store where Kinesis Data Firehose can deliver streaming data.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829536</data>
+    </node>
+    <node id="Redshift">
+      <data key="d0">Redshift</data>
+      <data key="d1">technology</data>
+      <data key="d2">Redshift is a data store where Kinesis Data Firehose can deliver streaming data.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829536</data>
+    </node>
+    <node id="Elasticsearch">
+      <data key="d0">Elasticsearch</data>
+      <data key="d1">technology</data>
+      <data key="d2">Elasticsearch is a data store where Kinesis Data Firehose can deliver streaming data.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829536</data>
+    </node>
+    <node id="Apache Flink">
+      <data key="d0">Apache Flink</data>
+      <data key="d1">technology</data>
+      <data key="d2">Apache Flink is a framework used for real-time analytics on streaming data with Kinesis Data Analytics.</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829536</data>
+    </node>
+    <node id="Data Records">
+      <data key="d0">Data Records</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Streams stores data records in ordered sequences within shards for up to 365 days.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829539</data>
+    </node>
+    <node id="Video Streaming">
+      <data key="d0">Video Streaming</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Video Streams handles real-time video streaming for specialized applications.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829540</data>
+    </node>
+    <node id="Multiple Consumer Applications">
+      <data key="d0">Multiple Consumer Applications</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Streams enables multiple consumer applications to process the same data stream simultaneously.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829542</data>
+    </node>
+    <node id="Third-Party Services">
+      <data key="d0">Third-Party Services</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Firehose can deliver data to third-party services.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829542</data>
+    </node>
+    <node id="365 days">
+      <data key="d0">365 days</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Streams can store data records for up to 365 days.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829546</data>
+    </node>
+    <node id="Data Transformation">
+      <data key="d0">Data Transformation</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Firehose performs data transformation and compression en route to data stores.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829547</data>
+    </node>
+    <node id="On-demand mode">
+      <data key="d0">On-demand mode</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Streams offers automatic scaling through its on-demand mode.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829548</data>
+    </node>
+    <node id="Data Aggregation">
+      <data key="d0">Data Aggregation</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Analytics allows users to aggregate streaming data.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829548</data>
+    </node>
+    <node id="Data Compression">
+      <data key="d0">Data Compression</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Firehose can perform data compression en route to data stores.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829550</data>
+    </node>
+    <node id="Security Monitoring">
+      <data key="d0">Security Monitoring</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Video Streams is used for security monitoring.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829550</data>
+    </node>
+    <node id="Provisioned mode">
+      <data key="d0">Provisioned mode</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Streams offers manual scaling through its provisioned mode.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829551</data>
+    </node>
+    <node id="Derive Insights">
+      <data key="d0">Derive Insights</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Analytics allows users to derive insights from streaming data as it arrives.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829551</data>
+    </node>
+    <node id="Computer Vision">
+      <data key="d0">Computer Vision</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Video Streams is used for computer vision applications.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829553</data>
+    </node>
+    <node id="Custom Real-time Applications">
+      <data key="d0">Custom Real-time Applications</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Streams is used for building custom real-time applications that process streaming data.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829555</data>
+    </node>
+    <node id="Consumer Applications">
+      <data key="d0">Consumer Applications</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Kinesis Data Streams enables multiple consumer applications to process the same data stream simultaneously.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829557</data>
+    </node>
+    <node id="Scaling">
+      <data key="d0">Scaling</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Data Streams offers automatic scaling through its on-demand mode or manual scaling through provisioned mode.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829558</data>
+    </node>
+    <node id="Organizations">
+      <data key="d0">Organizations</data>
+      <data key="d3">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d2">Amazon Kinesis enables organizations to collect, process, and analyze streaming data in real-time.</data>
+      <data key="d1">UNKNOWN</data>
+      <data key="d4">unknown_source</data>
+      <data key="d5">1761829559</data>
+    </node>
+    <edge source="Amazon Kinesis" target="Streaming Data">
+      <data key="d6">1.0</data>
+      <data key="d7">Amazon Kinesis is designed for the real-time collection, processing, and analysis of streaming data.</data>
+      <data key="d8">data processing,real-time analysis</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829537</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Massive Scale">
+      <data key="d6">1.0</data>
+      <data key="d7">Amazon Kinesis is capable of handling streaming data at massive scale.</data>
+      <data key="d8">data handling,scalability</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829538</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Custom Streaming Infrastructure">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis eliminates the complexity of building and managing custom streaming infrastructure.</data>
+      <data key="d8">infrastructure management,simplification</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829539</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Real-time Fraud Detection">
+      <data key="d6">1.0</data>
+      <data key="d7">Real-time fraud detection is a common use case for Kinesis in the financial services industry.</data>
+      <data key="d8">financial services,use case</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829540</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Personalized Recommendations">
+      <data key="d6">1.0</data>
+      <data key="d7">Personalized recommendations are a common use case for Kinesis in e-commerce.</data>
+      <data key="d8">e-commerce,use case</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829542</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Cart Abandonment Tracking">
+      <data key="d6">1.0</data>
+      <data key="d7">Cart abandonment tracking in e-commerce is a common use case for Kinesis.</data>
+      <data key="d8">e-commerce,industry use case</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829543</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Monitoring Patient Vital Signs">
+      <data key="d6">1.0</data>
+      <data key="d7">Monitoring patient vital signs in healthcare is a common use case for Kinesis.</data>
+      <data key="d8">healthcare,industry use case</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829545</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Real-time Leaderboards">
+      <data key="d6">1.0</data>
+      <data key="d7">Real-time leaderboards are a common use case for Kinesis in gaming.</data>
+      <data key="d8">gaming,use case</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829545</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Predictive Maintenance">
+      <data key="d6">1.0</data>
+      <data key="d7">Predictive maintenance in manufacturing is a common use case for Kinesis.</data>
+      <data key="d8">industry use case,manufacturing</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829546</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="AWS">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis integrates seamlessly with other AWS services.</data>
+      <data key="d8">cloud services,integration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829547</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Lambda">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis integrates with Lambda for event-driven processing.</data>
+      <data key="d8">event-driven processing,integration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829548</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="CloudWatch">
+      <data key="d6">1.0</data>
+      <data key="d7">Amazon Kinesis integrates seamlessly with AWS CloudWatch.</data>
+      <data key="d8">AWS services,integration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829550</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="IAM">
+      <data key="d6">1.0</data>
+      <data key="d7">Amazon Kinesis integrates seamlessly with AWS IAM.</data>
+      <data key="d8">AWS services,integration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829551</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Website Clickstreams">
+      <data key="d6">1.0</data>
+      <data key="d7">Website clickstreams are a source from which Amazon Kinesis ingests data.</data>
+      <data key="d8">data source,ingestion</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829553</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Application Logs">
+      <data key="d6">1.0</data>
+      <data key="d7">Application logs are a source from which Amazon Kinesis ingests data.</data>
+      <data key="d8">data source,ingestion</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829555</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Social Media Feeds">
+      <data key="d6">1.0</data>
+      <data key="d7">Social media feeds are a source from which Amazon Kinesis ingests data.</data>
+      <data key="d8">data source,ingestion</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829555</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Financial Transactions">
+      <data key="d6">1.0</data>
+      <data key="d7">Financial transactions are a source from which Amazon Kinesis ingests data.</data>
+      <data key="d8">data source,ingestion</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829556</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="IoT Sensor Telemetry">
+      <data key="d6">1.0</data>
+      <data key="d7">IoT sensor telemetry is a source from which Amazon Kinesis ingests data.</data>
+      <data key="d8">data source,ingestion</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829557</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Video Streams">
+      <data key="d6">1.0</data>
+      <data key="d7">Video streams are a source from which Amazon Kinesis ingests data.</data>
+      <data key="d8">data source,ingestion</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829558</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Streaming Infrastructure">
+      <data key="d6">1.0</data>
+      <data key="d7">Amazon Kinesis eliminates the complexity of building and managing custom streaming infrastructure.</data>
+      <data key="d8">management,simplification</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829558</data>
+    </edge>
+    <edge source="Amazon Kinesis" target="Organizations">
+      <data key="d6">1.0</data>
+      <data key="d7">Amazon Kinesis enables organizations to collect, process, and analyze streaming data in real-time.</data>
+      <data key="d8">data processing,real-time analysis</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829559</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="Streaming Data">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Streams is used for building custom real-time applications that process streaming data.</data>
+      <data key="d8">custom applications,data processing</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829538</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="Data Records">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Streams stores data records in ordered sequences within shards for up to 365 days.</data>
+      <data key="d8">ordering,storage</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829539</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="Multiple Consumer Applications">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Streams enables multiple consumer applications to process the same data stream simultaneously.</data>
+      <data key="d8">data access,simultaneous processing</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829542</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="Shard Hours">
+      <data key="d6">1.0</data>
+      <data key="d7">Pricing for Kinesis Data Streams includes charges based on shard hours.</data>
+      <data key="d8">billing component,usage metric</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829545</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="Data Volume">
+      <data key="d6">1.0</data>
+      <data key="d7">Pricing for Kinesis Data Streams includes charges based on data volume.</data>
+      <data key="d8">billing component,usage metric</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829545</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="365 days">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Streams can store data records for up to 365 days.</data>
+      <data key="d8">data retention,storage duration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829546</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="On-demand mode">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Streams offers automatic scaling through its on-demand mode.</data>
+      <data key="d8">automatic scaling,scaling option</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829548</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="Provisioned mode">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Streams offers manual scaling through its provisioned mode.</data>
+      <data key="d8">manual scaling,scaling option</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829551</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="Custom Real-time Applications">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Streams is used for building custom real-time applications that process streaming data.</data>
+      <data key="d8">development,processing</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829555</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="Consumer Applications">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Streams enables multiple consumer applications to process the same data stream simultaneously.</data>
+      <data key="d8">simultaneous processing</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829557</data>
+    </edge>
+    <edge source="Kinesis Data Streams" target="Scaling">
+      <data key="d6">1.0</data>
+      <data key="d7">Data Streams offers automatic scaling through its on-demand mode or manual scaling through provisioned mode.</data>
+      <data key="d8">automatic,manual</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829558</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="AWS Data Stores">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose simplifies loading streaming data into AWS data stores.</data>
+      <data key="d8">data loading,integration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829537</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="Amazon S3">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose can deliver data to Amazon S3.</data>
+      <data key="d8">data delivery,integration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829538</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="Redshift">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose can deliver data to Redshift.</data>
+      <data key="d8">data delivery,integration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829539</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="Elasticsearch">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose can deliver data to Elasticsearch.</data>
+      <data key="d8">data delivery,integration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829540</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="Third-Party Services">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose can deliver data to third-party services.</data>
+      <data key="d8">data delivery,integration</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829542</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="Data Ingested">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose billing is based on the amount of data ingested.</data>
+      <data key="d8">billing component,usage metric</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829545</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="Data Processed">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose billing is based on the amount of data processed.</data>
+      <data key="d8">billing component,usage metric</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829546</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="Data Transformation">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose performs data transformation and compression en route to data stores.</data>
+      <data key="d8">en route processing</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829547</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="Data Compression">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose can perform data compression en route to data stores.</data>
+      <data key="d8">data processing,en route modification</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829550</data>
+    </edge>
+    <edge source="Kinesis Data Firehose" target="Analytics Services">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Firehose simplifies loading streaming data into analytics services.</data>
+      <data key="d8">integration,loading</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829557</data>
+    </edge>
+    <edge source="Kinesis Data Analytics" target="Streaming Data">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Analytics enables real-time analytics and querying on streaming data using SQL or Apache Flink.</data>
+      <data key="d8">querying,real-time analytics</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829539</data>
+    </edge>
+    <edge source="Kinesis Data Analytics" target="Apache Flink">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Analytics enables real-time analytics using Apache Flink on streaming data.</data>
+      <data key="d8">Flink,real-time analytics</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829540</data>
+    </edge>
+    <edge source="Kinesis Data Analytics" target="Data Aggregation">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Analytics allows users to aggregate streaming data.</data>
+      <data key="d8">analytics capability,real-time insights</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829548</data>
+    </edge>
+    <edge source="Kinesis Data Analytics" target="Derive Insights">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Data Analytics allows users to derive insights from streaming data as it arrives.</data>
+      <data key="d8">analytics capability,real-time insights</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829551</data>
+    </edge>
+    <edge source="Kinesis Video Streams" target="Video Streaming">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Video Streams handles real-time video streaming for specialized applications.</data>
+      <data key="d8">real-time processing,specific application</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829540</data>
+    </edge>
+    <edge source="Kinesis Video Streams" target="Security Monitoring">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Video Streams is used for security monitoring.</data>
+      <data key="d8">application use case,video analysis</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829550</data>
+    </edge>
+    <edge source="Kinesis Video Streams" target="Computer Vision">
+      <data key="d6">1.0</data>
+      <data key="d7">Kinesis Video Streams is used for computer vision applications.</data>
+      <data key="d8">application use case,video analysis</data>
+      <data key="d9">chunk-7f63f596b0eac3ffa21919b882dec171</data>
+      <data key="d10">unknown_source</data>
+      <data key="d11">1761829553</data>
+    </edge>
+  </graph>
+</graphml>

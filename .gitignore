@@ -14,4 +14,8 @@ wheels/
 dickens
 lib
 knowledge_graph.html
+agents/dickens
+agents/knowledge_base
+agents/temp_viz_kb
 
+/

@@ -1,0 +1,440 @@
+2025-10-14 14:43:48,333 - lightrag - INFO - Creating working directory ./knowledge_base
+2025-10-14 14:43:48,802 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 14:43:48,806 - lightrag - INFO - [_] Process 33800 KV load full_docs with 0 records
+2025-10-14 14:43:48,806 - lightrag - INFO - [_] Process 33800 KV load text_chunks with 0 records
+2025-10-14 14:43:48,807 - lightrag - INFO - [_] Process 33800 KV load full_entities with 0 records
+2025-10-14 14:43:48,809 - lightrag - INFO - [_] Process 33800 KV load full_relations with 0 records
+2025-10-14 14:43:48,810 - lightrag - INFO - [_] Process 33800 KV load llm_response_cache with 0 records
+2025-10-14 14:43:48,811 - lightrag - INFO - [_] Process 33800 doc status load doc_status with 0 records
+2025-10-14 14:44:23,830 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 14:44:24,837 - lightrag - INFO - Naive query: 0 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-14 14:45:14,009 - lightrag - INFO - Naive query: 0 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-14 14:45:14,014 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-14 14:45:14,023 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 14:45:14,028 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 14:45:14,029 - lightrag - INFO - Processing d-id: doc-910e62ab5e41911b2ccc25d8ee4d0d37
+2025-10-14 14:45:14,057 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 14:45:14,474 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 14:45:15,697 - lightrag - INFO -  == LLM cache == saving: default:extract:3c1a4bf319af90570834ad88a46293a9
+2025-10-14 14:45:18,108 - lightrag - INFO -  == LLM cache == saving: default:extract:6e13564491b2981f3c7b30e45aa84e36
+2025-10-14 14:45:18,109 - lightrag - INFO - Chunk 1 of 1 extracted 0 Ent + 0 Rel chunk-910e62ab5e41911b2ccc25d8ee4d0d37
+2025-10-14 14:45:18,112 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 14:45:18,113 - lightrag - INFO - Phase 1: Processing 0 entities from doc-910e62ab5e41911b2ccc25d8ee4d0d37 (async: 8)
+2025-10-14 14:45:18,113 - lightrag - INFO - Phase 2: Processing 0 relations from doc-910e62ab5e41911b2ccc25d8ee4d0d37 (async: 8)
+2025-10-14 14:45:18,115 - lightrag - INFO - Phase 3: Updating final 0(0+0) entities and  0 relations from doc-910e62ab5e41911b2ccc25d8ee4d0d37
+2025-10-14 14:45:18,116 - lightrag - INFO - Completed merging: 0 entities, 0 extra entities, 0 relations
+2025-10-14 14:45:18,125 - lightrag - INFO - [_] Writing graph with 0 nodes, 0 edges
+2025-10-14 14:45:18,141 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 14:45:18,143 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 14:45:18,146 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 14:45:18,255 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-14 14:46:21,427 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 14:46:22,453 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:222a2e3ebd77000e82f2674b2b7bfb87
+2025-10-14 14:46:22,836 - lightrag - INFO - Query nodes: DynamoDB, Graph (top_k:60, cosine:0.2)
+2025-10-14 14:46:23,274 - lightrag - INFO - [_] Process 33800 reloading entities due to update by another process
+2025-10-14 14:46:23,280 - lightrag - INFO - Query edges: DynamoDB use cases, Data visualization (top_k:60, cosine:0.2)
+2025-10-14 14:46:23,705 - lightrag - INFO - [_] Process 33800 reloading relationships due to update by another process
+2025-10-14 14:46:23,726 - lightrag - INFO - Raw search results: 0 entities, 0 relations, 0 vector chunks
+2025-10-14 14:46:23,731 - lightrag - ERROR - Query failed: 'NoneType' object does not support item assignment
+2025-10-14 14:46:23,745 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-14 14:46:54,608 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 14:46:54,612 - lightrag - INFO - [_] Process 8616 KV load full_docs with 0 records
+2025-10-14 14:46:54,613 - lightrag - INFO - [_] Process 8616 KV load text_chunks with 0 records
+2025-10-14 14:46:54,617 - lightrag - INFO - [_] Process 8616 KV load full_entities with 0 records
+2025-10-14 14:46:54,630 - lightrag - INFO - [_] Process 8616 KV load full_relations with 0 records
+2025-10-14 14:46:54,682 - lightrag - INFO - [_] Process 8616 KV load llm_response_cache with 3 records
+2025-10-14 14:46:54,682 - lightrag - INFO - [_] Process 8616 doc status load doc_status with 0 records
+2025-10-14 14:47:27,712 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-14 14:47:41,250 - lightrag - INFO -  == LLM cache == saving: hybrid:keywords:3414e337576180ae63197fb2c195eecf
+2025-10-14 14:47:41,910 - lightrag - INFO - Query nodes: DynamoDB, use case, graph (top_k:60, cosine:0.2)
+2025-10-14 14:47:41,912 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 14:47:42,394 - lightrag - INFO - Query edges: DynamoDB use cases, Graphical representation, Data visualization (top_k:60, cosine:0.2)
+2025-10-14 14:47:43,242 - lightrag - INFO - Raw search results: 0 entities, 0 relations, 0 vector chunks
+2025-10-14 14:47:43,244 - lightrag - ERROR - Query failed: 'NoneType' object does not support item assignment
+2025-10-14 14:47:43,249 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-14 14:48:43,182 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-14 14:48:43,186 - lightrag - INFO - [_] Process 20012 KV load full_docs with 0 records
+2025-10-14 14:48:43,187 - lightrag - INFO - [_] Process 20012 KV load text_chunks with 0 records
+2025-10-14 14:48:43,188 - lightrag - INFO - [_] Process 20012 KV load full_entities with 0 records
+2025-10-14 14:48:43,193 - lightrag - INFO - [_] Process 20012 KV load full_relations with 0 records
+2025-10-14 14:48:43,233 - lightrag - INFO - [_] Process 20012 KV load llm_response_cache with 4 records
+2025-10-14 14:48:43,234 - lightrag - INFO - [_] Process 20012 doc status load doc_status with 0 records
+2025-10-14 14:50:03,814 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 14:50:04,433 - lightrag - INFO - Naive query: 0 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-14 14:50:04,450 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-14 14:50:04,485 - lightrag - INFO - Processing 1 document(s)
+2025-10-14 14:50:04,486 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-14 14:50:04,487 - lightrag - INFO - Processing d-id: doc-910e62ab5e41911b2ccc25d8ee4d0d37
+2025-10-14 14:50:04,512 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-14 14:50:04,960 - lightrag - INFO - Chunk 1 of 1 extracted 0 Ent + 0 Rel chunk-910e62ab5e41911b2ccc25d8ee4d0d37
+2025-10-14 14:50:04,962 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-14 14:50:04,963 - lightrag - INFO - Phase 1: Processing 0 entities from doc-910e62ab5e41911b2ccc25d8ee4d0d37 (async: 8)
+2025-10-14 14:50:04,964 - lightrag - INFO - Phase 2: Processing 0 relations from doc-910e62ab5e41911b2ccc25d8ee4d0d37 (async: 8)
+2025-10-14 14:50:04,965 - lightrag - INFO - Phase 3: Updating final 0(0+0) entities and  0 relations from doc-910e62ab5e41911b2ccc25d8ee4d0d37
+2025-10-14 14:50:04,965 - lightrag - INFO - Completed merging: 0 entities, 0 extra entities, 0 relations
+2025-10-14 14:50:04,970 - lightrag - INFO - [_] Writing graph with 0 nodes, 0 edges
+2025-10-14 14:50:04,974 - lightrag - INFO - In memory DB persist to disk
+2025-10-14 14:50:04,977 - lightrag - INFO - Completed processing file 1/1: unknown_source
+2025-10-14 14:50:04,981 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-14 14:50:05,122 - lightrag - INFO - Successfully finalized 10 storages
+2025-10-16 11:03:45,320 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-16 11:03:45,324 - lightrag - INFO - [_] Process 43736 KV load full_docs with 0 records
+2025-10-16 11:03:45,325 - lightrag - INFO - [_] Process 43736 KV load text_chunks with 0 records
+2025-10-16 11:03:45,326 - lightrag - INFO - [_] Process 43736 KV load full_entities with 0 records
+2025-10-16 11:03:45,326 - lightrag - INFO - [_] Process 43736 KV load full_relations with 0 records
+2025-10-16 11:03:45,350 - lightrag - INFO - [_] Process 43736 KV load llm_response_cache with 4 records
+2025-10-16 11:03:45,351 - lightrag - INFO - [_] Process 43736 doc status load doc_status with 0 records
+2025-10-16 11:04:05,872 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 11:04:18,555 - lightrag - INFO -  == LLM cache == saving: mix:keywords:3a108ca9dc8ff3fe39ed93321f7c5857
+2025-10-16 11:04:18,916 - lightrag - INFO - Query nodes: AWS EC2 instance, EC2, Instance, Amazon Elastic Compute Cloud (top_k:60, cosine:0.2)
+2025-10-16 11:04:18,916 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 11:04:19,332 - lightrag - INFO - Query edges: AWS, Cloud computing, Virtual servers (top_k:60, cosine:0.2)
+2025-10-16 11:04:19,691 - lightrag - INFO - Naive query: 0 chunks (chunk_top_k:20 cosine:0.2)
+2025-10-16 11:04:19,692 - lightrag - INFO - Raw search results: 0 entities, 0 relations, 0 vector chunks
+2025-10-16 11:04:19,694 - lightrag - ERROR - Query failed: 'NoneType' object does not support item assignment
+2025-10-16 11:04:19,709 - lightrag - INFO - [_] Created new empty graph file: ./temp_viz_kb\graph_chunk_entity_relation.graphml
+2025-10-16 11:08:26,954 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-16 11:08:26,957 - lightrag - INFO - [_] Process 39192 KV load full_docs with 0 records
+2025-10-16 11:08:26,957 - lightrag - INFO - [_] Process 39192 KV load text_chunks with 0 records
+2025-10-16 11:08:26,958 - lightrag - INFO - [_] Process 39192 KV load full_entities with 0 records
+2025-10-16 11:08:26,958 - lightrag - INFO - [_] Process 39192 KV load full_relations with 0 records
+2025-10-16 11:08:26,959 - lightrag - INFO - [_] Process 39192 KV load llm_response_cache with 0 records
+2025-10-16 11:08:26,959 - lightrag - INFO - [_] Process 39192 doc status load doc_status with 0 records
+2025-10-16 11:08:26,981 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 11:08:26,983 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 11:08:26,984 - lightrag - INFO - Processing d-id: doc-3a443b369641459ceaf03cfd364c7ab6
+2025-10-16 11:08:27,013 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 11:08:27,577 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 11:09:25,558 - lightrag - INFO -  == LLM cache == saving: default:extract:c362c133b7ae176e6f90bbcc8a4f37b6
+2025-10-16 11:11:01,487 - lightrag - INFO -  == LLM cache == saving: default:extract:a6f0269a824b684058619fa9794e4b13
+2025-10-16 11:11:01,529 - lightrag - INFO - Chunk 1 of 1 extracted 56 Ent + 68 Rel chunk-3a443b369641459ceaf03cfd364c7ab6
+2025-10-16 11:11:01,542 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 11:11:01,544 - lightrag - INFO - Phase 1: Processing 56 entities from doc-3a443b369641459ceaf03cfd364c7ab6 (async: 8)
+2025-10-16 11:24:01,879 - lightrag - INFO - [_] Created new empty graph file: ./knowledge_base\graph_chunk_entity_relation.graphml
+2025-10-16 11:24:01,881 - lightrag - INFO - [_] Process 31124 KV load full_docs with 0 records
+2025-10-16 11:24:01,882 - lightrag - INFO - [_] Process 31124 KV load text_chunks with 0 records
+2025-10-16 11:24:01,882 - lightrag - INFO - [_] Process 31124 KV load full_entities with 0 records
+2025-10-16 11:24:01,883 - lightrag - INFO - [_] Process 31124 KV load full_relations with 0 records
+2025-10-16 11:24:01,883 - lightrag - INFO - [_] Process 31124 KV load llm_response_cache with 0 records
+2025-10-16 11:24:01,884 - lightrag - INFO - [_] Process 31124 doc status load doc_status with 0 records
+2025-10-16 11:24:01,887 - lightrag - INFO - Processing 1 document(s)
+2025-10-16 11:24:01,888 - lightrag - INFO - Extracting stage 1/1: unknown_source
+2025-10-16 11:24:01,888 - lightrag - INFO - Processing d-id: doc-3a443b369641459ceaf03cfd364c7ab6
+2025-10-16 11:24:01,902 - lightrag - INFO - Embedding func: 8 new workers initialized (Timeouts: Func: 30s, Worker: 60s, Health Check: 75s)
+2025-10-16 11:24:02,878 - lightrag - INFO - LLM func: 4 new workers initialized (Timeouts: Func: 180s, Worker: 360s, Health Check: 375s)
+2025-10-16 11:24:46,237 - lightrag - INFO -  == LLM cache == saving: default:extract:c362c133b7ae176e6f90bbcc8a4f37b6
+2025-10-16 11:26:08,500 - lightrag - INFO -  == LLM cache == saving: default:extract:84fa8e775e8afa4908337b569b23ec51
+2025-10-16 11:26:08,520 - lightrag - INFO - Chunk 1 of 1 extracted 61 Ent + 79 Rel chunk-3a443b369641459ceaf03cfd364c7ab6
+2025-10-16 11:26:08,523 - lightrag - INFO - Merging stage 1/1: unknown_source
+2025-10-16 11:26:08,524 - lightrag - INFO - Phase 1: Processing 61 entities from doc-3a443b369641459ceaf03cfd364c7ab6 (async: 8)
+2025-10-16 11:26:32,435 - lightrag - INFO - Phase 2: Processing 79 relations from doc-3a443b369641459ceaf03cfd364c7ab6 (async: 8)
+2025-10-16 11:26:48,393 - lightrag - WARNING - VDB relationship_upsert attempt 1 failed for AWS Application-Amazon Kinesis: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-16 11:26:48,394 - lightrag - WARNING - VDB relationship_upsert attempt 1 failed for Code Function-Developer: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-16 11:26:48,744 - lightrag - WARNING - VDB relationship_upsert attempt 2 failed for AWS Application-Amazon Kinesis: could not broadcast input array from shape (0,) into shape (768,), retrying...
+2025-10-16 11:26:48,746 - lightrag - WARNING - VDB relationship_upsert attempt 2 failed for Code Function-Developer: index 42 is out of bounds for axis 0 with size 41, retrying...
+2025-10-16 11:26:49,108 - lightrag - WARNING - VDB relationship_upsert failed for Code Function-Developer after 3 attempts: index 42 is out of bounds for axis 0 with size 41
+2025-10-16 11:26:49,108 - lightrag - ERROR - Critical error in relationship processing for `['Code Function', 'Developer']`: VDB relationship_upsert failed for Code Function-Developer after 3 attempts: index 42 is out of bounds for axis 0 with size 41
+2025-10-16 11:26:49,109 - lightrag - WARNING - VDB relationship_upsert failed for AWS Application-Amazon Kinesis after 3 attempts: could not broadcast input array from shape (0,) into shape (768,)
+2025-10-16 11:26:49,109 - lightrag - ERROR - Critical error in relationship processing for `['AWS Application', 'Amazon Kinesis']`: VDB relationship_upsert failed for AWS Application-Amazon Kinesis after 3 attempts: could not broadcast input array from shape (0,) into shape (768,)
+2025-10-16 11:26:49,190 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\utils.py", line 90, in safe_vdb_operation_with_exception
+    await operation()
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 100, in upsert
+    self.__storage["matrix"][i] = update_d[f_VECTOR].astype(Float)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 42 is out of bounds for axis 0 with size 41
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1825, in _locked_process_edges
+    await safe_vdb_operation_with_exception(
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\utils.py", line 96, in safe_vdb_operation_with_exception
+    raise Exception(error_msg) from e
+Exception: VDB relationship_upsert failed for Code Function-Developer after 3 attempts: index 42 is out of bounds for axis 0 with size 41
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1660, in process_document
+    await merge_nodes_and_edges(
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1929, in merge_nodes_and_edges
+    raise first_exception
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1887, in _locked_process_edges
+    raise prefixed_exception from e
+Exception: ['Code Function', 'Developer']: VDB relationship_upsert failed for Code Function-Developer after 3 attempts: index 42 is out of bounds for axis 0 with size 41
+
+2025-10-16 11:26:49,192 - lightrag - ERROR - Merging stage failed in document 1/1: unknown_source
+2025-10-16 11:26:49,195 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 11:26:54,209 - lightrag - INFO - Reset 1 documents from PROCESSING/FAILED to PENDING status
+2025-10-16 11:26:54,216 - lightrag - INFO - Processing 2 document(s)
+2025-10-16 11:26:54,218 - lightrag - INFO - Extracting stage 1/2: unknown_source
+2025-10-16 11:26:54,219 - lightrag - INFO - Processing d-id: doc-3a443b369641459ceaf03cfd364c7ab6
+2025-10-16 11:26:54,222 - lightrag - INFO - Extracting stage 2/2: unknown_source
+2025-10-16 11:26:54,224 - lightrag - INFO - Processing d-id: doc-de76a9aec64e9d73c5f6505c4064a3b4
+2025-10-16 11:26:54,837 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 100, in upsert
+    self.__storage["matrix"][i] = update_d[f_VECTOR].astype(Float)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+ValueError: could not broadcast input array from shape (0,) into shape (768,)
+
+2025-10-16 11:26:54,838 - lightrag - ERROR - Failed to extract document 1/2: unknown_source
+2025-10-16 11:26:54,876 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 116, in upsert
+    self.__storage["matrix"] = np.vstack([self.__storage["matrix"], new_matrix])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\numpy\core\shape_base.py", line 289, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0
+
+2025-10-16 11:26:54,877 - lightrag - ERROR - Failed to extract document 2/2: unknown_source
+2025-10-16 11:26:54,880 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 11:26:59,892 - lightrag - INFO - Reset 2 documents from PROCESSING/FAILED to PENDING status
+2025-10-16 11:26:59,897 - lightrag - INFO - Processing 3 document(s)
+2025-10-16 11:26:59,899 - lightrag - INFO - Extracting stage 1/3: unknown_source
+2025-10-16 11:26:59,900 - lightrag - INFO - Processing d-id: doc-3a443b369641459ceaf03cfd364c7ab6
+2025-10-16 11:26:59,903 - lightrag - INFO - Extracting stage 2/3: unknown_source
+2025-10-16 11:26:59,903 - lightrag - INFO - Processing d-id: doc-de76a9aec64e9d73c5f6505c4064a3b4
+2025-10-16 11:27:00,511 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 100, in upsert
+    self.__storage["matrix"][i] = update_d[f_VECTOR].astype(Float)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+ValueError: could not broadcast input array from shape (0,) into shape (768,)
+
+2025-10-16 11:27:00,511 - lightrag - ERROR - Failed to extract document 1/3: unknown_source
+2025-10-16 11:27:00,515 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 100, in upsert
+    self.__storage["matrix"][i] = update_d[f_VECTOR].astype(Float)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 1 is out of bounds for axis 0 with size 1
+
+2025-10-16 11:27:00,516 - lightrag - ERROR - Failed to extract document 2/3: unknown_source
+2025-10-16 11:27:00,519 - lightrag - INFO - Extracting stage 3/3: unknown_source
+2025-10-16 11:27:00,520 - lightrag - INFO - Processing d-id: doc-7c97dc191109b6a73f139402cdd3c319
+2025-10-16 11:27:00,665 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 116, in upsert
+    self.__storage["matrix"] = np.vstack([self.__storage["matrix"], new_matrix])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\numpy\core\shape_base.py", line 289, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0
+
+2025-10-16 11:27:00,666 - lightrag - ERROR - Failed to extract document 3/3: unknown_source
+2025-10-16 11:27:00,669 - lightrag - INFO - Enqueued document processing pipeline stoped
+2025-10-16 11:27:05,688 - lightrag - INFO - Reset 3 documents from PROCESSING/FAILED to PENDING status
+2025-10-16 11:27:05,689 - lightrag - INFO - Processing 4 document(s)
+2025-10-16 11:27:05,690 - lightrag - INFO - Extracting stage 1/4: unknown_source
+2025-10-16 11:27:05,691 - lightrag - INFO - Processing d-id: doc-3a443b369641459ceaf03cfd364c7ab6
+2025-10-16 11:27:05,692 - lightrag - INFO - Extracting stage 2/4: unknown_source
+2025-10-16 11:27:05,693 - lightrag - INFO - Processing d-id: doc-de76a9aec64e9d73c5f6505c4064a3b4
+2025-10-16 11:27:06,660 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 100, in upsert
+    self.__storage["matrix"][i] = update_d[f_VECTOR].astype(Float)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 1 is out of bounds for axis 0 with size 1
+
+2025-10-16 11:27:06,662 - lightrag - ERROR - Failed to extract document 2/4: unknown_source
+2025-10-16 11:27:06,665 - lightrag - INFO - Extracting stage 3/4: unknown_source
+2025-10-16 11:27:06,665 - lightrag - INFO - Processing d-id: doc-7c97dc191109b6a73f139402cdd3c319
+2025-10-16 11:27:06,708 - lightrag - INFO - Chunk 1 of 1 extracted 61 Ent + 79 Rel chunk-3a443b369641459ceaf03cfd364c7ab6
+2025-10-16 11:27:06,711 - lightrag - INFO - Merging stage 1/4: unknown_source
+2025-10-16 11:27:06,712 - lightrag - INFO - Phase 1: Processing 61 entities from doc-3a443b369641459ceaf03cfd364c7ab6 (async: 8)
+2025-10-16 11:27:06,716 - lightrag - INFO - Merged: `Module 3` | 1+1
+2025-10-16 11:27:06,717 - lightrag - INFO - Merged: `AWS Database Services` | 1+1
+2025-10-16 11:27:06,718 - lightrag - INFO - Merged: `Data Processing` | 1+1
+2025-10-16 11:27:06,718 - lightrag - INFO - Merged: `AWS` | 1+1
+2025-10-16 11:27:06,719 - lightrag - INFO - Merged: `AWS Lambda` | 1+1
+2025-10-16 11:27:06,720 - lightrag - INFO - Merged: `Amazon ECS` | 1+1
+2025-10-16 11:27:06,721 - lightrag - INFO - Merged: `Amazon DynamoDB` | 1+1
+2025-10-16 11:27:06,722 - lightrag - INFO - Merged: `Amazon Redshift` | 1+1
+2025-10-16 11:27:10,224 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1595, in process_document
+    await asyncio.gather(*first_stage_tasks)
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 349, in __wakeup
+    future.result()
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 100, in upsert
+    self.__storage["matrix"][i] = update_d[f_VECTOR].astype(Float)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 2 is out of bounds for axis 0 with size 1
+
+2025-10-16 11:27:10,225 - lightrag - ERROR - Failed to extract document 3/4: unknown_source
+2025-10-16 11:27:10,228 - lightrag - INFO - Extracting stage 4/4: unknown_source
+2025-10-16 11:27:10,228 - lightrag - INFO - Processing d-id: doc-996396edbc26ddaeae7d851f40c7c43e
+2025-10-16 11:27:10,234 - lightrag - INFO - Merged: `Amazon Kinesis` | 1+1
+2025-10-16 11:27:10,235 - lightrag - INFO - Merged: `Amazon EMR` | 1+1
+2025-10-16 11:27:10,236 - lightrag - INFO - Merged: `Amazon S3 Glacier` | 1+1
+2025-10-16 11:27:10,238 - lightrag - INFO - Merged: `Application` | 1+1
+2025-10-16 11:27:10,239 - lightrag - INFO - Merged: `Serverless Computing Service` | 1+1
+2025-10-16 11:27:10,240 - lightrag - INFO - Merged: `Code Functions` | 1+1
+2025-10-16 11:27:10,241 - lightrag - INFO - Merged: `Triggers` | 1+1
+2025-10-16 11:27:10,243 - lightrag - INFO - Merged: `API Requests` | 1+1
+2025-10-16 11:27:13,754 - lightrag - INFO - Merged: `File Uploads` | 1+1
+2025-10-16 11:27:13,755 - lightrag - INFO - Merged: `Database Updates` | 1+1
+2025-10-16 11:27:13,756 - lightrag - INFO - Merged: `Event-Driven Architectures` | 1+1
+2025-10-16 11:27:13,757 - lightrag - INFO - Merged: `Amazon S3` | 1+1
+2025-10-16 11:27:13,759 - lightrag - INFO - Merged: `NoSQL Database` | 1+1
+2025-10-16 11:27:13,760 - lightrag - INFO - Merged: `Key-Value Format` | 1+1
+2025-10-16 11:27:13,761 - lightrag - INFO - Merged: `Document Formats` | 1+1
+2025-10-16 11:27:16,392 - lightrag - INFO - Merged: `Gaming Leaderboards` | 1+1
+2025-10-16 11:28:26,861 - lightrag - INFO -  == LLM cache == saving: default:extract:2bc595a8272aaf7f3fc1ca14a78d777e
+2025-10-16 11:28:26,891 - lightrag - INFO - Merged: `IoT Device Tracking` | 1+1
+2025-10-16 11:28:26,892 - lightrag - INFO - Merged: `User Profile Management` | 1+1
+2025-10-16 11:28:26,893 - lightrag - INFO - Merged: `Serverless Backends` | 1+1
+2025-10-16 11:28:26,894 - lightrag - INFO - Merged: `Docker Containers` | 1+1
+2025-10-16 11:28:26,895 - lightrag - INFO - Merged: `EC2 Instances` | 1+1
+2025-10-16 11:28:26,897 - lightrag - INFO - Merged: `AWS Fargate` | 1+1
+2025-10-16 11:28:26,898 - lightrag - INFO - Merged: `AWS Database Services And Data Processing` | 1+1
+2025-10-16 11:30:01,754 - lightrag - INFO - Merged: `AWS Application` | 1+1
+2025-10-16 11:30:01,755 - lightrag - INFO -  == LLM cache == saving: default:extract:dd6ecdaf89ba869294085b290f58ea4e
+2025-10-16 11:30:01,763 - lightrag - INFO - Chunk 1 of 1 extracted 58 Ent + 73 Rel chunk-996396edbc26ddaeae7d851f40c7c43e
+2025-10-16 11:30:04,539 - lightrag - INFO - Merging stage 4/4: unknown_source
+2025-10-16 11:30:04,539 - lightrag - INFO - Phase 1: Processing 58 entities from doc-996396edbc26ddaeae7d851f40c7c43e (async: 8)
+2025-10-16 11:30:04,543 - lightrag - INFO - Merged: `Data Storage` | 1+1
+2025-10-16 11:30:04,886 - lightrag - INFO - Merged: `Data Delivery` | 1+1
+2025-10-16 11:30:04,887 - lightrag - INFO - Merged: `EC2 Instances` | 2+1
+2025-10-16 11:30:04,888 - lightrag - INFO - Merged: `Code Function` | 1+1
+2025-10-16 11:30:04,888 - lightrag - INFO - Merged: `Trigger` | 1+1
+2025-10-16 11:30:04,889 - lightrag - INFO - Merged: `Database Update` | 1+1
+2025-10-16 11:30:07,679 - lightrag - INFO - Merged: `Event-Driven Architecture` | 1+1
+2025-10-16 11:30:10,382 - lightrag - INFO - Merged: `Extracted Information` | 1+1
+2025-10-16 11:30:11,160 - lightrag - INFO - Merged: `Server` | 1+1
+2025-10-16 11:30:11,946 - lightrag - INFO - Merged: `Operational Complexity` | 1+1
+2025-10-16 11:30:12,315 - lightrag - INFO - Merged: `Cost` | 1+1
+2025-10-16 11:30:12,714 - lightrag - INFO - Merged: `Responsiveness` | 1+1
+2025-10-16 11:30:13,074 - lightrag - INFO - Merged: `Scalability` | 1+1
+2025-10-16 11:30:16,129 - lightrag - INFO - Merged: `Key-Value Data Format` | 1+1
+2025-10-16 11:30:16,552 - lightrag - INFO - Merged: `Document Data Format` | 1+1
+2025-10-16 11:30:17,312 - lightrag - INFO - Merged: `High-Traffic Workload` | 1+1
+2025-10-16 11:30:17,650 - lightrag - INFO - Merged: `Gaming Leaderboard` | 1+1
+2025-10-16 11:30:18,072 - lightrag - INFO - Merged: `IoT Device Tracking System` | 1+1
+2025-10-16 11:30:18,878 - lightrag - INFO - Merged: `User Profile Management System` | 1+1
+2025-10-16 11:30:21,584 - lightrag - INFO - Merged: `Throughput Capacity` | 1+1
+2025-10-16 11:30:22,019 - lightrag - INFO - Merged: `Strong Consistency` | 1+1
+2025-10-16 11:30:22,788 - lightrag - INFO - Merged: `Real-Time Access To Data` | 1+1
+2025-10-16 11:30:22,788 - lightrag - INFO - Merged: `Serverless Backend` | 1+1
+2025-10-16 11:30:23,540 - lightrag - INFO - Merged: `Business Logic` | 1+1
+2025-10-16 11:30:24,307 - lightrag - INFO - Merged: `Persistent, Low-Latency Data Storage` | 1+1
+2025-10-16 11:30:27,064 - lightrag - INFO - Merged: `Docker Container` | 1+1
+2025-10-16 11:30:27,420 - lightrag - INFO - Merged: `EC2 Instance` | 1+1
+2025-10-16 11:30:27,832 - lightrag - INFO - Merged: `AWS` | 2+1
+2025-10-16 11:30:28,175 - lightrag - INFO - Merged: `Developer` | 1+1
+2025-10-16 11:30:36,662 - lightrag - INFO - Phase 2: Processing 70 relations from doc-996396edbc26ddaeae7d851f40c7c43e (async: 8)
+2025-10-16 11:30:38,870 - lightrag - WARNING - VDB relationship_upsert attempt 1 failed for Actionable Reports-Infrastructure: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-16 11:30:39,227 - lightrag - WARNING - VDB relationship_upsert attempt 1 failed for AWS-Cloud Solutions: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-16 11:30:39,228 - lightrag - WARNING - VDB relationship_upsert attempt 1 failed for AWS Organizations-Multiple AWS Accounts: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-16 11:30:39,229 - lightrag - WARNING - VDB relationship_upsert attempt 1 failed for AWS Inspector-Outdated Software: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 768 and the array at index 1 has size 0, retrying...
+2025-10-16 11:30:39,360 - lightrag - WARNING - VDB relationship_upsert attempt 2 failed for Actionable Reports-Infrastructure: index 49 is out of bounds for axis 0 with size 47, retrying...
+2025-10-16 11:30:39,734 - lightrag - WARNING - VDB relationship_upsert attempt 2 failed for AWS-Cloud Solutions: index 50 is out of bounds for axis 0 with size 47, retrying...
+2025-10-16 11:30:39,735 - lightrag - WARNING - VDB relationship_upsert attempt 2 failed for AWS Organizations-Multiple AWS Accounts: index 51 is out of bounds for axis 0 with size 47, retrying...
+2025-10-16 11:30:39,736 - lightrag - WARNING - VDB relationship_upsert attempt 2 failed for AWS Inspector-Outdated Software: index 52 is out of bounds for axis 0 with size 47, retrying...
+2025-10-16 11:30:39,862 - lightrag - WARNING - VDB relationship_upsert failed for Actionable Reports-Infrastructure after 3 attempts: index 49 is out of bounds for axis 0 with size 47
+2025-10-16 11:30:39,862 - lightrag - ERROR - Critical error in relationship processing for `['Actionable Reports', 'Infrastructure']`: VDB relationship_upsert failed for Actionable Reports-Infrastructure after 3 attempts: index 49 is out of bounds for axis 0 with size 47
+2025-10-16 11:30:40,244 - lightrag - ERROR - Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\utils.py", line 90, in safe_vdb_operation_with_exception
+    await operation()
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\kg\nano_vector_db_impl.py", line 131, in upsert
+    results = client.upsert(datas=list_data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\nano_vectordb\dbs.py", line 100, in upsert
+    self.__storage["matrix"][i] = update_d[f_VECTOR].astype(Float)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: index 49 is out of bounds for axis 0 with size 47
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1825, in _locked_process_edges
+    await safe_vdb_operation_with_exception(
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\utils.py", line 96, in safe_vdb_operation_with_exception
+    raise Exception(error_msg) from e
+Exception: VDB relationship_upsert failed for Actionable Reports-Infrastructure after 3 attempts: index 49 is out of bounds for axis 0 with size 47
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\lightrag.py", line 1660, in process_document
+    await merge_nodes_and_edges(
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1929, in merge_nodes_and_edges
+    raise first_exception
+  File "C:\Users\rohit\AppData\Local\Programs\Python\Python311\Lib\asyncio\tasks.py", line 277, in __step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "C:\Users\rohit\Desktop\Coding\AWS Project\.venv\Lib\site-packages\lightrag\operate.py", line 1887, in _locked_process_edges
+    raise prefixed_exception from e
+Exception: ['Actionable Reports', 'Infrastructure']: VDB relationship_upsert failed for Actionable Reports-Infrastructure after 3 attempts: index 49 is out of bounds for axis 0 with size 47
+
+2025-10-16 11:30:40,245 - lightrag - ERROR - Merging stage failed in document 4/4: unknown_source

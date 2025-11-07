@@ -1,0 +1,63 @@
+{
+  "doc-3a443b369641459ceaf03cfd364c7ab6": {
+    "status": "processing",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-3a443b369641459ceaf03cfd364c7ab6"
+    ],
+    "content_summary": "🌩️ Module 3: AWS Database Services and Data Processing\n\nWhen building an application on AWS, various services collaborate to handle data storage, processing, and delivery seamlessly. AWS Lambda, Amazon ECS, Amazon DynamoDB, Amazon Redshift, Amazon Ki...",
+    "content_length": 2000,
+    "created_at": "2025-10-16T05:54:01.886134+00:00",
+    "updated_at": "2025-10-16T05:57:05.692378+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251016_112401_cb25d401",
+    "metadata": {
+      "processing_start_time": 1760594225
+    }
+  },
+  "doc-de76a9aec64e9d73c5f6505c4064a3b4": {
+    "status": "failed",
+    "error_msg": "index 1 is out of bounds for axis 0 with size 1",
+    "content_summary": "mple, a web application can have its frontend running in ECS containers, while backend services use DynamoDB for data storage and Kinesis for real-time analytics.\n\nSpeaking of data analytics, Amazon Kinesis provides real-time streaming data collectio...",
+    "content_length": 2000,
+    "created_at": "2025-10-16T05:56:54.203489+00:00",
+    "updated_at": "2025-10-16T05:57:06.663857+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251016_112654_e7c5761e",
+    "metadata": {
+      "processing_start_time": 1760594225,
+      "processing_end_time": 1760594226
+    },
+    "chunks_list": []
+  },
+  "doc-7c97dc191109b6a73f139402cdd3c319": {
+    "status": "failed",
+    "error_msg": "index 2 is out of bounds for axis 0 with size 1",
+    "content_summary": "rage.\n\nKinesis and EMR handle real-time and batch data processing.\nThis integration allows applications to operate efficiently, scale automatically, and remain resilient under heavy workloads — all without traditional infrastructure overhead.\n\n🛡️ Mod...",
+    "content_length": 2000,
+    "created_at": "2025-10-16T05:56:59.886993+00:00",
+    "updated_at": "2025-10-16T05:57:10.226733+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251016_112659_36c061a8",
+    "metadata": {
+      "processing_start_time": 1760594226,
+      "processing_end_time": 1760594230
+    },
+    "chunks_list": []
+  },
+  "doc-996396edbc26ddaeae7d851f40c7c43e": {
+    "status": "failed",
+    "error_msg": "['Actionable Reports', 'Infrastructure']: VDB relationship_upsert failed for Actionable Reports-Infrastructure after 3 attempts: index 49 is out of bounds for axis 0 with size 47",
+    "content_summary": "ntinuous security assessment, AWS Inspector automatically scans your EC2 instances and containerized workloads for vulnerabilities, outdated software, and deviations from security best practices. It provides actionable reports that help you harden yo...",
+    "content_length": 1778,
+    "created_at": "2025-10-16T05:57:05.683383+00:00",
+    "updated_at": "2025-10-16T11:30:40.256951",
+    "file_path": "unknown_source",
+    "track_id": "insert_20251016_112705_d8681a91",
+    "metadata": {
+      "processing_start_time": 1760594230,
+      "processing_end_time": 1760594440
+    },
+    "chunks_list": []
+  }
+}
